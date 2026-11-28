@@ -1,0 +1,623 @@
+{
+ "sheets": [
+  {
+   "sec": "ORGANIZATION",
+   "title": "ORGANIZATION OF LIFE",
+   "emoji": "🗂️",
+   "fig": "Aristotle statue",
+   "groups": [
+    {
+     "arrow": "Classification",
+     "items": [
+      {
+       "text": "Classification helps us understand the world ___",
+       "answer": "around us",
+       "options": [
+        "around us",
+        "very fast",
+        "in the past"
+       ],
+       "es": "a nuestro alrededor"
+      },
+      {
+       "text": "Biologists classified life forms using different ___",
+       "answer": "models",
+       "options": [
+        "animals",
+        "models",
+        "minerals"
+       ],
+       "es": "modelos"
+      }
+     ]
+    },
+    {
+     "arrow": "Who?",
+     "items": [
+      {
+       "text": "The first kingdoms model was proposed by ___",
+       "answer": "Aristotle",
+       "options": [
+        "Aristoteles",
+        "Aristotle",
+        "Biologists"
+       ],
+       "es": "Aristóteles"
+      }
+     ]
+    },
+    {
+     "arrow": "Groups",
+     "items": [
+      {
+       "text": "Aristotle classified beings into three ___",
+       "answer": "groups",
+       "options": [
+        "kingdoms",
+        "animals",
+        "groups"
+       ],
+       "es": "grupos"
+      },
+      {
+       "text": "The three groups were animals, plants and ___",
+       "answer": "minerals",
+       "options": [
+        "bacteria",
+        "minerals",
+        "protists"
+       ],
+       "es": "minerales"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MONERA",
+   "title": "MONERA KINGDOM",
+   "emoji": "🦠",
+   "fig": "Bacteria shapes",
+   "groups": [
+    {
+     "arrow": "Characteristics",
+     "items": [
+      {
+       "text": "Monera is the most ancient and numerous ___",
+       "answer": "group",
+       "options": [
+        "mineral",
+        "species",
+        "group"
+       ],
+       "es": "grupo"
+      },
+      {
+       "text": "All bacteria are unicellular ___ organisms",
+       "answer": "prokaryotic",
+       "options": [
+        "eukaryotic",
+        "multicellular",
+        "prokaryotic"
+       ],
+       "es": "procariotas"
+      },
+      {
+       "text": "Bacterial cells do not have a ___",
+       "answer": "nucleus",
+       "options": [
+        "nucleus",
+        "organelle",
+        "membrane"
+       ],
+       "es": "núcleo"
+      }
+     ]
+    },
+    {
+     "arrow": "Types",
+     "items": [
+      {
+       "text": "Sphere-shaped bacteria are called ___",
+       "answer": "cocci",
+       "options": [
+        "spirilla",
+        "cocci",
+        "bacilli"
+       ],
+       "es": "cocos"
+      },
+      {
+       "text": "Curved or wavy bacteria are called ___",
+       "answer": "spirilla",
+       "options": [
+        "spirilla",
+        "cocci",
+        "bacilli"
+       ],
+       "es": "espirilos"
+      },
+      {
+       "text": "Rod-shaped bacteria are called ___",
+       "answer": "bacilli",
+       "options": [
+        "bacilli",
+        "spirilla",
+        "cocci"
+       ],
+       "es": "bacilos"
+      }
+     ]
+    },
+    {
+     "arrow": "Examples",
+     "items": [
+      {
+       "text": "Some bacteria are found in ___",
+       "answer": "yoghurt",
+       "options": [
+        "water",
+        "minerals",
+        "yoghurt"
+       ],
+       "es": "yogur"
+      },
+      {
+       "text": "Harmful bacteria can affect our ___",
+       "answer": "health",
+       "options": [
+        "growth",
+        "health",
+        "nucleus"
+       ],
+       "es": "salud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PROTIST",
+   "title": "PROTIST KINGDOM",
+   "emoji": "🌿",
+   "fig": "Algae underwater",
+   "groups": [
+    {
+     "arrow": "Characteristics",
+     "items": [
+      {
+       "text": "Protists are a very diverse ___",
+       "answer": "kingdom",
+       "options": [
+        "species",
+        "kingdom",
+        "bacteria"
+       ],
+       "es": "reino"
+      },
+      {
+       "text": "Most protists are unicellular, but algae are ___",
+       "answer": "multicellular",
+       "options": [
+        "multicellular",
+        "prokaryotic",
+        "unicellular"
+       ],
+       "es": "pluricelulares"
+      },
+      {
+       "text": "Kelp or seaweed is a large multicellular ___",
+       "answer": "protist",
+       "options": [
+        "fungus",
+        "protist",
+        "plant"
+       ],
+       "es": "protista"
+      }
+     ]
+    },
+    {
+     "arrow": "Nutrition",
+     "items": [
+      {
+       "text": "Heterotrophic protists consume other ___",
+       "answer": "organisms",
+       "options": [
+        "organisms",
+        "minerals",
+        "bacteria"
+       ],
+       "es": "organismos"
+      },
+      {
+       "text": "Autotrophic protists obtain energy through ___",
+       "answer": "photosynthesis",
+       "options": [
+        "photosynthesis",
+        "absorption",
+        "respiration"
+       ],
+       "es": "fotosíntesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "FUNGI",
+   "title": "FUNGI KINGDOM",
+   "emoji": "🍄",
+   "fig": "Mushroom fungus",
+   "groups": [
+    {
+     "arrow": "Characteristics",
+     "items": [
+      {
+       "text": "Fungi cells are complex and have a ___",
+       "answer": "nucleus",
+       "options": [
+        "membrane",
+        "wall",
+        "nucleus"
+       ],
+       "es": "núcleo"
+      },
+      {
+       "text": "Most fungi are multicellular, except single-celled ___",
+       "answer": "yeast",
+       "options": [
+        "mould",
+        "bacteria",
+        "yeast"
+       ],
+       "es": "levadura"
+      }
+     ]
+    },
+    {
+     "arrow": "Structure",
+     "items": [
+      {
+       "text": "Fungi are made of feathery filaments called ___",
+       "answer": "hyphae",
+       "options": [
+        "hyphae",
+        "mycelium",
+        "spores"
+       ],
+       "es": "hifas"
+      },
+      {
+       "text": "Hyphae form a conglomerate called the ___",
+       "answer": "mycelium",
+       "options": [
+        "nucleus",
+        "enzyme",
+        "mycelium"
+       ],
+       "es": "micelio"
+      }
+     ]
+    },
+    {
+     "arrow": "Nutrition",
+     "items": [
+      {
+       "text": "All fungi are heterotrophic and cannot make their ___",
+       "answer": "own food",
+       "options": [
+        "own energy",
+        "own food",
+        "own seeds"
+       ],
+       "es": "propia comida"
+      },
+      {
+       "text": "Digestion in fungi is ___",
+       "answer": "external",
+       "options": [
+        "external",
+        "cellular",
+        "internal"
+       ],
+       "es": "externa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "EXERCISE 1: ORGANIZATION",
+   "title": "ORGANIZATION OF LIFE",
+   "emoji": "🗂️",
+   "fig": "Index cards",
+   "groups": [
+    {
+     "arrow": "Concepts",
+     "items": [
+      {
+       "text": "___ is a way of organizing living things.",
+       "answer": "Classification",
+       "options": [
+        "Nutrition",
+        "Digestion",
+        "Classification"
+       ],
+       "es": "Clasificación"
+      },
+      {
+       "text": "Most bacteria belong to the kingdom ___",
+       "answer": "Monera",
+       "options": [
+        "Protists",
+        "Monera",
+        "Fungi"
+       ],
+       "es": "Monera"
+      }
+     ]
+    },
+    {
+     "arrow": "Kingdoms",
+     "items": [
+      {
+       "text": "Protists are mostly ___ organisms.",
+       "answer": "unicellular",
+       "options": [
+        "unicellular",
+        "complex",
+        "multicellular"
+       ],
+       "es": "unicelulares"
+      },
+      {
+       "text": "Fungi have cells with a ___",
+       "answer": "nucleus",
+       "options": [
+        "nucleus",
+        "frond",
+        "chloroplast"
+       ],
+       "es": "núcleo"
+      }
+     ]
+    },
+    {
+     "arrow": "Examples",
+     "items": [
+      {
+       "text": "Yeast is a type of ___",
+       "answer": "fungus",
+       "options": [
+        "bacteria",
+        "plant",
+        "fungus"
+       ],
+       "es": "hongo"
+      },
+      {
+       "text": "Amoeba and Paramecium are examples of ___",
+       "answer": "Protists",
+       "options": [
+        "Monera",
+        "Protists",
+        "Fungi"
+       ],
+       "es": "Protistas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PLANTS",
+   "title": "PLANT CLASSIFICATION",
+   "emoji": "🌱",
+   "fig": "Angiosperm tree",
+   "groups": [
+    {
+     "arrow": "Angiosperms",
+     "items": [
+      {
+       "text": "Angiosperms produce fruit to protect their ___",
+       "answer": "seeds",
+       "options": [
+        "cones",
+        "seeds",
+        "leaves"
+       ],
+       "es": "semillas"
+      },
+      {
+       "text": "Angiosperms are also called ___ plants.",
+       "answer": "flowering",
+       "options": [
+        "conifer",
+        "spore",
+        "flowering"
+       ],
+       "es": "con flores"
+      }
+     ]
+    },
+    {
+     "arrow": "Gymnosperms",
+     "items": [
+      {
+       "text": "Gymnosperms produce seeds that grow inside ___",
+       "answer": "cones",
+       "options": [
+        "fruits",
+        "cones",
+        "flowers"
+       ],
+       "es": "conos"
+      },
+      {
+       "text": "Gymnosperms are also called ___",
+       "answer": "conifers",
+       "options": [
+        "conifers",
+        "ferns",
+        "mosses"
+       ],
+       "es": "coníferas"
+      }
+     ]
+    },
+    {
+     "arrow": "Ferns",
+     "items": [
+      {
+       "text": "Ferns have leaves called ___",
+       "answer": "fronds",
+       "options": [
+        "cones",
+        "rhizoids",
+        "fronds"
+       ],
+       "es": "frondes"
+      },
+      {
+       "text": "Ferns create a special cell called a ___",
+       "answer": "spore",
+       "options": [
+        "nut",
+        "seed",
+        "spore"
+       ],
+       "es": "espora"
+      }
+     ]
+    },
+    {
+     "arrow": "Mosses",
+     "items": [
+      {
+       "text": "Mosses do not have ___",
+       "answer": "roots",
+       "options": [
+        "fronds",
+        "roots",
+        "seeds"
+       ],
+       "es": "raíces"
+      },
+      {
+       "text": "Mosses are anchored to the ground by ___",
+       "answer": "rhizoids",
+       "options": [
+        "rhizoids",
+        "stems",
+        "hyphae"
+       ],
+       "es": "rizoides"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PHOTOSYNTHESIS",
+   "title": "HOW PLANTS MAKE FOOD",
+   "emoji": "🌿",
+   "fig": "Photosynthesis process diagram",
+   "groups": [
+    {
+     "arrow": "Nutrition",
+     "items": [
+      {
+       "text": "Plants are autotrophs because they make their own ___",
+       "answer": "food",
+       "options": [
+        "sun",
+        "food",
+        "water",
+        "sap"
+       ],
+       "es": "comida"
+      },
+      {
+       "text": "The roots absorb water and ___ to make raw sap",
+       "answer": "nutrients",
+       "options": [
+        "leaves",
+        "carbon",
+        "oxygen",
+        "nutrients"
+       ],
+       "es": "nutrientes"
+      }
+     ]
+    },
+    {
+     "arrow": "Process",
+     "items": [
+      {
+       "text": "The raw sap travels up the ___ to the leaves",
+       "answer": "stem",
+       "options": [
+        "flower",
+        "root",
+        "branch",
+        "stem"
+       ],
+       "es": "tallo"
+      },
+      {
+       "text": "Photosynthesis takes place in the ___",
+       "answer": "leaves",
+       "options": [
+        "stem",
+        "flowers",
+        "leaves",
+        "roots"
+       ],
+       "es": "hojas"
+      },
+      {
+       "text": "The mixture of raw sap and ___ produces elaborated sap",
+       "answer": "carbon dioxide",
+       "options": [
+        "carbon dioxide",
+        "water",
+        "nutrients",
+        "oxygen"
+       ],
+       "es": "dióxido de carbono"
+      },
+      {
+       "text": "The energy of the ___ helps make elaborated sap",
+       "answer": "sun",
+       "options": [
+        "soil",
+        "wind",
+        "sun",
+        "moon"
+       ],
+       "es": "sol"
+      }
+     ]
+    },
+    {
+     "arrow": "Results",
+     "items": [
+      {
+       "text": "During photosynthesis, ___ is released into the air",
+       "answer": "oxygen",
+       "options": [
+        "water",
+        "carbon dioxide",
+        "oxygen",
+        "raw sap"
+       ],
+       "es": "oxígeno"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ts": 1795873067.7426078
+}

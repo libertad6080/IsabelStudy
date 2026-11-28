@@ -1,0 +1,451 @@
+{
+ "cards": [
+  {
+   "sec": "ORGANIZATION",
+   "q": "Who proposed the first classification of kingdoms into animals, plants and minerals?",
+   "a": "Aristotle proposed the first classification.",
+   "es": "Aristóteles propuso la primera clasificación.",
+   "fig": "Aristotle statue",
+   "draw": []
+  },
+  {
+   "sec": "ORGANIZATION",
+   "q": "True or False: Classification helps us understand the world around us.",
+   "a": "True, because classification is an orderly way to understand the world.",
+   "es": "Verdadero, porque la clasificación es una forma ordenada de entender el mundo.",
+   "fig": "Index cards",
+   "draw": []
+  },
+  {
+   "sec": "MONERA",
+   "q": "What is the most ancient and numerous group of organisms on Earth?",
+   "a": "Monera is the most ancient and numerous group.",
+   "es": "Monera es el grupo más antiguo y numeroso.",
+   "fig": "Bacteria shapes",
+   "draw": []
+  },
+  {
+   "sec": "MONERA",
+   "q": "Are all bacteria unicellular prokaryotic organisms?",
+   "a": "Yes, they consist of a single cell without a nucleus.",
+   "es": "Sí, consisten en una sola célula sin núcleo.",
+   "fig": "",
+   "draw": [
+    {
+     "t": "circle",
+     "c": [
+      50.0,
+      50.0
+     ],
+     "r": 25.0,
+     "f": 0
+    },
+    {
+     "t": "circle",
+     "c": [
+      45.0,
+      45.0
+     ],
+     "r": 4.0,
+     "f": 1
+    },
+    {
+     "t": "circle",
+     "c": [
+      55.0,
+      55.0
+     ],
+     "r": 3.0,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "sec": "MONERA",
+   "q": "Name one example of a beneficial bacterium.",
+   "a": "Lactobacillus acidophilus is a beneficial bacterium.",
+   "es": "Lactobacillus acidophilus es una bacteria beneficiosa.",
+   "fig": "Beneficial harmful bacteria",
+   "draw": []
+  },
+  {
+   "sec": "PROTIST",
+   "q": "What do we call protists that obtain energy from the environment through photosynthesis?",
+   "a": "They are called autotrophic protists.",
+   "es": "Se llaman protistas autótrofos.",
+   "fig": "",
+   "draw": [
+    {
+     "t": "circle",
+     "c": [
+      50.0,
+      30.0
+     ],
+     "r": 12.0,
+     "f": 2
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       42.0
+      ],
+      [
+       50.0,
+       80.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       55.0
+      ],
+      [
+       35.0,
+       45.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       65.0
+      ],
+      [
+       65.0,
+       50.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    }
+   ]
+  },
+  {
+   "sec": "PROTIST",
+   "q": "True or False: Kelp is classified within Kingdom Plantae.",
+   "a": "False, because kelp lacks the cellular complexity of plant cells.",
+   "es": "Falso, porque al kelp le falta la complejidad celular de las plantas.",
+   "fig": "Algae underwater",
+   "draw": []
+  },
+  {
+   "sec": "PROTIST",
+   "q": "What does heterotrophic mean in protists?",
+   "a": "It means they obtain energy by consuming other organisms.",
+   "es": "Significa que obtienen energía consumiendo otros organismos.",
+   "fig": "",
+   "draw": [
+    {
+     "t": "ellipse",
+     "c": [
+      35.0,
+      50.0
+     ],
+     "rx": 15.0,
+     "ry": 10.0,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       53.0,
+       50.0
+      ],
+      [
+       60.0,
+       50.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "circle",
+     "c": [
+      70.0,
+      50.0
+     ],
+     "r": 8.0,
+     "f": 2
+    }
+   ]
+  },
+  {
+   "sec": "FUNGI",
+   "q": "What do we call the individual feathery filaments that make up most fungi?",
+   "a": "Hyphae",
+   "es": "Hifas",
+   "fig": "",
+   "draw": [
+    {
+     "t": "rect",
+     "p": [
+      40.0,
+      40.0
+     ],
+     "s": [
+      20.0,
+      20.0
+     ],
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       40.0
+      ],
+      [
+       30.0,
+       20.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       60.0
+      ],
+      [
+       70.0,
+       80.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       60.0,
+       50.0
+      ],
+      [
+       80.0,
+       30.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       40.0,
+       50.0
+      ],
+      [
+       20.0,
+       70.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    }
+   ]
+  },
+  {
+   "sec": "FUNGI",
+   "q": "Are fungi autotrophic or heterotrophic?",
+   "a": "Heterotrophic",
+   "es": "Heterótrofos",
+   "fig": "Mushroom fungus",
+   "draw": []
+  },
+  {
+   "sec": "FUNGI",
+   "q": "True or False: Most fungi are multicellular, but yeast is single-celled.",
+   "a": "True. Yeast is a single-celled fungus.",
+   "es": "Verdadero. La levadura es un hongo unicelular.",
+   "fig": "Yeast powder",
+   "draw": []
+  },
+  {
+   "sec": "EXERCISE 1: ORGANIZATION",
+   "q": "Complete: Fungi have cells with a ___.",
+   "a": "Nucleus",
+   "es": "Núcleo",
+   "fig": "",
+   "draw": [
+    {
+     "t": "circle",
+     "c": [
+      50.0,
+      50.0
+     ],
+     "r": 30.0,
+     "f": 2
+    },
+    {
+     "t": "circle",
+     "c": [
+      50.0,
+      50.0
+     ],
+     "r": 10.0,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "sec": "EXERCISE 1: ORGANIZATION",
+   "q": "True or False: All fungi can make their own food.",
+   "a": "False. Fungi cannot make their own food.",
+   "es": "Falso. Los hongos no pueden elaborar su propia comida.",
+   "fig": "",
+   "draw": [
+    {
+     "t": "line",
+     "p": [
+      [
+       30.0,
+       30.0
+      ],
+      [
+       70.0,
+       70.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       70.0,
+       30.0
+      ],
+      [
+       30.0,
+       70.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    }
+   ]
+  },
+  {
+   "sec": "PLANTS",
+   "q": "What do angiosperms produce to hold and protect their seeds?",
+   "a": "Fruit",
+   "es": "Fruta",
+   "fig": "Angiosperm tree",
+   "draw": []
+  },
+  {
+   "sec": "PLANTS",
+   "q": "Where do gymnosperms grow their seeds?",
+   "a": "Inside cones",
+   "es": "Dentro de conos",
+   "fig": "Gymnosperm cones",
+   "draw": []
+  },
+  {
+   "sec": "PLANTS",
+   "q": "What are the leaves of ferns called?",
+   "a": "Fronds",
+   "es": "Frondes",
+   "fig": "",
+   "draw": [
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       90.0
+      ],
+      [
+       50.0,
+       10.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       70.0
+      ],
+      [
+       30.0,
+       50.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       30.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    },
+    {
+     "t": "line",
+     "p": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       10.0
+      ]
+     ],
+     "closed": false,
+     "f": 0
+    }
+   ]
+  },
+  {
+   "sec": "PHOTOSYNTHESIS",
+   "q": "What do the roots absorb to make the raw sap?",
+   "a": "Water and nutrients",
+   "es": "Agua y nutrientes",
+   "fig": "Plant absorption diagram",
+   "draw": []
+  },
+  {
+   "sec": "PHOTOSYNTHESIS",
+   "q": "What gas is released during photosynthesis?",
+   "a": "Oxygen",
+   "es": "Oxígeno",
+   "fig": "Photosynthesis process diagram",
+   "draw": []
+  }
+ ],
+ "ts": 1795872289.1663647
+}

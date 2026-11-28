@@ -1,0 +1,2764 @@
+{
+ "name": "Five Kingdoms",
+ "npages": 7,
+ "created": 1795871479.39933,
+ "base": {
+  "v": 2,
+  "source_text": "## ORGANIZATION\nClassification is an orderly way of understanding the world around us.\nOver time, biologists have classified the different forms of life on Earth according to different models. The first classification of kingdoms was proposed by Aristotle, who classified the different beings into three groups: animals, plants and minerals.\n\n## MONERA\nMonera is the most ancient group of organisms on Earth, as well as the most numerous. In general, all bacteria are unicellular prokaryotic organisms, which means that they consist of a single cell that does not have a nucleus.\nSince monerans are prokaryotes, like bacteria, they have no membrane-bound organelles. They are also microscopic and usually live in moist environments. For example, we can find monerans within bodies of animals and plants, and in hot springs. Some bacteria are shaped like spheres (cocci); others are curved or wavy like spirals (spirilla); and others are rod-shaped (bacilli), the most common form.\nCOCCI: Diplococci (Streptococcus pneumoniae), Tetrad, Staphylococci (Staphylococcus aureus), Sarcina (Sarcina ventriculi), Streptococci (Streptococcus pyogenes).\nBACILLI: Chain of bacilli (Bacillus anthracis), Flagellate rods (Salmonella typhi), Spore-former (Clostridium botulinum).\nOTHERS: Vibrios (Vibrio cholerae), Spirilla (Helicobacter pylori), Spirochetes (Treponema pallidum).\nSome bacteria are beneficial to us, such as those found in yoghurt, but others can be harmful to our health.\nWE'RE THE GOOD FELLAS! L. acidophilus, B. longum.\nWE'RE MEAN AND UGLY! M. tuberculosis, Clostridium tetani.\nNote that the term Monera is no longer used by many scientists, because they have found that the two groups that make up this kingdom, archaea and bacteria, aren't as closely related as once thought. ather, archaea are closer to eukaryotes than they are to bacteria.\n\n## PROTIST\nIt is a very diverse kingdom. The only thing protists often have in common is that they cannot be classified as a plant, animal, or fungus. They are mostly unicellular, but some, like algae, are multicellular. Kelp, or 'seaweed,' is a large multicellular protist that provides food, shelter, and oxygen for numerous underwater ecosystems. Even though kelp resembles a plnt, it is not classified whithn Kingdom Plantae because it lacks the cellular complexity of plant cells.\nProtists can be heterotrophic, which means they obtain the energy they need to live by consuming other organisms. They can also be autotrophic, which means they obtain energy from the environment through photosynthesis.\n\n## FUNGI\nMembers of the kingdom Fungi are eukaryotes, meaning they have complex cells with a nucleus and organelles. These organisms share characteristics with the Animalia and Plantae kingdoms, so it was necessary to integrate them into a separate kingdom.\nMost are multicellular, with the exception of single-celled yeast. Structurally, fung are made up of individual feathery filaments called hyphae. The hyphae are grouped together to form a conglomerate called the mycelium.\nAll fungi are heterotrophic, meaning that they cannot make their own food like plants. Like a parasite inside a body, they grow on organisms and absorb their nutrients.\nThe Digestion in fungi is external. They secrete enzymes that convert food macromolecules into simpler molecules.\n\n## EXERCISE 1: ORGANIZATION\nA. Complete the sentences.\nWord bank: classification - Monera - Protists - Fungi - unicellular - nucleus\n1. Classification is a way of organizing living things.\n2. Most bacteria belong to Monera.\n3. Protists are mostly unicellular organisms.\n4. Fungi have cells with a nucleus.\n5. Monera organisms do not have a nucleus.\n6. Some protists can make their own food.\nB. Write TRUE or FALSE.\n1. All fungi can make their own food.\n2. Bacteria are unicellular organisms.\n3. Kelp is a plant.\n4. Yeast is a fungus.\n5. Protists can be autotrophic or heterotrophic.\nC. Match.\nAmoeba - a) Monera\nParamecium - b) Fungi\nYeast - c) Protist\nBacteria - d) Protist\n\n## PLANTS\nSince we have already studied how plants work, we are going to focus this unit on how they are classified.\nSeed plants -> Angiosperms: They produce fruit to hold and protect their seeds. They are also called flowering plants (because they produce flowers). Fruit grows from flowers and the seeds grow inside the fruit.\nSeed plants -> Gymnosperms: They produce seeds that grow inside cones. They are called conifers (because they grow cones). The seeds grow inside the cone and some conifer seeds are called nuts (but not all).\nNon-seed plants -> Ferns: Ferns have fronds, which are their leaves. They create a special cell called spore. Spore capsules grow on the fronds and when they fall on the ground, they grow and develop into a new plant.\nNon-seed plants -> Mosses: They don't have roots and are anchored to the ground by rhizoids.\n\n## PHOTOSYNTHESIS\n\nAs you already know, plants are autotrophs, which means they make their own food. The roots absorb water and nutrients to make the raw sap. The raw sap travels up the stem to the leaves (where photosynthesis will take place).\n\nThe mixture of raw sap and carbon dioxide together with the energy of the sun causes the elaborated sap to be produced and oxygen to be released.\n\nThe elaborated sap is distributed throughout the plant serving as food.",
+  "figures": [
+   {
+    "file": "000.jpg",
+    "label": "Aristotle statue",
+    "caption": "A bust sculpture of Aristotle."
+   },
+   {
+    "file": "001.jpg",
+    "label": "Index cards",
+    "caption": "A set of alphabetical index dividers."
+   },
+   {
+    "file": "002.jpg",
+    "label": "Bacteria shapes",
+    "caption": "Diagram illustrating cocci, bacilli and other bacteria shapes."
+   },
+   {
+    "file": "003.jpg",
+    "label": "Beneficial harmful bacteria",
+    "caption": "Examples of good and bad bacteria."
+   },
+   {
+    "file": "004.jpg",
+    "label": "Algae underwater",
+    "caption": "An underwater view of kelp algae."
+   },
+   {
+    "file": "005.jpg",
+    "label": "Paramecium organism",
+    "caption": "Microscopic view of a paramecium."
+   },
+   {
+    "file": "006.jpg",
+    "label": "Amoeba cell",
+    "caption": "Microscopic image of an amoeba."
+   },
+   {
+    "file": "007.jpg",
+    "label": "Mushroom fungus",
+    "caption": "A red and white spotted mushroom."
+   },
+   {
+    "file": "008.jpg",
+    "label": "Mouldy bread",
+    "caption": "A slice of bread covered in mould."
+   },
+   {
+    "file": "009.jpg",
+    "label": "Yeast powder",
+    "caption": "A pile of dry yeast granules."
+   },
+   {
+    "file": "010.jpg",
+    "label": "Angiosperm tree",
+    "caption": "A flowering angiosperm tree in bloom."
+   },
+   {
+    "file": "011.jpg",
+    "label": "Gymnosperm cones",
+    "caption": "Pine tree cones on branches."
+   },
+   {
+    "file": "012.jpg",
+    "label": "Photosynthesis process diagram",
+    "caption": "Diagram showing raw sap and carbon dioxide turning into elaborated sap and oxygen using sunlight."
+   },
+   {
+    "file": "013.jpg",
+    "label": "Plant absorption diagram",
+    "caption": "Illustration showing water and minerals from the soil forming raw sap absorbed by the plant."
+   }
+  ]
+ },
+ "levels": {
+  "1": {
+   "summary_md": "## ORGANIZATION\n\n**Classification** helps us understand our world in an orderly way.\nBiologists classify life using different models over time.\n**Aristotle** made the first kingdom classification into three groups:\n* **Animals**\n* **Plants**\n* **Minerals**\n\n💡 La clasificación es como ordenar tu habitación. Pones los juguetes en una caja y los libros en otra para encontrarlos rápido. Aristotle hizo lo mismo con los seres vivos.\n\n## MONERA\n\n**Monera** is the oldest and most numerous group on Earth.\nAll **bacteria** are **unicellular** and **prokaryotic** organisms.\nThey have only one cell with **no nucleus**.\nThey have no membrane-bound organelles and are **microscopic**.\nThey usually live in moist places like inside plants, animals, and hot springs.\n\nBacteria have different shapes:\n* **Spheres**: Cocci\n* **Curves or spirals**: Spirilla\n* **Rods**: Bacilli (the most common form)\n\nExamples of Cocci include **Diplococci**, **Tetrad**, **Staphylococci**, **Sarcina**, and **Streptococci**.\nExamples of Bacilli include **Chain of bacilli**, **Flagellate rods**, and **Spore-former**.\nOther shapes include **Vibrios**, **Spirilla**, and **Spirochetes**.\n\nSome bacteria are **beneficial** like in yoghurt (**L. acidophilus**, **B. longum**).\nOthers are **harmful** to health (**M. tuberculosis**, **Clostridium tetani**).\n\nMany scientists no longer use the term **Monera**.\n**Archaea** and **bacteria** are not as closely related as people thought.\nArchaea are closer to **eukaryotes** than to bacteria.\n\n💡 Las bacterias son como pequeños cubos de Lego sin instrucciones en el centro (sin núcleo). Algunas son buenas como un superhéroe y otras son malas como un villano.",
+   "vocab": [
+    {
+     "en": "Classification",
+     "es": "Clasificación"
+    },
+    {
+     "en": "Monera",
+     "es": "Mónera"
+    },
+    {
+     "en": "Unicellular",
+     "es": "Unicelular"
+    },
+    {
+     "en": "Prokaryotic",
+     "es": "Procariota"
+    },
+    {
+     "en": "Nucleus",
+     "es": "Núcleo"
+    },
+    {
+     "en": "Microscopic",
+     "es": "Microscópico"
+    },
+    {
+     "en": "Cocci",
+     "es": "Cocos (bacterias esféricas)"
+    },
+    {
+     "en": "Bacilli",
+     "es": "Bacilos (bacterias en barra)"
+    },
+    {
+     "en": "Beneficial",
+     "es": "Beneficioso"
+    },
+    {
+     "en": "Harmful",
+     "es": "Dañino"
+    }
+   ],
+   "schemes": [
+    {
+     "title": "ORGANIZATION",
+     "instructions_es": "Completa las oraciones con las palabras correctas. Lee bien el texto.",
+     "layout": "list",
+     "bank": [
+      "three",
+      "plants",
+      "Aristotle",
+      "rocks",
+      "minerals",
+      "animals",
+      "Classification"
+     ],
+     "rows": [
+      {
+       "text": "___ is an orderly way to understand our world.",
+       "answer": "Classification",
+       "hint_es": "Piensa en cómo ordenamos las cosas."
+      },
+      {
+       "text": "Aristotle made the first classification of kingdoms. ___",
+       "answer": "Aristotle",
+       "hint_es": "Busca el nombre del filósofo en el texto."
+      },
+      {
+       "text": "He put living things into ___ groups.",
+       "answer": "three",
+       "hint_es": "Es un número pequeño mayor que dos."
+      },
+      {
+       "text": "His groups were animals, plants and ___.",
+       "answer": "minerals",
+       "hint_es": "No son seres vivos como los animales."
+      },
+      {
+       "text": "The groups were animals, ___ and minerals.",
+       "answer": "plants",
+       "hint_es": "Son seres verdes que crecen en la tierra."
+      }
+     ]
+    },
+    {
+     "title": "MONERA",
+     "instructions_es": "Elige la palabra adecuada para completar cada frase sobre las bacterias.",
+     "layout": "list",
+     "bank": [
+      "ancient",
+      "virus",
+      "unicellular",
+      "bacilli",
+      "nucleus",
+      "yoghurt"
+     ],
+     "rows": [
+      {
+       "text": "Monera is the most ___ group of organisms.",
+       "answer": "ancient",
+       "hint_es": "Significa muy viejo o del pasado."
+      },
+      {
+       "text": "All bacteria are ___ prokaryotic organisms.",
+       "answer": "unicellular",
+       "hint_es": "Significa que tienen una sola célula."
+      },
+      {
+       "text": "Prokaryotic cells do not have a ___.",
+       "answer": "nucleus",
+       "hint_es": "Es el centro de control de la célula."
+      },
+      {
+       "text": "The most common form of bacteria is ___.",
+       "answer": "bacilli",
+       "hint_es": "Tienen forma de bastón."
+      },
+      {
+       "text": "Some beneficial bacteria are found in ___.",
+       "answer": "yoghurt",
+       "hint_es": "Es un alimento blanco y lácteo que comemos."
+      }
+     ]
+    }
+   ],
+   "test": [
+    {
+     "section": "ORGANIZATION",
+     "q": "What is classification?",
+     "options": [
+      "A messy way to throw things.",
+      "A random way to draw things.",
+      "A silly way to hide things.",
+      "A helpful way to sort things."
+     ],
+     "answer_idx": 3,
+     "explain_es": "La clasificación es una forma ordenada de entender el mundo que nos rodea."
+    },
+    {
+     "section": "ORGANIZATION",
+     "q": "Who proposed the first classification of kingdoms?",
+     "options": [
+      "A clever Greek thinker named Aristotle.",
+      "A smart doctor from modern France.",
+      "A famous painter from ancient Rome.",
+      "A rich king from old Great Britain."
+     ],
+     "answer_idx": 0,
+     "explain_es": "La primera clasificación de reinos fue propuesta por Aristóteles."
+    },
+    {
+     "section": "ORGANIZATION",
+     "q": "How many groups did Aristotle use for beings?",
+     "options": [
+      "Three groups: animals, plants, minerals.",
+      "Five groups: bugs, moss, dirt, air, water.",
+      "Two groups: living things and dead things.",
+      "Four groups: fish, birds, trees, rocks."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Aristóteles clasificó a los seres en tres grupos: animales, plantas y minerales."
+    },
+    {
+     "section": "MONERA",
+     "q": "What is true about the Monera group?",
+     "options": [
+      "It is the oldest and most common.",
+      "It is the biggest and most colorful.",
+      "It is the smallest and most fragile.",
+      "It is the newest and least common."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Monera es el grupo de organismos más antiguo de la Tierra, además de ser el más numeroso."
+    },
+    {
+     "section": "MONERA",
+     "q": "How many cells do all bacteria have?",
+     "options": [
+      "They are made of one single cell.",
+      "They are made of two large cells.",
+      "They are made of ten active cells.",
+      "They are made of five tiny cells."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Todas las bacterias son organismos unicelulares, lo que significa que constan de una sola célula."
+    },
+    {
+     "section": "MONERA",
+     "q": "What is a prokaryotic cell missing?",
+     "options": [
+      "It does not have any liquid.",
+      "It does not have a thin wall.",
+      "It does not have a real nucleus.",
+      "It does not have green color."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las células procariotas son aquellas que no tienen un núcleo."
+    },
+    {
+     "section": "MONERA",
+     "q": "Where do monerans usually like to live?",
+     "options": [
+      "In dry places like sandy deserts.",
+      "In bright places like open air.",
+      "In cold places like frozen ice.",
+      "In wet places like hot springs."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Los moneras son microscópicos y suelen vivir en entornos húmedos, como fuentes termales."
+    },
+    {
+     "section": "MONERA",
+     "q": "What shape do cocci bacteria have?",
+     "options": [
+      "They are round like tiny balls.",
+      "They are long like thin sticks.",
+      "They are flat like small squares.",
+      "They are bent like sea waves."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Los cocos tienen forma de esferas."
+    },
+    {
+     "section": "MONERA",
+     "q": "What shape do spirilla bacteria have?",
+     "options": [
+      "They are flat like small squares.",
+      "They are bent like sea waves.",
+      "They are round like tiny balls.",
+      "They are long like thin sticks."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los espirilos son curvos o arqueados como espirales."
+    },
+    {
+     "section": "MONERA",
+     "q": "What shape do bacilli bacteria have?",
+     "options": [
+      "They are round like tiny balls.",
+      "They are flat like small squares.",
+      "They are long like thin sticks.",
+      "They are bent like sea waves."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Los bacilos tienen forma de bastón (rod-shaped), siendo la forma más común."
+    },
+    {
+     "section": "MONERA",
+     "q": "Which name is an example of cocci?",
+     "options": [
+      "Streptococcus is a round coccus.",
+      "Bacillus is a round coccus.",
+      "Vibrio is a round coccus.",
+      "Spirillum is a round coccus."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Streptococcus pneumoniae es un ejemplo de bacteria con forma de coco."
+    },
+    {
+     "section": "MONERA",
+     "q": "Which name is an example of bacilli?",
+     "options": [
+      "Clostridium is a rod-shaped bacillus.",
+      "Helicobacter is a rod-shaped bacillus.",
+      "Staphylococcus is a rod-shaped bacillus.",
+      "Treponema is a rod-shaped bacillus."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Clostridium botulinum es un ejemplo de bacilo formador de esporas."
+    },
+    {
+     "section": "MONERA",
+     "q": "Which name is an example of other shapes like vibrios or spirilla?",
+     "options": [
+      "Vibrio is a curved spiral shape.",
+      "Bacillus is a curved spiral shape.",
+      "Sarcina is a curved spiral shape.",
+      "Streptococcus is a curved spiral shape."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Vibrio cholerae es un ejemplo de vibrio, que pertenece al grupo de otras formas."
+    },
+    {
+     "section": "MONERA",
+     "q": "Are all bacteria bad for our health?",
+     "options": [
+      "Yes, every single bacterium causes diseases.",
+      "Yes, they are all germs that make us sick.",
+      "No, some help us make food like yoghurt.",
+      "No, all bacteria live inside cold stone."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Algunas bacterias son beneficiosas para nosotros, como las que se encuentran en el yogur."
+    },
+    {
+     "section": "MONERA",
+     "q": "Which bacteria are good fellows?",
+     "options": [
+      "S. pneumoniae and Sarcina are helpful.",
+      "L. acidophilus and B. longum are helpful.",
+      "Salmonella typhi and V. cholerae are helpful.",
+      "M. tuberculosis and C. tetani are helpful."
+     ],
+     "answer_idx": 1,
+     "explain_es": "L. acidophilus y B. longum son las bacterias buenas mencionadas en el texto."
+    },
+    {
+     "section": "MONERA",
+     "q": "Which bacteria are mean and ugly?",
+     "options": [
+      "B. anthracis and Salmonella are harmful.",
+      "S. aureus and Streptococcus are harmful.",
+      "M. tuberculosis and C. tetani are harmful.",
+      "L. acidophilus and B. longum are harmful."
+     ],
+     "answer_idx": 2,
+     "explain_es": "M. tuberculosis y Clostridium tetani son las bacterias dañinas mencionadas."
+    },
+    {
+     "section": "MONERA",
+     "q": "Why is the term Monera no longer used by many scientists?",
+     "options": [
+      "Because all bacteria disappeared from Earth.",
+      "Because scientists found plants are monerans.",
+      "Because bacteria and archaea are very different.",
+      "Because animals have the exact same cells."
+     ],
+     "answer_idx": 2,
+     "explain_es": "El término ya no se usa porque los dos grupos (arqueas y bacterias) no están tan emparentados como se creía."
+    },
+    {
+     "section": "MONERA",
+     "q": "Are archaea closer to bacteria or eukaryotes?",
+     "options": [
+      "Archaea are closer to eukaryotes.",
+      "Archaea are closer to bacteria.",
+      "Archaea are closer to minerals.",
+      "Archaea are closer to plants only."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las arqueas están más emparentadas con los eucariotas que con las bacterias."
+    }
+   ],
+   "test_bal": 1,
+   "journey": {
+    "0": {
+     "jv": 3,
+     "scene": "Classification of Kingdoms",
+     "emoji": "🌿",
+     "story_es": "Érase una vez un mundo lleno de seres vivos. Un sabio llamado Aristóteles miró a su alrededor y decidió poner orden en este gran caos.",
+     "traveler": "🧐",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🐶</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌱</text></g><g id=\"p3\"><ellipse cx=\"400\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"295\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">💎</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Animals",
+       "emoji": "🐶",
+       "says_en": "I run and play!",
+       "text_en": "Living beings that move.",
+       "text_es": "Son seres vivos que se mueven.",
+       "body_en": "We are part of the living world.",
+       "body_es": "Formamos parte del mundo vivo.",
+       "clue_en": "I am a living creature that can move around.",
+       "clue_es": "Soy una criatura viva que puede moverse.",
+       "why_es": "Es una pista fácil porque los animales tienen patas o alas para caminar y volar por el mundo."
+      },
+      {
+       "id": "p2",
+       "name": "Plants",
+       "emoji": "🌱",
+       "says_en": "I need the sun!",
+       "text_en": "Green living things.",
+       "text_es": "Son seres vivos verdes y quietos.",
+       "body_en": "We make food for nature.",
+       "body_es": "Fabricamos comida para la naturaleza.",
+       "clue_en": "I am green and stay in the ground.",
+       "clue_es": "Soy verde y me quedo quieto en el suelo.",
+       "why_es": "Describe a las plantas porque tienen hojas verdes y raíces que las sujetan a la tierra."
+      },
+      {
+       "id": "p3",
+       "name": "Minerals",
+       "emoji": "💎",
+       "says_en": "I am a rock!",
+       "text_en": "Non-living rocks.",
+       "text_es": "Son rocas sin vida.",
+       "body_en": "We make up the Earth.",
+       "body_es": "Formamos la base de la Tierra.",
+       "clue_en": "I am hard and I am not alive.",
+       "clue_es": "Soy duro y no tengo vida.",
+       "why_es": "Define a los minerales porque son piedras duras que no crecen ni respiran como los seres vivos."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "Aristóteles looks at the animals.",
+       "es": "Aristóteles mira a los animales."
+      },
+      {
+       "part": "p2",
+       "en": "He counts the green plants.",
+       "es": "Cuenta las plantas verdes."
+      },
+      {
+       "part": "p3",
+       "en": "He puts hard rocks in minerals.",
+       "es": "Pone las rocas duras en los minerales."
+      }
+     ],
+     "outro_es": "¡Así fue como el gran Aristóteles ordenó todo el mundo en tres grupos!"
+    },
+    "1": {
+     "jv": 3,
+     "scene": "Monera Kingdom",
+     "emoji": "🦠",
+     "story_es": "¡Érase una vez el reino Monera! En el cuerpo de una bacteria diminuta, los pequeños amigos trabajan sin parar para mantener todo en marcha.",
+     "traveler": "🦠",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🛡️</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">💧</text></g><g id=\"p3\"><ellipse cx=\"400\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"295\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🏃</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Cell membrane",
+       "emoji": "🛡️",
+       "says_en": "I am the wall!",
+       "text_en": "I protect the tiny cell.",
+       "text_es": "Soy como el escudo protector que cuida todo el interior.",
+       "body_en": "I keep the cell safe.",
+       "body_es": "Mantengo la bacteria protegida del exterior.",
+       "clue_en": "I am the outer shield protecting the cell.",
+       "clue_es": "Soy el escudo exterior que protege la célula.",
+       "why_es": "Porque rodeo la bacteria como una armadura para que esté segura."
+      },
+      {
+       "id": "p2",
+       "name": "Cytoplasm",
+       "emoji": "💧",
+       "says_en": "I am the liquid jelly!",
+       "text_en": "I fill the cell.",
+       "text_es": "Soy el líquido gelatinoso donde todo flota.",
+       "body_en": "I hold everything inside.",
+       "body_es": "Mantengo unidas las partes de la bacteria.",
+       "clue_en": "I am the watery jelly inside the cell.",
+       "clue_es": "Soy la gelatina acuosa dentro de la célula.",
+       "why_es": "Porque relleno todo el espacio interior como una piscina de gelatina."
+      },
+      {
+       "id": "p3",
+       "name": "Flagellum",
+       "emoji": "🏃",
+       "says_en": "I help us move!",
+       "text_en": "I am a tiny tail.",
+       "text_es": "Soy una pequeña cola que nada muy rápido.",
+       "body_en": "I make the bacteria swim.",
+       "body_es": "Ayudo a la bacteria a viajar por el agua.",
+       "clue_en": "I am the tail that helps swimming.",
+       "clue_es": "Soy la cola que ayuda a nadar.",
+       "why_es": "Porque me muevo de un lado a otro como el motor de un barco."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "The cell membrane protects the tiny bacterium.",
+       "es": "La membrana celular protege a la diminuta bacteria."
+      },
+      {
+       "part": "p2",
+       "en": "The cytoplasm holds everything in place.",
+       "es": "El citoplasma mantiene todo en su sitio."
+      },
+      {
+       "part": "p3",
+       "en": "The flagellum helps the bacterium swim away.",
+       "es": "El flagelo ayuda a la bacteria a nadar lejos."
+      }
+     ],
+     "outro_es": "¡Así es como las bacterias viven y viajan por el mundo!"
+    }
+   }
+  },
+  "2": {
+   "summary_md": "## PROTIST\n\nProtists are a very **diverse** kingdom. They cannot be classified as plants, animals, or fungi. They are mostly **unicellular**, but some are **multicellular**.\n\n**Kelp**, or seaweed, is a large multicellular protist. It provides food, shelter, and oxygen for underwater ecosystems. Kelp is not a plant because it lacks cellular complexity.\n\nProtists can be **heterotrophic** by consuming other organisms. They can also be **autotrophic** by making energy through photosynthesis.\n\n💡 Los protistas son como fichas de Lego que no encajan en el grupo de animales, plantas u hongos. Algunos son solitarios y otros forman equipos grandes como el kelp.\n\n## FUNGI\n\nMembers of **Fungi** are **eukaryotes** with complex cells, a **nucleus**, and organelles. They share traits with animals and plants.\n\nMost are multicellular, but **yeast** is single-celled. Fungi have feathery filaments called **hyphae**. Hyphae group together to form a **mycelium**.\n\nAll fungi are heterotrophic. They cannot make food like plants. They grow on organisms and absorb nutrients.\n\nFungi digestion is **external**. They secrete **enzymes** to break down food into simpler molecules.\n\n💡 Los hongos son como esponjas mágicas. No cocinan su comida; la digieren por fuera echando jugos y luego absorben el jugo rico como una esponja.\n\n## EXERCISE 1: ORGANIZATION\n\nA. Complete the sentences with words: **classification**, **Monera**, **Protists**, **Fungi**, **unicellular**, **nucleus**.\n1. Classification organizes living things.\n2. Most bacteria belong to Monera.\n3. Protists are mostly unicellular.\n4. Fungi have cells with a nucleus.\n5. Monera have no nucleus.\n6. Some protists make their own food.\n\nB. True or FALSE statements:\n1. All fungi make food: FALSE.\n2. Bacteria are unicellular: TRUE.\n3. Kelp is a plant: FALSE.\n4. Yeast is a fungus: TRUE.\n5. Protists are autotrophic or heterotrophic: TRUE.\n\nC. Match:\nAmoeba is a Protist. Paramecium is a Protist. Yeast is a Fungi. Bacteria is Monera.\n\n💡 Este ejercicio es como un juego de detective para ordenar a los seres vivos en sus cajas correctas según lo que comen y cómo son.",
+   "vocab": [
+    {
+     "en": "diverse",
+     "es": "diverso"
+    },
+    {
+     "en": "unicellular",
+     "es": "unicelular"
+    },
+    {
+     "en": "multicellular",
+     "es": "pluricelular"
+    },
+    {
+     "en": "heterotrophic",
+     "es": "heterótrofo"
+    },
+    {
+     "en": "autotrophic",
+     "es": "autótrofo"
+    },
+    {
+     "en": "eukaryotes",
+     "es": "eucariotas"
+    },
+    {
+     "en": "hyphae",
+     "es": "hifas"
+    },
+    {
+     "en": "mycelium",
+     "es": "micelio"
+    },
+    {
+     "en": "enzymes",
+     "es": "enzimas"
+    },
+    {
+     "en": "classification",
+     "es": "clasificación"
+    }
+   ],
+   "schemes": [
+    {
+     "title": "PROTIST",
+     "instructions_es": "Completa el esquema sobre los protistas utilizando las palabras del banco.",
+     "layout": "tree",
+     "bank": [
+      "kingdom",
+      "heterotrophic",
+      "unicellular",
+      "photosynthesis",
+      "plant",
+      "algae",
+      "organism",
+      "ecosystems"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "PROTIST",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "They form a very diverse ___.",
+       "answer": "kingdom",
+       "hint_es": "Piensa en cómo se agrupan los seres vivos."
+      },
+      {
+       "d": 2,
+       "text": "They are mostly ___ living things.",
+       "answer": "unicellular",
+       "hint_es": "Significa que tienen una sola célula la mayoría."
+      },
+      {
+       "d": 2,
+       "text": "Some like ___ are multicellular.",
+       "answer": "algae",
+       "hint_es": "Es una planta marina común."
+      },
+      {
+       "d": 2,
+       "text": "Kelp helps underwater ___.",
+       "answer": "ecosystems",
+       "hint_es": "Es el lugar donde viven muchos animales marinos."
+      },
+      {
+       "d": 2,
+       "text": "Kelp is not a real ___.",
+       "answer": "plant",
+       "hint_es": "Se parece pero no lo es."
+      },
+      {
+       "d": 1,
+       "text": "How they get energy",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "They can be ___ by eating others.",
+       "answer": "heterotrophic",
+       "hint_es": "Significa que necesitan buscar su alimento."
+      },
+      {
+       "d": 2,
+       "text": "They use ___ to make energy.",
+       "answer": "photosynthesis",
+       "hint_es": "Proceso que usa la luz del sol."
+      }
+     ]
+    },
+    {
+     "title": "FUNGI",
+     "instructions_es": "Completa las ideas principales sobre los hongos con el vocabulario correcto.",
+     "layout": "tree",
+     "bank": [
+      "hyphae",
+      "multicellular",
+      "heterotrophic",
+      "external",
+      "mycelium",
+      "eukaryotes",
+      "yeast",
+      "bacteria"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "FUNGI",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "Cell structure",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Fungi are ___ with a nucleus.",
+       "answer": "eukaryotes",
+       "hint_es": "Células complejas con núcleo."
+      },
+      {
+       "d": 2,
+       "text": "Most fungi are ___ organisms.",
+       "answer": "multicellular",
+       "hint_es": "Tienen muchas células."
+      },
+      {
+       "d": 2,
+       "text": "Single-celled fungi are called ___.",
+       "answer": "yeast",
+       "hint_es": "Hongo pequeño que se usa para hacer pan."
+      },
+      {
+       "d": 1,
+       "text": "Parts and growth",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Filaments form the ___.",
+       "answer": "hyphae",
+       "hint_es": "Pequeños hilos que forman el hongo."
+      },
+      {
+       "d": 2,
+       "text": "Hyphae make a group called ___.",
+       "answer": "mycelium",
+       "hint_es": "Conjunto de filamentos."
+      },
+      {
+       "d": 1,
+       "text": "Nutrition and digestion",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "All fungi are ___.",
+       "answer": "heterotrophic",
+       "hint_es": "No pueden hacer su propia comida."
+      },
+      {
+       "d": 2,
+       "text": "Digestion in fungi is ___.",
+       "answer": "external",
+       "hint_es": "Ocurre fuera de su cuerpo."
+      }
+     ]
+    },
+    {
+     "title": "EXERCISE 1: ORGANIZATION",
+     "instructions_es": "Completa el resumen sobre la organización de los seres vivos.",
+     "layout": "tree",
+     "bank": [
+      "classification",
+      "Protists",
+      "Amoeba",
+      "Fungi",
+      "Monera",
+      "animal",
+      "autotrophic",
+      "nucleus"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "EXERCISE 1: ORGANIZATION",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "Living things groups",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "___ helps organize living things.",
+       "answer": "classification",
+       "hint_es": "Acción de ordenar en grupos."
+      },
+      {
+       "d": 2,
+       "text": "Simple bacteria belong to ___.",
+       "answer": "Monera",
+       "hint_es": "Reino de bacterias sin núcleo."
+      },
+      {
+       "d": 2,
+       "text": "___ are mostly unicellular.",
+       "answer": "Protists",
+       "hint_es": "Reino diverso que incluye algas."
+      },
+      {
+       "d": 2,
+       "text": "___ have cells with a nucleus.",
+       "answer": "Fungi",
+       "hint_es": "Reino de las setas y mohos."
+      },
+      {
+       "d": 1,
+       "text": "Key facts",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Monera cells do not have a ___.",
+       "answer": "nucleus",
+       "hint_es": "Parte central de la célula."
+      },
+      {
+       "d": 2,
+       "text": "Protists can make food if ___.",
+       "answer": "autotrophic",
+       "hint_es": "Fabrican su propio alimento."
+      },
+      {
+       "d": 2,
+       "text": "An example of a protist is ___.",
+       "answer": "Amoeba",
+       "hint_es": "Organismo unicelular acuático."
+      }
+     ]
+    }
+   ],
+   "test": [
+    {
+     "section": "PROTIST",
+     "q": "What is the main reason why protists are grouped together?",
+     "options": [
+      "They always live inside large multicellular underwater kelp.",
+      "They make all of their own food using sunlight every day.",
+      "They have very complex cells with a real cell nucleus.",
+      "They do not fit into the plant, animal, or fungus groups."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Los protistasyase agrupan porque no encajan en los reinos de plantas, animales o hongos."
+    },
+    {
+     "section": "PROTIST",
+     "q": "Are protists unicellular or multicellular organisms?",
+     "options": [
+      "They never form groups and always live alone in water.",
+      "They are always large multicellular green plants.",
+      "They are mostly made of one cell, but a few have many.",
+      "They are all completely single-celled and very tiny."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La mayoría de los protistas son unicelulares, pero algunos como las algas son pluricelulares."
+    },
+    {
+     "section": "PROTIST",
+     "q": "Why is kelp not classified within the plant kingdom?",
+     "options": [
+      "It lacks the special cell parts that true plants have.",
+      "It is always a tiny single-celled organism.",
+      "It only absorbs nutrients like an animal parasite.",
+      "It does not live in water or ocean ecosystems."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Aunque parece una planta, el kelp no tiene la complejidad celular de las plantas."
+    },
+    {
+     "section": "PROTIST",
+     "q": "How do heterotrophic protists get the energy they need?",
+     "options": [
+      "By using sunlight to do photosynthesis every day.",
+      "By eating other living things to get their food.",
+      "By absorbing sunlight directly through their hyphae.",
+      "By making simple molecules using external digestion."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los protistas heterótrofos obtienen energía consumiendo a otros organismos."
+    },
+    {
+     "section": "PROTIST",
+     "q": "How do autotrophic protists obtain their energy to live?",
+     "options": [
+      "By eating other small organisms in the water.",
+      "By using sunlight to make their own food.",
+      "Through external digestion using special enzymes.",
+      "By growing inside a body like a parasite."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los protistas autótrofos obtienen su energía del medio ambiente mediante la fotosíntesis."
+    },
+    {
+     "section": "FUNGI",
+     "q": "What type of cells do members of the kingdom Fungi have?",
+     "options": [
+      "They have simple cells without any nucleus inside.",
+      "They have complex cells that contain a nucleus.",
+      "They are tiny bacterial cells that live in groups.",
+      "They are basic plant cells that make their food."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los hongos son eucariotas, lo que significa que tienen células complejas con núcleo y orgánulos."
+    },
+    {
+     "section": "FUNGI",
+     "q": "Are most fungi multicellular or single-celled organisms?",
+     "options": [
+      "They are all single-celled except for yeast.",
+      "Most are made of many cells, except for yeast.",
+      "They are always single-celled like tiny bacteria.",
+      "They are always multicellular like green plants."
+     ],
+     "answer_idx": 1,
+     "explain_es": "La mayoría de los hongos son pluricelulares, excepto la levadura que es unicelular."
+    },
+    {
+     "section": "FUNGI",
+     "q": "What are the individual feathery filaments of fungi called?",
+     "options": [
+      "They are known as strong external enzymes.",
+      "They are known as the mycelium group.",
+      "They are known as tiny thread-like hyphae.",
+      "They are known as simple cell nuclei."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Estructuralmente, los hongos están formados por filamentos individuales llamados hifas."
+    },
+    {
+     "section": "FUNGI",
+     "q": "What is formed when fungus hyphae are grouped together?",
+     "options": [
+      "A large network known as the mycelium.",
+      "An autotrophic food macromolecule.",
+      "A leafy structure known as the kelp.",
+      "A single-celled organism like yeast."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las hifas se agrupan para formar un conglomerado llamado micelio."
+    },
+    {
+     "section": "FUNGI",
+     "q": "How do all fungi obtain their food and nutrients?",
+     "options": [
+      "They use photosynthesis like green plants do.",
+      "They take in nutrients from other living things.",
+      "They eat other organisms by chewing them up.",
+      "They make their own food using sunlight daily."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Todos los hongos son heterótrofos; crecen sobre los organismos y absorben sus nutrientes."
+    },
+    {
+     "section": "FUNGI",
+     "q": "How does digestion work in the kingdom Fungi?",
+     "options": [
+      "They release special juices to digest food outside their body.",
+      "They break down all their food inside the cell nucleus.",
+      "They use a tiny stomach inside their body to digest food.",
+      "They catch sunlight to make food inside their leaves."
+     ],
+     "answer_idx": 0,
+     "explain_es": "La digestión en los hongos es externa porque secretan enzimas para descomponer el alimento."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "What is classification according to the first exercise?",
+     "options": [
+      "A mushroom that digests food outside its body.",
+      "A special kind of tiny ocean protist.",
+      "A way to put living things into neat groups.",
+      "A single-celled bacterium from the Monera kingdom."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La clasificación es una forma de organizar a los seres vivos."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "Which kingdom do most bacteria belong to?",
+     "options": [
+      "They are part of the Fungi kingdom.",
+      "They are part of the Protist kingdom.",
+      "They are part of the Monera kingdom.",
+      "They are part of the Plantae kingdom."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La mayoría de las bacterias pertenecen al reino Monera."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "Do Monera organisms have a nucleus in their cells?",
+     "options": [
+      "Yes, they have a very complex cell nucleus.",
+      "No, they do not have a nucleus in their cells.",
+      "No, because they are made of many fungi cells.",
+      "Yes, they have a nucleus that makes food."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los organismos del reino Monera no tienen núcleo en sus células."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "Is kelp considered a plant in the exercise statements?",
+     "options": [
+      "No, kelp is not a true plant.",
+      "No, kelp is a tiny bacterium.",
+      "Yes, kelp is a type of mushroom.",
+      "Yes, kelp is a green land plant."
+     ],
+     "answer_idx": 0,
+     "explain_es": "El kelp no es una planta, aunque se le parezca."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "Is yeast considered a fungus?",
+     "options": [
+      "Yes, yeast is a type of fungus.",
+      "No, yeast is a green plant.",
+      "Yes, yeast is a water protist.",
+      "No, yeast is a tiny bacterium."
+     ],
+     "answer_idx": 0,
+     "explain_es": "La levadura es un hongo unicelular."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "What type of organism is an Amoeba?",
+     "options": [
+      "It is a kind of fungus.",
+      "It is a kind of bacterium.",
+      "It is a kind of protist.",
+      "It is a kind of plant."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La ameba es un ejemplo de protista."
+    },
+    {
+     "section": "EXERCISE 1: ORGANIZATION",
+     "q": "What type of organism is Paramecium?",
+     "options": [
+      "It is a kind of bacterium.",
+      "It is a kind of yeast.",
+      "It is a kind of protist.",
+      "It is a kind of fungus."
+     ],
+     "answer_idx": 2,
+     "explain_es": "El paramecio está clasificado dentro de los protistas."
+    }
+   ],
+   "test_bal": 1,
+   "journey": {
+    "0": {
+     "jv": 3,
+     "scene": "The Kingdom of Protists",
+     "emoji": "🌊",
+     "story_es": "Érase una vez un reino muy misterioso donde vivían seres muy diferentes que no eran plantas, animales ni hongos. ¡Vamos a descubrirlos!",
+     "traveler": "⛵",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌿</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🟢</text></g><g id=\"p3\"><ellipse cx=\"400\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"295\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🟣</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Kelp",
+       "emoji": "🌿",
+       "says_en": "I look like a plant, but I am a giant protist giving food and homes!",
+       "text_en": "Kelp is a large multicellular protist like seaweed.",
+       "text_es": "El kelp es como un gran bosque submarino que da refugio.",
+       "body_en": "It provides food, shelter, and oxygen for underwater ecosystems.",
+       "body_es": "Proporciona comida, refugio y oxígeno para los ecosistemas acuáticos.",
+       "clue_en": "I am a giant seaweed providing food and shelter underwater.",
+       "clue_es": "Soy una gran alga marina que da comida y refugio bajo el agua.",
+       "why_es": "Describe al kelp porque es grande y ayuda a los animales marinos."
+      },
+      {
+       "id": "p2",
+       "name": "Algae",
+       "emoji": "🟢",
+       "says_en": "I make my own food using the sun!",
+       "text_en": "Algae are autotrophic protists that do photosynthesis.",
+       "text_es": "Las algas fabrican su propia comida usando la luz del sol.",
+       "body_en": "They obtain energy from the environment to help life grow.",
+       "body_es": "Obtienen energía del entorno para ayudar a que la vida crezca.",
+       "clue_en": "I am autotrophic and use sunlight to make energy.",
+       "clue_es": "Soy autótrofo y uso la luz solar para crear energía.",
+       "why_es": "Describe a las algas porque hacen fotosíntesis como las plantas."
+      },
+      {
+       "id": "p3",
+       "name": "Protozoa",
+       "emoji": "🟣",
+       "says_en": "I move around and eat other organisms to live!",
+       "text_en": "Protozoa are heterotrophic protists.",
+       "text_es": "Los protozoos son protistas que se alimentan de otros seres.",
+       "body_en": "They consume other organisms to get the energy they need.",
+       "body_es": "Consumen otros organismos para conseguir la energía que necesitan.",
+       "clue_en": "I am heterotrophic and obtain energy by consuming others.",
+       "clue_es": "Soy heterótrofo y obtengo energía consumiendo a otros.",
+       "why_es": "Describe a los protozoos porque cazan para alimentarse."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p2",
+       "en": "Algae capture sunlight to make food for the kingdom.",
+       "es": "Las algas capturan la luz solar para hacer comida para el reino."
+      },
+      {
+       "part": "p3",
+       "en": "Protozoa swim around and consume other organisms for energy.",
+       "es": "Los protozoos nadan y consumen otros organismos para obtener energía."
+      },
+      {
+       "part": "p1",
+       "en": "Giant kelp builds a safe underwater home full of oxygen.",
+       "es": "El gran kelp construye un hogar submarino seguro lleno de oxígeno."
+      }
+     ],
+     "outro_es": "¡Los protistas son un grupo súper diverso y divertido!"
+    },
+    "1": {
+     "jv": 3,
+     "scene": "The Kingdom of Fungi",
+     "emoji": "🍄",
+     "story_es": "Érase una vez, en el misterioso mundo de los hongos, pequeños exploradores viajaban por redes secretas bajo la tierra para descubrir cómo alimentarse sin plantas ni animales.",
+     "traveler": "🍄",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🧶</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🕸️</text></g><g id=\"p3\"><ellipse cx=\"400\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"295\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🧪</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Hyphae",
+       "emoji": "🧶",
+       "says_en": "I am a tiny thread growing underground to explore!",
+       "text_en": "Individual feathery filaments that make up the fungus structure.",
+       "text_es": "Son filamentos finos como hilos que forman la estructura del hongo.",
+       "body_en": "Hyphae absorb nutrients from other organisms so the whole fungus can grow and survive.",
+       "body_es": "Las hifas absorben nutrientes de otros organismos para que todo el hongo crezca y sobreviva.",
+       "clue_en": "I am a feathery thread that grows inside things to feed.",
+       "clue_es": "Soy un hilo plumoso que crece dentro de las cosas para alimentarme.",
+       "why_es": "Es la pista correcta porque las hifas son hilos que crecen absorbiendo nutrientes."
+      },
+      {
+       "id": "p2",
+       "name": "Mycelium",
+       "emoji": "🕸️",
+       "says_en": "I am the big network connecting all the threads together!",
+       "text_en": "A conglomerate formed by grouped hyphae filaments.",
+       "text_es": "Un conjunto formado por filamentos de hifas agrupados.",
+       "body_en": "The mycelium supports the fungus body and helps it spread across the ground.",
+       "body_es": "El micelio sostiene el cuerpo del hongo y le ayuda a extenderse por el suelo.",
+       "clue_en": "I am a large web made of many grouped threads.",
+       "clue_es": "Soy una gran red hecha de muchos hilos agrupados.",
+       "why_es": "Describe al micelio porque es la red gigante que forman las hifas juntas."
+      },
+      {
+       "id": "p3",
+       "name": "Enzymes",
+       "emoji": "🧪",
+       "says_en": "I melt food outside the body into simple pieces!",
+       "text_en": "Chemicals secreted to convert food macromolecules into simpler molecules.",
+       "text_es": "Sustancias químicas secretadas para convertir alimentos complejos en moléculas simples.",
+       "body_en": "Enzymes do external digestion so the fungus can absorb liquid food easily.",
+       "body_es": "Las enzimas hacen la digestión externa para que el hongo pueda absorber comida líquida fácilmente.",
+       "clue_en": "I break down food outside the body with chemistry.",
+       "clue_es": "Descompongo la comida fuera del cuerpo con química.",
+       "why_es": "Es la pista correcta porque las enzimas se secretan para hacer la digestión externa."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "Hyphae grow inside an organism like tiny threads to search for food.",
+       "es": "Las hifas crecen dentro de un organismo como hilos diminutos para buscar comida."
+      },
+      {
+       "part": "p2",
+       "en": "These threads join together to form the strong mycelium network.",
+       "es": "Estos hilos se unen para formar la fuerte red del micelio."
+      },
+      {
+       "part": "p3",
+       "en": "Enzymes are secreted outside to melt the food into simple molecules for absorption.",
+       "es": "Las enzimas se secretan afuera para derretir la comida en moléculas simples para su absorción."
+      }
+     ],
+     "outro_es": "¡Y así es como los hongos consiguen su alimento gracias a sus hilos y su digestión externa!"
+    },
+    "2": {
+     "jv": 3,
+     "scene": "The Nucleus and the Cell Team",
+     "emoji": "🧬",
+     "story_es": "Érase una vez una célula muy ocupada trabajando. Todos sus habitantes necesitaban un jefe para saber qué hacer en cada momento.",
+     "traveler": "🚀",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs>\n<linearGradient id=\"gShell\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#46d3bf\" /><stop offset=\"1\" stop-color=\"#157a76\" /></linearGradient>\n<radialGradient id=\"gCut\" cx=\".42\" cy=\".38\" r=\".75\"><stop offset=\"0\" stop-color=\"#6f56a8\" /><stop offset=\"1\" stop-color=\"#3a2b63\" /></radialGradient>\n<radialGradient id=\"gNuc\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#fff6a8\" /><stop offset=\".6\" stop-color=\"#f5cd4a\" /><stop offset=\"1\" stop-color=\"#d9a21f\" /></radialGradient>\n<radialGradient id=\"gNcl\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#c9f78d\" /><stop offset=\"1\" stop-color=\"#37b24a\" /></radialGradient>\n<linearGradient id=\"gMito\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff9a9a\" /><stop offset=\"1\" stop-color=\"#c64a5c\" /></linearGradient>\n<linearGradient id=\"gGol\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffc88a\" /><stop offset=\"1\" stop-color=\"#ee8a3e\" /></linearGradient>\n<radialGradient id=\"gVes\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#d9f3fb\" /><stop offset=\"1\" stop-color=\"#63b9dc\" /></radialGradient>\n<linearGradient id=\"gCen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff8a8a\" /><stop offset=\"1\" stop-color=\"#bf3b3b\" /></linearGradient>\n<linearGradient id=\"gWall\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a6e08f\" /><stop offset=\"1\" stop-color=\"#5fb36a\" /></linearGradient>\n<radialGradient id=\"gPlantCut\" cx=\".4\" cy=\".35\" r=\".8\"><stop offset=\"0\" stop-color=\"#f3fbe6\" /><stop offset=\"1\" stop-color=\"#cfe9c4\" /></radialGradient>\n<linearGradient id=\"gChl\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7ee07a\" /><stop offset=\"1\" stop-color=\"#2d9a43\" /></linearGradient>\n<radialGradient id=\"gCvac\" cx=\".4\" cy=\".3\" r=\".9\"><stop offset=\"0\" stop-color=\"#e6f7fd\" /><stop offset=\"1\" stop-color=\"#86cde8\" /></radialGradient>\n</defs><g id=\"bg\"><ellipse cx=\"400\" cy=\"506\" rx=\"290\" ry=\"12\" fill=\"#000\" opacity=\".12\" /></g><g id=\"memb\"><ellipse cx=\"400\" cy=\"283\" rx=\"338\" ry=\"214\" fill=\"url(#gShell)\" stroke=\"#0f6663\" stroke-width=\"4\" /><path d=\"M120,380 C95,300 130,190 215,125\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".35\" stroke-width=\"12\" stroke-linecap=\"round\" /><ellipse cx=\"400\" cy=\"262\" rx=\"322\" ry=\"196\" fill=\"none\" stroke=\"#7df0dd\" stroke-width=\"12\" /></g><g id=\"cyto\"><ellipse cx=\"400\" cy=\"262\" rx=\"312\" ry=\"186\" fill=\"url(#gCut)\" /></g><g id=\"nuc\"><g transform=\"translate(410 222) rotate(0) scale(0.92)\"><ellipse rx=\"112\" ry=\"90\" fill=\"url(#gNuc)\" stroke=\"#c28d12\" stroke-width=\"5\" /><circle cx=\"112.0\" cy=\"0.0\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"98.9\" cy=\"42.3\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"62.6\" cy=\"74.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"11.7\" cy=\"89.5\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-42.0\" cy=\"83.4\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-85.8\" cy=\"57.9\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-109.6\" cy=\"18.7\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-107.7\" cy=\"-24.8\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-80.6\" cy=\"-62.5\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-34.6\" cy=\"-85.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"19.4\" cy=\"-88.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"69.0\" cy=\"-70.9\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"102.3\" cy=\"-36.6\" r=\"3.2\" fill=\"#b8820f\" /><ellipse cy=\"8\" rx=\"88\" ry=\"68\" fill=\"#fff6c2\" stroke=\"#e3b53a\" stroke-width=\"3\" /><path d=\"M-68,-22 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M-60,34 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M20,-42 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M24,40 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><circle cx=\"6\" cy=\"14\" r=\"36\" fill=\"url(#gNcl)\" stroke=\"#2f9a3a\" stroke-width=\"3\" /><ellipse cx=\"-4\" cy=\"2\" rx=\"13\" ry=\"7\" fill=\"#fff\" opacity=\".6\" transform=\"rotate(-30 -4 2)\" /></g></g><g id=\"mito\"><g transform=\"translate(150 215) rotate(0) scale(1.0)\"><g transform=\"translate(0 0) rotate(-18) scale(1)\"><ellipse rx=\"64\" ry=\"31\" fill=\"url(#gMito)\" stroke=\"#9e2f42\" stroke-width=\"4\" /><ellipse rx=\"55\" ry=\"23\" fill=\"#ffc2c2\" opacity=\".5\" /><path d=\"M-42,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M-25,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M-8,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M9,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M26,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M43,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><ellipse cx=\"-22\" cy=\"-17\" rx=\"24\" ry=\"5\" fill=\"#fff\" opacity=\".4\" /></g><g transform=\"translate(62 -66) rotate(38) scale(0.85)\"><ellipse rx=\"64\" ry=\"31\" fill=\"url(#gMito)\" stroke=\"#9e2f42\" stroke-width=\"4\" /><ellipse rx=\"55\" ry=\"23\" fill=\"#ffc2c2\" opacity=\".5\" /><path d=\"M-42,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M-25,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M-8,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M9,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M26,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M43,-19 q8,9.5 0,19 q-8,9.5 0,19\" fill=\"none\" stroke=\"#a83347\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><ellipse cx=\"-22\" cy=\"-17\" rx=\"24\" ry=\"5\" fill=\"#fff\" opacity=\".4\" /></g></g></g></svg>",
+     "parts": [
+      {
+       "id": "nuc",
+       "name": "Nucleus",
+       "emoji": "🧠",
+       "says_en": "I am the boss of the cell!",
+       "text_en": "The brain of the cell.",
+       "text_es": "El cerebro de la célula, como un director de orquesta.",
+       "body_en": "It sends instructions to parts. This keeps the whole cell working correctly.",
+       "body_es": "Envía instrucciones a todos. Así la célula funciona correctamente.",
+       "clue_en": "I hold the master plans and decide what everyone does next.",
+       "clue_es": "Tengo los planos maestros y decido qué hace cada uno.",
+       "why_es": "Es el jefe porque da las órdenes igual que un capitán en un barco."
+      },
+      {
+       "id": "mito",
+       "name": "Mitochondria",
+       "emoji": "⚡",
+       "says_en": "I make energy for everyone!",
+       "text_en": "The power plant.",
+       "text_es": "La central eléctrica de la célula.",
+       "body_en": "It creates energy for the cell. This helps the cell move and grow.",
+       "body_es": "Crea energía para la célula. Ayuda a moverse y crecer.",
+       "clue_en": "I turn food into power so the cell can stay active.",
+       "clue_es": "Transformo comida en energía para estar activos.",
+       "why_es": "Sin energía no hay trabajo, igual que un coche necesita gasolina."
+      },
+      {
+       "id": "memb",
+       "name": "Cell membrane",
+       "emoji": "🛡️",
+       "says_en": "I protect the cell house!",
+       "text_en": "The cell wall.",
+       "text_es": "La piel o muro protector de la célula.",
+       "body_en": "It protects the cell inside. It keeps bad things out.",
+       "body_es": "Protege el interior. Mantiene fuera las cosas malas.",
+       "clue_en": "I am the guard at the door choosing what can enter.",
+       "clue_es": "Soy el guardia en la puerta que elige quién entra.",
+       "why_es": "Como la piel nos protege, esto protege a la célula de peligros externos."
+      },
+      {
+       "id": "cyto",
+       "name": "Cytoplasm",
+       "emoji": "💧",
+       "says_en": "I am the space where everyone lives!",
+       "text_en": "The jelly filling.",
+       "text_es": "El relleno gelatinoso de la célula.",
+       "body_en": "It holds all parts in place. It lets things move inside.",
+       "body_es": "Sujeta todas las partes. Deja que las cosas se muevan dentro.",
+       "clue_en": "I am the jelly that fills the room and holds everything steady.",
+       "clue_es": "Soy la gelatina que llena el cuarto y sujeta todo.",
+       "why_es": "Es como el aire en una habitación, mantiene todo en su sitio."
+      }
+     ],
+     "fixed": [
+      "memb",
+      "cyto"
+     ],
+     "lbl": {
+      "memb": [
+       400,
+       476
+      ],
+      "cyto": [
+       255,
+       98
+      ]
+     },
+     "story": [
+      {
+       "part": "nuc",
+       "en": "The nucleus sends a plan to the cell.",
+       "es": "El núcleo envía un plan a la célula."
+      },
+      {
+       "part": "mito",
+       "en": "Mitochondria creates energy to start the work.",
+       "es": "La mitocondria crea energía para empezar a trabajar."
+      },
+      {
+       "part": "memb",
+       "en": "The membrane opens to let good nutrients in.",
+       "es": "La membrana se abre para dejar entrar nutrientes buenos."
+      },
+      {
+       "part": "cyto",
+       "en": "The cytoplasm keeps all parts working together safely.",
+       "es": "El citoplasma mantiene a todas las partes trabajando juntas."
+      }
+     ],
+     "outro_es": "¡Ahora ya sabes cómo trabaja esta pequeña fábrica de vida!"
+    }
+   }
+  },
+  "3": {
+   "summary_md": "## PLANTS\nScientists classify **plants** into two main groups based on how they reproduce: **seed plants** and **non-seed plants**.\n\n**Seed plants** are divided into:\n* **Angiosperms**: Also called **flowering plants** because they produce **flowers**. They produce **fruit** to hold and protect their **seeds**. The fruit grows from flowers, and seeds grow inside the fruit.\n* **Gymnosperms**: Also called **conifers** because they produce **cones**. Their **seeds** grow inside these cones. Some conifer seeds are called **nuts**.\n\n**Non-seed plants** do not make seeds. They are divided into:\n* **Ferns**: They have leaves called **fronds**. Ferns reproduce using a special cell called a **spore**. **Spore capsules** grow on the fronds. When they fall on the ground, a new plant develops.\n* **Mosses**: They do not have real roots. Instead, they are anchored to the ground by **rhizoids**.\n\n💡 Imagina que los angiospermas llevan sus semillas en una mochila protectora (el fruto), mientras que los gimnospermas las llevan al aire libre en una piña. Las esporas de los helechos son como diminutos paracaídas saltando de las hojas para crear plantas nuevas.\n\n## PHOTOSYNTHESIS\nPlants are **autotrophs**, which means they make their own food through a process called **photosynthesis**.\n\n1. Roots absorb **water** and **nutrients** from the soil to create **raw sap**.\n2. **Raw sap** travels up the stem to the **leaves**.\n3. In the leaves, **raw sap** mixes with **carbon dioxide** gas.\n4. **Sunlight** provides the energy for a chemical reaction.\n5. This reaction produces **elaborated sap** (the plant's food) and releases **oxygen** into the air.\n6. The **elaborated sap** is distributed throughout the entire plant to feed it.\n\n💡 La fotosíntesis es como cocinar en una cocina solar: la savia bruta es el agua, el dióxido de carbono es el ingrediente secreto y la luz del sol es el horno. Al final, la planta prepara su propia comida (savia elaborada) y nos regala aire limpio (oxígeno).",
+   "vocab": [
+    {
+     "en": "seed plants",
+     "es": "plantas con semillas"
+    },
+    {
+     "en": "angiosperms",
+     "es": "angiospermas"
+    },
+    {
+     "en": "gymnosperms",
+     "es": "gimnospermas"
+    },
+    {
+     "en": "fronds",
+     "es": "frondas (hojas de helecho)"
+    },
+    {
+     "en": "spore",
+     "es": "espora"
+    },
+    {
+     "en": "rhizoids",
+     "es": "rizoides"
+    },
+    {
+     "en": "autotrophs",
+     "es": "autótrofos"
+    },
+    {
+     "en": "raw sap",
+     "es": "savia bruta"
+    },
+    {
+     "en": "elaborated sap",
+     "es": "savia elaborada"
+    },
+    {
+     "en": "carbon dioxide",
+     "es": "dióxido de carbono"
+    }
+   ],
+   "schemes": [
+    {
+     "title": "PLANTS",
+     "instructions_es": "Completa el esquema sobre la clasificación de las plantas usando las palabras del banco. Lee con atención cada nivel.",
+     "layout": "tree",
+     "bank": [
+      "Angiosperms",
+      "Gymnosperms",
+      "cones",
+      "rhizoids",
+      "flowers",
+      "fruit",
+      "Ferns",
+      "Mosses",
+      "spore capsules"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Classification of Plants",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "Seed plants reproduce using seeds",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "___ produce seeds inside a fruit",
+       "answer": "Angiosperms",
+       "hint_es": "Piensa en el grupo de plantas con flores que contienen frutos."
+      },
+      {
+       "d": 3,
+       "text": "They produce seeds that grow inside the ___",
+       "answer": "fruit",
+       "hint_es": "Es la estructura comestible o protectora que rodea a la semilla."
+      },
+      {
+       "d": 3,
+       "text": "These plants produce ___ where seeds originate",
+       "answer": "flowers",
+       "hint_es": "Son las partes de colores vistosos donde empieza la reproducción."
+      },
+      {
+       "d": 2,
+       "text": "___ produce seeds inside non-fruit structures",
+       "answer": "Gymnosperms",
+       "hint_es": "Es el grupo de plantas como los pinos o abetos."
+      },
+      {
+       "d": 3,
+       "text": "Their seeds develop inside hard ___",
+       "answer": "cones",
+       "hint_es": "Son las estructuras duras típicas de las coníferas, como las piñas."
+      },
+      {
+       "d": 1,
+       "text": "Non-seed plants reproduce without seeds",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "___ have large leaves called fronds",
+       "answer": "Ferns",
+       "hint_es": "Son plantas sin flores muy comunes en bosques húmedos, llamadas helechos."
+      },
+      {
+       "d": 3,
+       "text": "Spores develop inside microscopic ___ on fronds",
+       "answer": "spore capsules",
+       "hint_es": "Nombre de las pequeñas bolsas tras las hojas donde se guardan las esporas."
+      },
+      {
+       "d": 2,
+       "text": "___ are small plants without real roots",
+       "answer": "Mosses",
+       "hint_es": "Es el grupo de plantas muy pequeñas y verdes que crecen en rocas o troncos."
+      },
+      {
+       "d": 3,
+       "text": "They anchor to the ground using tiny ___",
+       "answer": "rhizoids",
+       "hint_es": "Son los filamentos parecidos a raicillas que sujetan a estos vegetales."
+      },
+      {
+       "d": 3,
+       "text": "They absorb water directly through their surface",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "Plant adaptation to environments",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Different structures allow survival in dry or wet habitats",
+       "answer": "",
+       "hint_es": ""
+      }
+     ]
+    },
+    {
+     "title": "PHOTOSYNTHESIS",
+     "instructions_es": "Rellena los huecos sobre el proceso de la fotosíntesis. Recuerda cómo viaja la savia y qué elementos interactúan.",
+     "layout": "tree",
+     "bank": [
+      "carbon dioxide",
+      "oxygen",
+      "stems",
+      "autotrophs",
+      "leaves",
+      "elaborated sap",
+      "sunlight",
+      "raw sap"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "The Process of Photosynthesis",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 1,
+       "text": "Plants are ___ because they produce own food",
+       "answer": "autotrophs",
+       "hint_es": "Palabra técnica para los seres vivos capaces de fabricar su alimento."
+      },
+      {
+       "d": 2,
+       "text": "Absorption of water and mineral nutrients",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 3,
+       "text": "Roots absorb soil components to form ___",
+       "answer": "raw sap",
+       "hint_es": "Es la mezcla inicial de agua y sales minerales."
+      },
+      {
+       "d": 2,
+       "text": "Transport of nutrients to reaction sites",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 3,
+       "text": "Nutrients travel through the stem into the ___",
+       "answer": "leaves",
+       "hint_es": "Órgano verde de la planta donde ocurre principalmente la fotosíntesis."
+      },
+      {
+       "d": 1,
+       "text": "Chemical transformation inside the leaves",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Inputs required for the reaction",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 3,
+       "text": "Leaves absorb ___ from the atmosphere",
+       "answer": "carbon dioxide",
+       "hint_es": "Gas que las plantas toman del aire para realizar la mezcla."
+      },
+      {
+       "d": 2,
+       "text": "Outputs produced by the reaction",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 3,
+       "text": "Solar energy produces nutrient-rich ___",
+       "answer": "elaborated sap",
+       "hint_es": "Nombre del alimento completo procesado listo para la planta."
+      },
+      {
+       "d": 3,
+       "text": "The chemical process releases essential ___ gas",
+       "answer": "oxygen",
+       "hint_es": "Gas beneficioso que la planta expulsa al aire durante el proceso."
+      },
+      {
+       "d": 1,
+       "text": "Distribution of food throughout the organism",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 2,
+       "text": "Energy transport to every cell",
+       "answer": "",
+       "hint_es": ""
+      },
+      {
+       "d": 3,
+       "text": "Processed nutrients serve as vital plant food",
+       "answer": "",
+       "hint_es": ""
+      }
+     ]
+    }
+   ],
+   "test": [
+    {
+     "section": "PLANTS",
+     "q": "What main criterion is used to group plants into seed and non-seed categories?",
+     "options": [
+      "The total water their roots suck up from the ground.",
+      "The highest height their stems can grow in the forest.",
+      "The special parts they use to make new young plants.",
+      "The fast speed they move sugar sap through their stems."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las plantas se clasifican en plantas con semillas y sin semillas según la estructura que emplean para reproducirse. La opción A describe correctamente este criterio de clasificación."
+    },
+    {
+     "section": "PLANTS",
+     "q": "What main function do fruits perform in angiosperm plants?",
+     "options": [
+      "They hold the main plant tight into the deep brown soil.",
+      "They keep the growing seeds safe inside their soft bodies.",
+      "They take good mineral food right out of the wet dirt.",
+      "They push fresh carbon gas out into the warm summer air."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las angiospermas producen frutos con el fin específico de albergar y proteger sus semillas. Por tanto, la opción B es la correcta."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Why are angiosperms also commonly referred to as flowering plants?",
+     "options": [
+      "Their green stems absorb rich food through very thin leaves.",
+      "Their large woody cones open up to protect tiny seeds.",
+      "Their broad roots take in extra water from deep ground.",
+      "Their juicy fruits grow directly from colorful garden flowers."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Se las llama plantas con flores porque los frutos se desarrollan a partir de las flores. La opción C expresa este concepto exacto."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Where do seeds grow in angiosperm plants?",
+     "options": [
+      "Inside the tiny spore cases that hang under green fronds.",
+      "Inside the small hairy roots that hide below wet dirt.",
+      "Inside the sweet fruits that form after flowers bloom.",
+      "Inside the hard brown cones that grow on pine trees."
+     ],
+     "answer_idx": 2,
+     "explain_es": "En las angiospermas, las semillas se forman y crecen dentro del fruto. La respuesta correcta es la opción B."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Where do gymnosperms produce and store their seeds?",
+     "options": [
+      "Inside the hard brown cones that grow on the branches.",
+      "Inside the green sap tubes that run through the stem.",
+      "Inside the tiny spore dots that stick under the leaves.",
+      "Inside the soft sweet fruits that drop to the ground."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las gimnospermas producen sus semillas dentro de conos o piñas. La opción B explica correctamente este rasgo."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Why are gymnosperm plants often called conifers?",
+     "options": [
+      "Because they open bright red flowers in the spring sunshine.",
+      "Because they grow special hard cones to hold their seeds.",
+      "Because they have small soft hairs instead of real roots.",
+      "Because they make tiny spore dust instead of real seeds."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Reciben el nombre de coníferas porque desarrollan conos para albergar sus semillas. La opción B es la respuesta acertada."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Which statement about the seeds of conifers is correct?",
+     "options": [
+      "Every single conifer seed is grouped as a real nut.",
+      "A few conifer seeds are called nuts, but many are not.",
+      "No conifer seed can ever be called a real plant nut.",
+      "All conifer seeds must grow inside bright red fruits."
+     ],
+     "answer_idx": 1,
+     "explain_es": "El texto especifica que algunas semillas de coníferas se llaman frutos secos (nueces), pero no todas. La opción C es correcta."
+    },
+    {
+     "section": "PLANTS",
+     "q": "What specific term is used for the leaves of ferns?",
+     "options": [
+      "They are called tubers.",
+      "They are called fronds.",
+      "They are called spines.",
+      "They are called blades."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las hojas características de los helechos se denominan frondas (fronds). La opción C es el término correcto."
+    },
+    {
+     "section": "PLANTS",
+     "q": "What reproductive cells do ferns produce instead of seeds?",
+     "options": [
+      "They make green moss.",
+      "They make tiny spores.",
+      "They make soft pollen.",
+      "They make sweet nectar."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los helechos son plantas sin semillas que se reproducen mediante células especiales llamadas esporas. La opción B es la correcta."
+    },
+    {
+     "section": "PLANTS",
+     "q": "Where are spore capsules located on fern plants?",
+     "options": [
+      "Inside the sweet fruit made by bright flowers.",
+      "Around the small roots hidden in the dirt.",
+      "On the back side of their wide green fronds.",
+      "Inside the hard cones attached to tree trunks."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las cápsulas de esporas se forman y se encuentran en las frondas de los helechos. La opción A indica esta localización."
+    },
+    {
+     "section": "PLANTS",
+     "q": "How does a new fern plant develop in nature?",
+     "options": [
+      "A tiny spore drops onto wet soil and starts to grow.",
+      "A small seed drops from a cone and takes quick root.",
+      "A sweet fruit rots on top of soil and leaves roots.",
+      "A bright flower opens up and releases thick leaf sap."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Cuando las esporas caen al suelo, germinan y se desarrollan en una nueva planta. La opción C describe este proceso."
+    },
+    {
+     "section": "PLANTS",
+     "q": "How do mosses stay anchored to the ground without true roots?",
+     "options": [
+      "They press their large green leaves down into soft dirt.",
+      "They hold onto wet soil using small hair-like rhizoids.",
+      "They drop tiny dark spores that glue them to the rocks.",
+      "They grow thick woody cones around the base of stems."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Los musgos no tienen raíces verdaderas; se fijan al suelo mediante rizoides. La opción B contiene la respuesta correcta."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "What does it mean that plants are autotrophic organisms?",
+     "options": [
+      "They make their own food inside their green leaves.",
+      "They grow very well in dark places without any light.",
+      "They take sweet juices directly from other big trees.",
+      "They eat smaller living plants to get key nutrients."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Ser autótrofo significa que el organismo fabrica su propio alimento. La opción B define correctamente este término."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "How is raw sap produced inside a plant?",
+     "options": [
+      "Fronds soak up warm air and sunlight through pores.",
+      "Leaves push sweet food sap down into the hard stem.",
+      "Roots take in water and mineral salts from soft soil.",
+      "Cones mix clear water and gas inside small seeds."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La savia bruta se forma cuando las raíces absorben agua y nutrientes del suelo. La opción B es la respuesta adecuada."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "Where does raw sap travel to undergo photosynthesis?",
+     "options": [
+      "It stays inside rhizoids to store dark energy.",
+      "It flows into wooden cones to make new seeds.",
+      "It moves up the stem into the green leaves.",
+      "It moves down the roots into the deep soil."
+     ],
+     "answer_idx": 2,
+     "explain_es": "La savia bruta asciende por el tallo hasta llegar a las hojas, donde ocurre la fotosíntesis. La opción B es correcta."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "Which elements combine with raw sap during photosynthesis?",
+     "options": [
+      "Pure oxygen gas and tiny nutrients from floating spores.",
+      "Carbon dioxide gas and light energy from the bright sun.",
+      "Fresh nitrogen gas and water taken from root rhizoids.",
+      "Rich leaf sap energy and minerals from the dark dirt."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Durante la fotosíntesis, la savia bruta se combina con el dióxido de carbono y la energía del sol. La opción B es la correcta."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "What gas is released into the air as a result of photosynthesis?",
+     "options": [
+      "Plants let out fresh oxygen gas into the air.",
+      "Plants let out clean nitrogen gas into the air.",
+      "Plants let out warm water vapor into the air.",
+      "Plants let out carbon dioxide gas into the air."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Como resultado de la fotosíntesis, la planta produce savia elaborada y libera oxígeno. La opción C es la correcta."
+    },
+    {
+     "section": "PHOTOSYNTHESIS",
+     "q": "What is the primary function of elaborated sap in a plant?",
+     "options": [
+      "It carries sweet food energy to all parts of the plant.",
+      "It pulls carbon dioxide gas from the air into the leaves.",
+      "It keeps tiny seeds safe inside hard and woody pine cones.",
+      "It holds the plant deeply and firmly inside the dark dirt."
+     ],
+     "answer_idx": 0,
+     "explain_es": "La savia elaborada se distribuye por toda la planta para servirle de alimento. La opción B resume esta función."
+    }
+   ],
+   "test_bal": 1,
+   "journey": {
+    "0": {
+     "jv": 3,
+     "scene": "The Great Plant Kingdom",
+     "emoji": "🌿",
+     "story_es": "Érase una vez en el reino vegetal, donde las plantas se dividen en diferentes familias según cómo crecen y se reproducen.",
+     "traveler": "🌱",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌸</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌲</text></g><g id=\"p3\"><ellipse cx=\"220\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"115\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌿</text></g><g id=\"p4\"><ellipse cx=\"580\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d49b00\"/><rect x=\"475\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT3)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🟢</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Angiosperms",
+       "emoji": "🌸",
+       "says_en": "I make flowers and delicious fruit to protect my precious seeds!",
+       "text_en": "Flowering plants that produce fruit to hold and protect their seeds.",
+       "text_es": "Plantas con flores que producen frutos para guardar y proteger sus semillas.",
+       "body_en": "Angiosperms produce fruit that holds seeds, and this structure compares to a safe vault because it protects the next generation compared to non-flowering plants. The flower grows into a fruit, which helps disperse seeds effectively.",
+       "body_es": "Las angiospermas producen frutos que contienen semillas, protegiendo así a la nueva generación.",
+       "clue_en": "I am a plant group that produces colorful flowers and tasty fruit for my seeds.",
+       "clue_es": "Soy un grupo de plantas que produce flores coloridas y frutos sabrosos para mis semillas.",
+       "why_es": "La pista describe a las angiospermas porque menciona las flores y los frutos, que son sus características principales."
+      },
+      {
+       "id": "p2",
+       "name": "Gymnosperms",
+       "emoji": "🌲",
+       "says_en": "I am a conifer and I grow my seeds safely inside woody cones!",
+       "text_en": "Seed plants that produce seeds inside cones instead of flowers.",
+       "text_es": "Plantas con semillas que crecen dentro de conos en lugar de flores.",
+       "body_en": "Gymnosperms produce seeds inside hard cones, which causes the seeds to develop protected from harsh weather. Compared to angiosperms, they do not produce flowers or true fruits.",
+       "body_es": "Las gimnospermas producen semillas dentro de conos duros, protegiéndolas del clima.",
+       "clue_en": "I am a conifer plant that grows my seeds inside protective cones.",
+       "clue_es": "Soy una planta conífera que cultiva mis semillas dentro de conos protectores.",
+       "why_es": "Esta pista encaja con las gimnospermas porque habla de los conos protectores."
+      },
+      {
+       "id": "p3",
+       "name": "Ferns",
+       "emoji": "🌿",
+       "says_en": "I have special leaves called fronds and I grow from tiny spores!",
+       "text_en": "Non-seed plants with fronds that create special cells called spores.",
+       "text_es": "Plantas sin semillas con frondes que crean células especiales llamadas esporas.",
+       "body_en": "Ferns use fronds and spores to reproduce, which causes new plants to grow when spores fall on the ground. Unlike gymnosperms, they do not produce any seeds or cones.",
+       "body_es": "Los helechos usan frondes y esporas para reproducirse, haciendo que crezcan nuevas plantas.",
+       "clue_en": "I am a non-seed plant with fronds that releases tiny spores to reproduce.",
+       "clue_es": "Soy una planta sin semillas con frondes que libera diminutas esporas para reproducirse.",
+       "why_es": "Describe a los helechos porque menciona los frondes y las esporas."
+      },
+      {
+       "id": "p4",
+       "name": "Mosses",
+       "emoji": "🟢",
+       "says_en": "I am tiny, I have no roots, and I use rhizoids to stay on the ground!",
+       "text_en": "Small non-seed plants that lack roots and use rhizoids for anchorage.",
+       "text_es": "Pequeñas plantas sin semillas que no tienen raíces y usan rizoides.",
+       "body_en": "Mosses use rhizoids instead of roots to anchor themselves, which causes them to stay close to the ground. Because they lack true roots, they absorb water directly through their tiny structures.",
+       "body_es": "Los musgos usan rizoides en vez de raíces para anclarse al suelo.",
+       "clue_en": "I am a tiny non-seed plant that lacks true roots and uses rhizoids to hold on.",
+       "clue_es": "Soy una pequeña planta sin semillas que carece de raíces verdaderas y usa rizoides.",
+       "why_es": "La pista es perfecta para los musgos debido a la mención de la falta de raíces y el uso de rizoides."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "The traveler visits the Angiosperms, where bright flowers grow into sweet fruits protecting the seeds.",
+       "es": "El viajero visita las angiospermas, donde las flores brillantes se convierten en frutos dulces que protegen las semillas."
+      },
+      {
+       "part": "p2",
+       "en": "Next, it meets the Gymnosperms, majestic conifers holding their seeds safely inside hard woody cones.",
+       "es": "Luego, se encuentra con las gimnospermas, coníferas majestuosas que guardan sus semillas dentro de conos leñosos."
+      },
+      {
+       "part": "p3",
+       "en": "Moving on, the traveler discovers Ferns waving their green fronds and dropping tiny spores to the soil.",
+       "es": "Continuando, el viajero descubre helechos agitando sus frondes verdes y dejando caer diminutas esporas al suelo."
+      },
+      {
+       "part": "p4",
+       "en": "Finally, it finds tiny Mosses anchored tightly to the ground by simple rhizoids without any roots.",
+       "es": "Finalmente, encuentra pequeños musgos anclados firmemente al suelo mediante rizoides simples sin raíces."
+      }
+     ],
+     "outro_es": "¡Así es como el reino vegetal se clasifica en plantas con semillas y sin semillas!"
+    },
+    "1": {
+     "jv": 3,
+     "scene": "Photosynthesis in the Plant Cell",
+     "emoji": "☀️",
+     "story_es": "Érase una vez en una colorida célula vegetal, donde diminutos rayos de sol y valientes moléculas de agua se unían para fabricar un delicioso banquete verde.",
+     "traveler": "🍃",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs>\n<linearGradient id=\"gShell\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#46d3bf\" /><stop offset=\"1\" stop-color=\"#157a76\" /></linearGradient>\n<radialGradient id=\"gCut\" cx=\".42\" cy=\".38\" r=\".75\"><stop offset=\"0\" stop-color=\"#6f56a8\" /><stop offset=\"1\" stop-color=\"#3a2b63\" /></radialGradient>\n<radialGradient id=\"gNuc\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#fff6a8\" /><stop offset=\".6\" stop-color=\"#f5cd4a\" /><stop offset=\"1\" stop-color=\"#d9a21f\" /></radialGradient>\n<radialGradient id=\"gNcl\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#c9f78d\" /><stop offset=\"1\" stop-color=\"#37b24a\" /></radialGradient>\n<linearGradient id=\"gMito\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff9a9a\" /><stop offset=\"1\" stop-color=\"#c64a5c\" /></linearGradient>\n<linearGradient id=\"gGol\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffc88a\" /><stop offset=\"1\" stop-color=\"#ee8a3e\" /></linearGradient>\n<radialGradient id=\"gVes\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#d9f3fb\" /><stop offset=\"1\" stop-color=\"#63b9dc\" /></radialGradient>\n<linearGradient id=\"gCen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff8a8a\" /><stop offset=\"1\" stop-color=\"#bf3b3b\" /></linearGradient>\n<linearGradient id=\"gWall\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a6e08f\" /><stop offset=\"1\" stop-color=\"#5fb36a\" /></linearGradient>\n<radialGradient id=\"gPlantCut\" cx=\".4\" cy=\".35\" r=\".8\"><stop offset=\"0\" stop-color=\"#f3fbe6\" /><stop offset=\"1\" stop-color=\"#cfe9c4\" /></radialGradient>\n<linearGradient id=\"gChl\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7ee07a\" /><stop offset=\"1\" stop-color=\"#2d9a43\" /></linearGradient>\n<radialGradient id=\"gCvac\" cx=\".4\" cy=\".3\" r=\".9\"><stop offset=\"0\" stop-color=\"#e6f7fd\" /><stop offset=\"1\" stop-color=\"#86cde8\" /></radialGradient>\n</defs><g id=\"bg\"><ellipse cx=\"410\" cy=\"500\" rx=\"300\" ry=\"12\" fill=\"#000\" opacity=\".12\" /></g><g id=\"wall\"><rect x=\"90\" y=\"70\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"88\" y=\"68\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"86\" y=\"66\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"84\" y=\"64\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"82\" y=\"62\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"80\" y=\"60\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"78\" y=\"58\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"76\" y=\"56\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"74\" y=\"54\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"72\" y=\"52\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"70\" y=\"50\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"68\" y=\"48\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"66\" y=\"46\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"64\" y=\"44\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"62\" y=\"42\" width=\"620\" height=\"390\" rx=\"44\" fill=\"#2f6f46\" /><rect x=\"60\" y=\"40\" width=\"620\" height=\"390\" rx=\"44\" fill=\"url(#gWall)\" stroke=\"#2c7a46\" stroke-width=\"5\" /></g><g id=\"memb\"><rect x=\"80\" y=\"60\" width=\"580\" height=\"350\" rx=\"32\" fill=\"#f6c453\" stroke=\"#c9902a\" stroke-width=\"3\" /></g><g id=\"cyto\"><rect x=\"96\" y=\"76\" width=\"548\" height=\"318\" rx=\"24\" fill=\"url(#gPlantCut)\" /></g><g id=\"cvac\"><g transform=\"translate(450 292) rotate(0) scale(1.0)\"><ellipse rx=\"150\" ry=\"84\" fill=\"url(#gCvac)\" stroke=\"#4ea9cf\" stroke-width=\"5\" /><ellipse cx=\"-50\" cy=\"-44\" rx=\"48\" ry=\"12\" fill=\"#fff\" opacity=\".6\" transform=\"rotate(-12 -50 -44)\" /></g></g><g id=\"nuc\"><g transform=\"translate(235 185) rotate(0) scale(0.66)\"><ellipse rx=\"112\" ry=\"90\" fill=\"url(#gNuc)\" stroke=\"#c28d12\" stroke-width=\"5\" /><circle cx=\"112.0\" cy=\"0.0\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"98.9\" cy=\"42.3\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"62.6\" cy=\"74.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"11.7\" cy=\"89.5\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-42.0\" cy=\"83.4\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-85.8\" cy=\"57.9\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-109.6\" cy=\"18.7\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-107.7\" cy=\"-24.8\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-80.6\" cy=\"-62.5\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"-34.6\" cy=\"-85.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"19.4\" cy=\"-88.6\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"69.0\" cy=\"-70.9\" r=\"3.2\" fill=\"#b8820f\" /><circle cx=\"102.3\" cy=\"-36.6\" r=\"3.2\" fill=\"#b8820f\" /><ellipse cy=\"8\" rx=\"88\" ry=\"68\" fill=\"#fff6c2\" stroke=\"#e3b53a\" stroke-width=\"3\" /><path d=\"M-68,-22 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M-60,34 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M20,-42 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><path d=\"M24,40 q7,-10 14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#e0b030\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><circle cx=\"6\" cy=\"14\" r=\"36\" fill=\"url(#gNcl)\" stroke=\"#2f9a3a\" stroke-width=\"3\" /><ellipse cx=\"-4\" cy=\"2\" rx=\"13\" ry=\"7\" fill=\"#fff\" opacity=\".6\" transform=\"rotate(-30 -4 2)\" /></g></g><g id=\"chlo\"><g transform=\"translate(475 130) rotate(0) scale(0.95)\"><g transform=\"translate(0 0) rotate(-12) scale(1)\"><ellipse rx=\"56\" ry=\"31\" fill=\"url(#gChl)\" stroke=\"#1d7a33\" stroke-width=\"4\" /><rect x=\"-26\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-26\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-26\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><ellipse cx=\"-20\" cy=\"-19\" rx=\"20\" ry=\"4.5\" fill=\"#fff\" opacity=\".45\" /></g><g transform=\"translate(56 52) rotate(14) scale(0.9)\"><ellipse rx=\"56\" ry=\"31\" fill=\"url(#gChl)\" stroke=\"#1d7a33\" stroke-width=\"4\" /><rect x=\"-26\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-26\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-26\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"-8\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"-9\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"-2\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><rect x=\"10\" y=\"5\" width=\"14\" height=\"5\" rx=\"2\" fill=\"#17692b\" /><ellipse cx=\"-20\" cy=\"-19\" rx=\"20\" ry=\"4.5\" fill=\"#fff\" opacity=\".45\" /></g></g></g></svg>",
+     "parts": [
+      {
+       "id": "wall",
+       "name": "Cell wall",
+       "emoji": "🧱",
+       "says_en": "I am the tough brick wall that protects our little green factory!",
+       "text_en": "The rigid outer layer surrounding the plant cell.",
+       "text_es": "La capa exterior rígida que rodea y protege la célula vegetal, como el muro de un castillo.",
+       "body_en": "Compared to animal cells, this rigid wall protects the plant and gives it structure. Because it is strong, the plant stays upright.",
+       "body_es": "En comparación con las células animales, esta pared rígida protege la planta y le da estructura para mantenerse en pie.",
+       "clue_en": "I am the tough outer layer that keeps the cell safe and upright.",
+       "clue_es": "Soy la capa exterior dura que mantiene la célula segura y erguida.",
+       "why_es": "Porque el muro exterior actúa como una armadura fuerte que protege toda la fábrica por fuera."
+      },
+      {
+       "id": "chlo",
+       "name": "Chloroplasts",
+       "emoji": "🔋",
+       "says_en": "I capture the bright energy of the sun to cook up amazing food!",
+       "text_en": "Special green parts that capture sunlight for photosynthesis.",
+       "text_es": "Partes verdes especiales que atrapan la luz del sol para hacer la fotosíntesis.",
+       "body_en": "Chloroplasts capture sunlight energy, which causes the raw sap and carbon dioxide to turn into elaborated sap. Without chloroplasts, the plant cannot make food.",
+       "body_es": "Los cloroplastos capturan la energía solar, lo que hace que la savia bruta y el dióxido de carbono se conviertan en alimento. Sin ellos, la planta no puede alimentarse.",
+       "clue_en": "I am the green solar panel that catches the sun's energy.",
+       "clue_es": "Soy el panel solar verde que atrapa la energía del sol.",
+       "why_es": "Porque tienen color verde y absorben la luz solar como pequeños paneles."
+      },
+      {
+       "id": "cyto",
+       "name": "Cytoplasm",
+       "emoji": "🌊",
+       "says_en": "I am the watery jelly where all the magical mixing happens!",
+       "text_en": "The jelly-like fluid inside the cell where reactions take place.",
+       "text_es": "El líquido gelatinoso dentro de la célula donde ocurren las reacciones.",
+       "body_en": "Because it fills the cell, materials like water and nutrients travel easily through it to reach different parts. It supports all the tiny worker parts inside.",
+       "body_es": "Como llena la célula, los materiales viajan fácilmente a través de él para llegar a todas partes y apoya a los orgánulos.",
+       "clue_en": "I am the jelly fluid that fills the cell and helps materials travel.",
+       "clue_es": "Soy el líquido gelatinoso que llena la célula y ayuda a viajar a los materiales.",
+       "why_es": "Porque es el gel acuoso que ocupa el espacio interior y conecta todo."
+      },
+      {
+       "id": "nuc",
+       "name": "Nucleus",
+       "emoji": "👑",
+       "says_en": "I am the smart brain that gives instructions to the whole cell!",
+       "text_en": "The control center of the cell.",
+       "text_es": "El centro de control de la célula.",
+       "body_en": "The nucleus controls all activities in the cell, ensuring that photosynthesis and growth happen correctly. It acts like the captain of a ship.",
+       "body_es": "El núcleo controla todas las actividades de la célula, asegurando que la fotosíntesis ocurra correctamente como el capitán de un barco.",
+       "clue_en": "I am the control center that gives orders to the whole cell.",
+       "clue_es": "Soy el centro de control que da órdenes a toda la célula.",
+       "why_es": "Porque guarda la información importante y dirige el funcionamiento."
+      },
+      {
+       "id": "cvac",
+       "name": "Central vacuole",
+       "emoji": "🫙",
+       "says_en": "I store water and nutrients so the plant never gets thirsty!",
+       "text_en": "A large storage sac inside the plant cell.",
+       "text_es": "Un gran saco de almacenamiento dentro de la célula vegetal.",
+       "body_en": "Compared to small vacuoles, this large central vacuole stores water and nutrients absorbed by the roots. It keeps the cell plump and full of supplies.",
+       "body_es": "En comparación con las vacuolas pequeñas, esta gran vacuola almacena agua y nutrientes absorbidos por las raíces, manteniendo la célula llena de suministros.",
+       "clue_en": "I am the giant storage bag that holds water and nutrients.",
+       "clue_es": "Soy la bolsa de almacenamiento gigante que guarda agua y nutrientes.",
+       "why_es": "Porque funciona como un gran depósito o despensa de líquidos y sustancias."
+      }
+     ],
+     "fixed": [
+      "wall",
+      "cyto"
+     ],
+     "lbl": {
+      "wall": [
+       370,
+       420
+      ],
+      "cyto": [
+       570,
+       385
+      ]
+     },
+     "story": [
+      {
+       "part": "cvac",
+       "en": "Water and nutrients travel up from the roots and arrive at the central vacuole to be stored.",
+       "es": "El agua y los nutrientes suben desde las raíces y llegan a la gran vacuola para ser almacenados."
+      },
+      {
+       "part": "nuc",
+       "en": "The nucleus sends instructions to start the photosynthesis process in the leaves.",
+       "es": "El núcleo envía instrucciones para comenzar el proceso de fotosíntesis en las hojas."
+      },
+      {
+       "part": "chlo",
+       "en": "Chloroplasts capture the energy of the sun, mixing raw sap and carbon dioxide.",
+       "es": "Los cloroplastos capturan la energía del sol, mezclando la savia bruta y el dióxido de carbono."
+      },
+      {
+       "part": "cyto",
+       "en": "Inside the cytoplasm, this reaction produces elaborated sap for food and releases oxygen.",
+       "es": "Dentro del citoplasma, esta reacción produce savia elaborada como alimento y libera oxígeno."
+      }
+     ],
+     "outro_es": "¡Y así es como las plantas fabrican su propio alimento gracias a la maravillosa magia de la fotosíntesis!"
+    }
+   }
+  }
+ },
+ "progress": {
+  "1": {
+   "fases": {
+    "summary": true
+   }
+  }
+ },
+ "plan": {
+  "1": {
+   "sections": [
+    "ORGANIZATION",
+    "MONERA"
+   ],
+   "text": "## ORGANIZATION\nClassification is an orderly way of understanding the world around us.\nOver time, biologists have classified the different forms of life on Earth according to different models. The first classification of kingdoms was proposed by Aristotle, who classified the different beings into three groups: animals, plants and minerals.\n\n## MONERA\nMonera is the most ancient group of organisms on Earth, as well as the most numerous. In general, all bacteria are unicellular prokaryotic organisms, which means that they consist of a single cell that does not have a nucleus.\nSince monerans are prokaryotes, like bacteria, they have no membrane-bound organelles. They are also microscopic and usually live in moist environments. For example, we can find monerans within bodies of animals and plants, and in hot springs. Some bacteria are shaped like spheres (cocci); others are curved or wavy like spirals (spirilla); and others are rod-shaped (bacilli), the most common form.\nCOCCI: Diplococci (Streptococcus pneumoniae), Tetrad, Staphylococci (Staphylococcus aureus), Sarcina (Sarcina ventriculi), Streptococci (Streptococcus pyogenes).\nBACILLI: Chain of bacilli (Bacillus anthracis), Flagellate rods (Salmonella typhi), Spore-former (Clostridium botulinum).\nOTHERS: Vibrios (Vibrio cholerae), Spirilla (Helicobacter pylori), Spirochetes (Treponema pallidum).\nSome bacteria are beneficial to us, such as those found in yoghurt, but others can be harmful to our health.\nWE'RE THE GOOD FELLAS! L. acidophilus, B. longum.\nWE'RE MEAN AND UGLY! M. tuberculosis, Clostridium tetani.\nNote that the term Monera is no longer used by many scientists, because they have found that the two groups that make up this kingdom, archaea and bacteria, aren't as closely related as once thought. ather, archaea are closer to eukaryotes than they are to bacteria."
+  },
+  "2": {
+   "sections": [
+    "PROTIST",
+    "FUNGI",
+    "EXERCISE 1: ORGANIZATION"
+   ],
+   "text": "## PROTIST\nIt is a very diverse kingdom. The only thing protists often have in common is that they cannot be classified as a plant, animal, or fungus. They are mostly unicellular, but some, like algae, are multicellular. Kelp, or 'seaweed,' is a large multicellular protist that provides food, shelter, and oxygen for numerous underwater ecosystems. Even though kelp resembles a plnt, it is not classified whithn Kingdom Plantae because it lacks the cellular complexity of plant cells.\nProtists can be heterotrophic, which means they obtain the energy they need to live by consuming other organisms. They can also be autotrophic, which means they obtain energy from the environment through photosynthesis.\n\n## FUNGI\nMembers of the kingdom Fungi are eukaryotes, meaning they have complex cells with a nucleus and organelles. These organisms share characteristics with the Animalia and Plantae kingdoms, so it was necessary to integrate them into a separate kingdom.\nMost are multicellular, with the exception of single-celled yeast. Structurally, fung are made up of individual feathery filaments called hyphae. The hyphae are grouped together to form a conglomerate called the mycelium.\nAll fungi are heterotrophic, meaning that they cannot make their own food like plants. Like a parasite inside a body, they grow on organisms and absorb their nutrients.\nThe Digestion in fungi is external. They secrete enzymes that convert food macromolecules into simpler molecules.\n\n## EXERCISE 1: ORGANIZATION\nA. Complete the sentences.\nWord bank: classification - Monera - Protists - Fungi - unicellular - nucleus\n1. Classification is a way of organizing living things.\n2. Most bacteria belong to Monera.\n3. Protists are mostly unicellular organisms.\n4. Fungi have cells with a nucleus.\n5. Monera organisms do not have a nucleus.\n6. Some protists can make their own food.\nB. Write TRUE or FALSE.\n1. All fungi can make their own food.\n2. Bacteria are unicellular organisms.\n3. Kelp is a plant.\n4. Yeast is a fungus.\n5. Protists can be autotrophic or heterotrophic.\nC. Match.\nAmoeba - a) Monera\nParamecium - b) Fungi\nYeast - c) Protist\nBacteria - d) Protist"
+  },
+  "3": {
+   "sections": [
+    "PLANTS",
+    "PHOTOSYNTHESIS"
+   ],
+   "text": "## PLANTS\nSince we have already studied how plants work, we are going to focus this unit on how they are classified.\nSeed plants -> Angiosperms: They produce fruit to hold and protect their seeds. They are also called flowering plants (because they produce flowers). Fruit grows from flowers and the seeds grow inside the fruit.\nSeed plants -> Gymnosperms: They produce seeds that grow inside cones. They are called conifers (because they grow cones). The seeds grow inside the cone and some conifer seeds are called nuts (but not all).\nNon-seed plants -> Ferns: Ferns have fronds, which are their leaves. They create a special cell called spore. Spore capsules grow on the fronds and when they fall on the ground, they grow and develop into a new plant.\nNon-seed plants -> Mosses: They don't have roots and are anchored to the ground by rhizoids.\n\n## PHOTOSYNTHESIS\nAs you already know, plants are autotrophs, which means they make their own food. The roots absorb water and nutrients to make the raw sap. The raw sap travels up the stem to the leaves (where photosynthesis will take place).\n\nThe mixture of raw sap and carbon dioxide together with the energy of the sun causes the elaborated sap to be produced and oxygen to be released.\n\nThe elaborated sap is distributed throughout the plant serving as food."
+  }
+ },
+ "base_ts": 1795871516.4130118,
+ "summary_all": {
+  "summary_md": "## ORGANIZATION\nClassification is an orderly way of understanding the world. Aristotle made the first groups: animals, plants, and minerals. Biologists use these groups to study life.\n\n💡 La clasificación es como ordenar tu habitación: pones los juguetes en una caja y la ropa en otra para encontrar todo más rápido y entender el mundo.\n\n## MONERA\nMonera are the most ancient and numerous organisms. All bacteria are **unicellular** **prokaryotic** organisms with no nucleus. They live in moist places. Shapes are spheres (**cocci**), spirals (**spirilla**), and rods (**bacilli**). **Cocci** include Diplococci (Streptococcus pneumoniae), Tetrad, Staphylococci (Staphylococcus aureus), Sarcina (Sarcina ventriculi), and Streptococci (Streptococcus pyogenes). **Bacilli** include Chain of bacilli (Bacillus anthracis), Flagellate rods (Salmonella typhi), and Spore-former (Clostridium botulinum). Others are Vibrios (Vibrio cholerae), Spirilla (Helicobacter pylori), and Spirochetes (Treponema pallidum). Some are good like L. acidophilus and B. longum, while M. tuberculosis and Clostridium tetani are bad. Archaea and bacteria are different groups now.\n\n💡 Las bacterias son como pequeños soldaditos sin oficina central (núcleo): algunos ayudan a hacer yogur y otros nos hacen enfermar.\n\n## PROTIST\nProtists are very diverse. They are not plants, animals, or fungi. Most are **unicellular**, but some like algae are **multicellular**. Kelp or seaweed provides food and oxygen. Protists can be **heterotrophic** or **autotrophic**.\n\n💡 Los protistas son como los niños nuevos del colegio que no encajan en ningún equipo fijo: algunos hacen su propia comida y otros la buscan.\n\n## FUNGI\nFungi are **eukaryotes** with complex cells. Most are **multicellular**, except yeast. They have **hyphae** that form the **mycelium**. All fungi are **heterotrophic**. Digestion is external.\n\n💡 Los hongos son como esponjas mágicas: echan jugos fuera para disolver la comida y luego absorben los nutrientes por todo su cuerpo.\n\n## EXERCISE 1: ORGANIZATION\nA. Complete: classification, Monera, Protists, Fungi, unicellular, nucleus. 1. Classification. 2. Monera. 3. Unicellular. 4. Nucleus. 5. Nucleus. 6. Food. B. TRUE or FALSE: 1. False. 2. True. 3. False. 4. True. 5. True. C. Match: Amoeba and Paramecium are Protist. Yeast is Fungi. Bacteria is Monera.\n\n💡 Esta sección es como un juego de preguntas para comprobar si has guardado bien toda la información en tu cerebro.\n\n## PLANTS\nSeed plants include **angiosperms** that produce fruit and flowers, and **gymnosperms** that have seeds in cones. Non-seed plants include **ferns** with fronds and spores, and **mosses** with rhizoids.\n\n💡 Las plantas son como fábricas con diferentes departamentos: unas tienen flores bonitas y frutos, otras piñas, y las más pequeñas usan esporas.\n\n## PHOTOSYNTHESIS\nPlants are **autotrophs**. Roots absorb water and minerals to make raw sap. Raw sap goes up the stem. With carbon dioxide and sun energy, the plant makes elaborated sap and releases oxygen.\n\n💡 La fotosíntesis es como una cocina mágica donde la planta usa agua, aire y luz solar para cocinar su propia comida y darnos oxígeno.",
+  "vocab": [
+   {
+    "en": "Classification",
+    "es": "Clasificación"
+   },
+   {
+    "en": "Unicellular",
+    "es": "Unicelular"
+   },
+   {
+    "en": "Prokaryotic",
+    "es": "Procariota"
+   },
+   {
+    "en": "Cocci",
+    "es": "Cocos"
+   },
+   {
+    "en": "Spirilla",
+    "es": "Espirilos"
+   },
+   {
+    "en": "Bacilli",
+    "es": "Bacilos"
+   },
+   {
+    "en": "Multicellular",
+    "es": "Pluricelular"
+   },
+   {
+    "en": "Heterotrophic",
+    "es": "Heterótrofo"
+   },
+   {
+    "en": "Autotrophic",
+    "es": "Autótrofo"
+   },
+   {
+    "en": "Eukaryotes",
+    "es": "Eucariotas"
+   },
+   {
+    "en": "Hyphae",
+    "es": "Hifas"
+   },
+   {
+    "en": "Mycelium",
+    "es": "Micelio"
+   },
+   {
+    "en": "Angiosperms",
+    "es": "Angiospermas"
+   },
+   {
+    "en": "Gymnosperms",
+    "es": "Gimnospermas"
+   },
+   {
+    "en": "Ferns",
+    "es": "Helechos"
+   },
+   {
+    "en": "Mosses",
+    "es": "Musgos"
+   },
+   {
+    "en": "Spore",
+    "es": "Espora"
+   },
+   {
+    "en": "Rhizoids",
+    "es": "Rizoides"
+   },
+   {
+    "en": "Raw sap",
+    "es": "Savia bruta"
+   },
+   {
+    "en": "Elaborated sap",
+    "es": "Savia elaborada"
+   },
+   {
+    "en": "Oxygen",
+    "es": "Oxígeno"
+   }
+  ]
+ },
+ "last": 1,
+ "photos": {
+  "1": [
+   {
+    "jv": 3,
+    "scene": "Kingdom Monera - Bacteria",
+    "emoji": "🦠",
+    "story_es": "Érase una vez una pequeña bacteria viajando por un mundo invisible. Vamos a descubrir cómo funciona esta diminuta célula por dentro.",
+    "traveler": "🚗",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><g id=\"bg\"><!--FIG--></g><g id=\"hz3\"><rect class=\"hl\" x=\"215.2\" y=\"252.7\" width=\"394.4\" height=\"139.9\" rx=\"42.0\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz1\"><rect class=\"hl\" x=\"184.0\" y=\"169.5\" width=\"449.6\" height=\"81.6\" rx=\"24.5\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz2\"><rect class=\"hl\" x=\"189.6\" y=\"195.5\" width=\"435.2\" height=\"67.6\" rx=\"20.3\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz4\"><rect class=\"hl\" x=\"342.4\" y=\"221.5\" width=\"168.0\" height=\"101.9\" rx=\"30.6\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz5\"><rect class=\"hl\" x=\"607.2\" y=\"265.2\" width=\"183.2\" height=\"58.2\" rx=\"17.5\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g></svg>",
+    "parts": [
+     {
+      "id": "hz1",
+      "name": "Capsule",
+      "emoji": "🛡️",
+      "says_en": "I am your strong shield!",
+      "text_en": "Outer protective layer of the bacterium.",
+      "text_es": "Es la capa protectora exterior, como el armazón de un coche.",
+      "body_en": "It protects the cell from danger.",
+      "body_es": "Protege a la célula de peligros externos.",
+      "clue_en": "I protect the outside like a helmet.",
+      "clue_es": "Protejo el exterior como un casco.",
+      "why_es": "Es la capa más externa que defiende a la bacteria."
+     },
+     {
+      "id": "hz2",
+      "name": "Cell wall",
+      "emoji": "🧱",
+      "says_en": "I keep our shape rigid!",
+      "text_en": "Strong rigid layer under the capsule.",
+      "text_es": "Capa fuerte y rígida debajo de la cápsula, como los ladrillos de una casa.",
+      "body_en": "It gives shape and support to the cell.",
+      "body_es": "Da forma y soporte a la célula.",
+      "clue_en": "I am a rigid wall keeping shape.",
+      "clue_es": "Soy un muro rígido que mantiene la forma.",
+      "why_es": "Proporciona la estructura sólida a la bacteria."
+     },
+     {
+      "id": "hz3",
+      "name": "Cytoplasm",
+      "emoji": "🌊",
+      "says_en": "I am the jelly inside!",
+      "text_en": "Jelly-like fluid filling the cell.",
+      "text_es": "Líquido gelatinoso que llena el interior, como una piscina de gelatina.",
+      "body_en": "It holds all parts together.",
+      "body_es": "Mantiene todas las partes juntas.",
+      "clue_en": "I am the inner jelly where things float.",
+      "clue_es": "Soy la gelatina interior donde flotan las cosas.",
+      "why_es": "Es el medio fluido donde ocurren las actividades."
+     },
+     {
+      "id": "hz4",
+      "name": "Nucleoid (DNA)",
+      "emoji": "📜",
+      "says_en": "I am the boss instructions!",
+      "text_en": "Region containing the bacterial DNA.",
+      "text_es": "Zona que contiene el ADN, como un libro de instrucciones mágico.",
+      "body_en": "It controls all cell activities.",
+      "body_es": "Controla todas las actividades de la célula.",
+      "clue_en": "I hold the secrets and instructions.",
+      "clue_es": "Guardo los secretos y las instrucciones.",
+      "why_es": "Contiene el material genético principal."
+     },
+     {
+      "id": "hz5",
+      "name": "Flagellum",
+      "emoji": "🚀",
+      "says_en": "I help you swim fast!",
+      "text_en": "Whip-like tail for movement.",
+      "text_es": "Cola en forma de látigo para moverse, como el motor de una barca.",
+      "body_en": "It helps the bacterium move around.",
+      "body_es": "Ayuda a la bacteria a desplazarse.",
+      "clue_en": "I am a long tail that swims.",
+      "clue_es": "Soy una cola larga que nada.",
+      "why_es": "Propulsa a la bacteria a través del líquido."
+     }
+    ],
+    "fixed": [],
+    "lbl": {
+     "hz3": [
+      308,
+      314
+     ],
+     "hz1": [
+      351,
+      180
+     ],
+     "hz2": [
+      268,
+      222
+     ],
+     "hz4": [
+      421,
+      270
+     ],
+     "hz5": [
+      694,
+      295
+     ]
+    },
+    "badge": true,
+    "story": [
+     {
+      "part": "hz1",
+      "en": "The capsule protects the bacterium from outside danger.",
+      "es": "La cápsula protege a la bacteria de peligros externos."
+     },
+     {
+      "part": "hz2",
+      "en": "The cell wall keeps the cell strong and rigid.",
+      "es": "La pared celular mantiene la célula fuerte y rígida."
+     },
+     {
+      "part": "hz3",
+      "en": "Inside, the cytoplasm holds everything in place.",
+      "es": "Dentro, el citoplasma mantiene todo en su lugar."
+     },
+     {
+      "part": "hz4",
+      "en": "The nucleoid gives the instructions for life.",
+      "es": "El nucleoide da las instrucciones para la vida."
+     },
+     {
+      "part": "hz5",
+      "en": "Finally, the flagellum pushes the cell to swim away.",
+      "es": "Finalmente, el flagelo empuja a la célula para nadar lejos."
+     }
+    ],
+    "outro_es": "¡Así es como una bacteria vive y se mueve en su mundo invisible!",
+    "photo": "1_1795873612107.svg",
+    "fw": 800.0,
+    "fh": 520.0
+   },
+   {
+    "jv": 3,
+    "scene": "Kingdom Fungi",
+    "emoji": "🍄",
+    "story_es": "Érase una vez en un bosque mágico, un pequeño viajero exploró el fantástico reino de los hongos para descubrir cómo viven y crecen.",
+    "traveler": "🍄",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><g id=\"bg\"><!--FIG--></g><g id=\"hz5\"><rect class=\"hl\" x=\"100.8\" y=\"335.4\" width=\"648.0\" height=\"168.5\" rx=\"50.5\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz1\"><rect class=\"hl\" x=\"119.2\" y=\"168.0\" width=\"241.6\" height=\"65.5\" rx=\"19.7\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz3\"><rect class=\"hl\" x=\"181.6\" y=\"268.3\" width=\"123.2\" height=\"47.8\" rx=\"14.4\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz4\"><rect class=\"hl\" x=\"225.6\" y=\"235.0\" width=\"50.4\" height=\"73.8\" rx=\"15.1\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz2\"><rect class=\"hl\" x=\"175.2\" y=\"213.3\" width=\"79.2\" height=\"46.0\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g></svg>",
+    "parts": [
+     {
+      "id": "hz1",
+      "name": "Cap",
+      "emoji": "☂️",
+      "says_en": "I am the big umbrella protecting us!",
+      "text_en": "It is the top part of the mushroom.",
+      "text_es": "Es la parte superior del hongo, como un sombrero.",
+      "body_en": "It protects the spores from rain like an umbrella.",
+      "body_es": "Protege las esporas de la lluvia como un paraguas.",
+      "clue_en": "I am the umbrella at the top.",
+      "clue_es": "Soy el paraguas de la parte superior.",
+      "why_es": "Describe al sombrero porque está arriba y tiene forma de paraguas."
+     },
+     {
+      "id": "hz2",
+      "name": "Gills",
+      "emoji": "📊",
+      "says_en": "I make tiny seeds called spores!",
+      "text_en": "They are lines under the cap.",
+      "text_es": "Son pequeñas líneas debajo del sombrero.",
+      "body_en": "They produce spores to make new mushrooms grow.",
+      "body_es": "Producen esporas para que crezcan nuevos hongos.",
+      "clue_en": "We are the lines under the umbrella.",
+      "clue_es": "Somos las líneas debajo del paraguas.",
+      "why_es": "Describe a las láminas porque se encuentran justo debajo del sombrero."
+     },
+     {
+      "id": "hz3",
+      "name": "Spores",
+      "emoji": "✨",
+      "says_en": "I fly away to travel!",
+      "text_en": "They are tiny seed-like cells.",
+      "text_es": "Son células diminutas parecidas a semillas.",
+      "body_en": "They travel in the wind to grow new fungi.",
+      "body_es": "Viajan en el viento para hacer crecer nuevos hongos.",
+      "clue_en": "I am a flying tiny seed.",
+      "clue_es": "Soy una pequeña semilla voladora.",
+      "why_es": "Describe las esporas porque viajan por el aire como semillas."
+     },
+     {
+      "id": "hz4",
+      "name": "Stem",
+      "emoji": "🪵",
+      "says_en": "I am the strong column!",
+      "text_en": "It is the long stalk.",
+      "text_es": "Es el tallo largo y vertical.",
+      "body_en": "It holds the cap high up in the air.",
+      "body_es": "Sostiene el sombrero bien alto en el aire.",
+      "clue_en": "I am the long neck holding the top.",
+      "clue_es": "Soy el cuello largo que sostiene la parte superior.",
+      "why_es": "Describe el tallo porque conecta el suelo con el sombrero."
+     },
+     {
+      "id": "hz5",
+      "name": "Mycelium",
+      "emoji": "🕸️",
+      "says_en": "I drink water from the soil!",
+      "text_en": "It is the net of underground threads.",
+      "text_es": "Es una red de hilos subterráneos.",
+      "body_en": "It absorbs food and water for the whole mushroom.",
+      "body_es": "Absorbe comida y agua para todo el hongo.",
+      "clue_en": "I am the hidden underground roots.",
+      "clue_es": "Soy las raíces subterráneas ocultas.",
+      "why_es": "Describe el micelio porque está bajo tierra como una red de raíces."
+     }
+    ],
+    "fixed": [],
+    "lbl": {
+     "hz5": [
+      417,
+      419
+     ],
+     "hz1": [
+      206,
+      194
+     ],
+     "hz3": [
+      268,
+      289
+     ],
+     "hz4": [
+      249,
+      271
+     ],
+     "hz2": [
+      215,
+      236
+     ]
+    },
+    "badge": true,
+    "story": [
+     {
+      "part": "hz5",
+      "en": "The mycelium drinks water from the damp soil.",
+      "es": "El micelio bebe agua del suelo húmedo."
+     },
+     {
+      "part": "hz4",
+      "en": "The stem lifts the cap high into the air.",
+      "es": "El tallo levanta el sombrero alto en el aire."
+     },
+     {
+      "part": "hz1",
+      "en": "The cap protects the tiny parts underneath from rain.",
+      "es": "El sombrero protege las pequeñas partes de debajo de la lluvia."
+     },
+     {
+      "part": "hz2",
+      "en": "The gills make many new tiny spores.",
+      "es": "Las láminas fabrican muchas nuevas esporas diminutas."
+     },
+     {
+      "part": "hz3",
+      "en": "The spores fly away with the wind to grow again.",
+      "es": "Las esporas vuelan con el viento para crecer de nuevo."
+     }
+    ],
+    "outro_es": "¡Así es como los hongos crecen y comparten la vida en el bosque!",
+    "photo": "1_1795873624891.svg",
+    "fw": 800.0,
+    "fh": 520.0
+   },
+   {
+    "jv": 3,
+    "scene": "Photosynthesis",
+    "emoji": "🌱",
+    "story_es": "Érase una vez una pequeña planta que necesitaba preparar su propio alimento usando la luz del sol. El viaje comienza bajo la tierra y sube hasta las verdes hojas.",
+    "traveler": "🐝",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><g id=\"bg\"><!--FIG--></g><g id=\"hz3\"><rect class=\"hl\" x=\"202.4\" y=\"157.0\" width=\"233.6\" height=\"135.7\" rx=\"40.7\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz4\"><rect class=\"hl\" x=\"580.0\" y=\"116.0\" width=\"164.8\" height=\"98.8\" rx=\"29.6\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz1\"><rect class=\"hl\" x=\"85.6\" y=\"25.0\" width=\"104.0\" height=\"114.9\" rx=\"31.2\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz2\"><rect class=\"hl\" x=\"256.8\" y=\"416.5\" width=\"140.8\" height=\"68.6\" rx=\"20.6\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz5\"><rect class=\"hl\" x=\"277.6\" y=\"335.4\" width=\"73.6\" height=\"46.8\" rx=\"14.0\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g></svg>",
+    "parts": [
+     {
+      "id": "hz1",
+      "name": "Sunlight",
+      "emoji": "☀️",
+      "says_en": "I shine bright!",
+      "text_en": "Sunlight gives energy for plants.",
+      "text_es": "La luz del sol es como una gran bombilla natural que da energía.",
+      "body_en": "It powers the food-making process.",
+      "body_es": "Da energía a toda la planta para fabricar la comida.",
+      "clue_en": "Yellow rays shining from the sky.",
+      "clue_es": "Rayos amarillos que brillan desde el cielo.",
+      "why_es": "Describe al sol porque emite rayos amarillos y energía hacia abajo."
+     },
+     {
+      "id": "hz2",
+      "name": "Roots",
+      "emoji": "🪵",
+      "says_en": "I drink water!",
+      "text_en": "Roots absorb water from the ground.",
+      "text_es": "Las raíces son como pajitas que chupan el agua de la tierra.",
+      "body_en": "They bring water up for the plant.",
+      "body_es": "Absorben el agua para alimentar el tronco y las hojas.",
+      "clue_en": "Brown lines under the ground drinking water drops.",
+      "clue_es": "Líneas marrones bajo la tierra bebiendo gotas de agua.",
+      "why_es": "Son las raíces porque están bajo tierra tomando agua."
+     },
+     {
+      "id": "hz3",
+      "name": "Leaf",
+      "emoji": "🍃",
+      "says_en": "I catch air!",
+      "text_en": "Leaves catch air and sunlight.",
+      "text_es": "Las hojas son como pequeños paneles solares verdes.",
+      "body_en": "They make food for the whole plant.",
+      "body_es": "Fabrican el alimento para que la planta crezca sana.",
+      "clue_en": "Green parts catching air and light.",
+      "clue_es": "Partes verdes que atrapan el aire y la luz.",
+      "why_es": "Son las hojas porque son verdes y capturan la luz."
+     },
+     {
+      "id": "hz4",
+      "name": "Chloroplast",
+      "emoji": "🟢",
+      "says_en": "I am green!",
+      "text_en": "Chloroplasts make the plant green.",
+      "text_es": "Los cloroplastos son como pequeñas cocinas dentro de las células.",
+      "body_en": "They mix light and water to make food.",
+      "body_es": "Mezclan los ingredientes para crear el azúcar.",
+      "clue_en": "Green oval with small shapes inside a leaf.",
+      "clue_es": "Óvalo verde con pequeñas formas dentro de una hoja.",
+      "why_es": "Es el cloroplasto porque es un orgánulo verde dentro de la hoja."
+     },
+     {
+      "id": "hz5",
+      "name": "Glucose",
+      "emoji": "🍯",
+      "says_en": "I am sweet food!",
+      "text_en": "Glucose is food for the plant.",
+      "text_es": "La glucosa es como un caramelo energético para la planta.",
+      "body_en": "It feeds the plant so it grows.",
+      "body_es": "Nutre toda la estructura para que pueda vivir.",
+      "clue_en": "Hexagon shapes made by the plant.",
+      "clue_es": "Formas de hexágono hechas por la planta.",
+      "why_es": "Es la glucosa porque tiene forma hexagonal y es el alimento."
+     }
+    ],
+    "fixed": [],
+    "lbl": {
+     "hz3": [
+      327,
+      220
+     ],
+     "hz4": [
+      658,
+      167
+     ],
+     "hz1": [
+      134,
+      73
+     ],
+     "hz2": [
+      321,
+      454
+     ],
+     "hz5": [
+      305,
+      349
+     ]
+    },
+    "badge": true,
+    "story": [
+     {
+      "part": "hz1",
+      "en": "Sunlight shines brightly on the green plant.",
+      "es": "La luz del sol brilla con fuerza sobre la planta verde."
+     },
+     {
+      "part": "hz2",
+      "en": "Roots drink water from the dark soil.",
+      "es": "Las raíces beben agua de la tierra oscura."
+     },
+     {
+      "part": "hz3",
+      "en": "The leaf catches air and sunlight together.",
+      "es": "La hoja atrapa el aire y la luz del sol juntos."
+     },
+     {
+      "part": "hz4",
+      "en": "Chloroplasts use light to mix everything.",
+      "es": "Los cloroplastos usan la luz para mezclar todo."
+     },
+     {
+      "part": "hz5",
+      "en": "Glucose is made to feed the plant.",
+      "es": "Se crea glucosa para alimentar a la planta."
+     }
+    ],
+    "outro_es": "¡Así es como las plantas cocinan su propia comida con la magia del sol!",
+    "photo": "1_1795873635079.svg",
+    "fw": 800.0,
+    "fh": 520.0
+   },
+   {
+    "jv": 3,
+    "scene": "Kingdom Plantae",
+    "emoji": "🌻",
+    "story_es": "Érase una vez una pequeña planta que quería fabricar su propia comida usando el sol y la tierra. ¡Vamos a descubrir cómo cada parte le ayuda a vivir y crecer!",
+    "traveler": "🐝",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><g id=\"bg\"><!--FIG--></g><g id=\"hz1\"><rect class=\"hl\" x=\"294.4\" y=\"327.1\" width=\"219.2\" height=\"172.1\" rx=\"51.6\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz4\"><rect class=\"hl\" x=\"320.8\" y=\"79.0\" width=\"162.4\" height=\"135.2\" rx=\"40.6\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz5\"><rect class=\"hl\" x=\"645.6\" y=\"41.6\" width=\"144.8\" height=\"105.6\" rx=\"31.7\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz3\"><rect class=\"hl\" x=\"450.4\" y=\"202.8\" width=\"134.4\" height=\"100.9\" rx=\"30.3\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz2\"><rect class=\"hl\" x=\"375.4\" y=\"184.6\" width=\"46.0\" height=\"164.8\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g></svg>",
+    "parts": [
+     {
+      "id": "hz1",
+      "name": "Roots",
+      "emoji": "🌿",
+      "says_en": "I drink water from the dark soil!",
+      "text_en": "They absorb water and minerals from the soil.",
+      "text_es": "Absorben agua y minerales de la tierra como una esponja.",
+      "body_en": "They anchor the plant and drink water for the whole.",
+      "body_es": "Anclan la planta al suelo y le dan de beber.",
+      "clue_en": "I stay hidden underground and drink water for the plant.",
+      "clue_es": "Vivo escondido bajo tierra y bebo agua para la planta.",
+      "why_es": "Son las raíces porque están bajo tierra absorbiendo agua."
+     },
+     {
+      "id": "hz2",
+      "name": "Stem",
+      "emoji": "🪵",
+      "says_en": "I hold everything up high!",
+      "text_en": "It supports the plant and transports water.",
+      "text_es": "Sostiene la planta y transporta el agua como una tubería.",
+      "body_en": "It carries water and food to all parts.",
+      "body_es": "Lleva el agua y el alimento a todas partes.",
+      "clue_en": "I am the green pillar that holds the plant up.",
+      "clue_es": "Soy el pilar verde que sostiene la planta hacia arriba.",
+      "why_es": "Es el tallo porque conecta las raíces con las hojas."
+     },
+     {
+      "id": "hz3",
+      "name": "Leaf",
+      "emoji": "🍃",
+      "says_en": "I catch sunlight to make food!",
+      "text_en": "It makes food for the plant using sunlight.",
+      "text_es": "Fabrica alimento usando la luz del sol como una cocina.",
+      "body_en": "It makes food for the whole plant to grow.",
+      "body_es": "Produce la comida para que toda la planta crezca.",
+      "clue_en": "I am a green kitchen catching sunlight.",
+      "clue_es": "Soy una cocina verde que atrapa la luz del sol.",
+      "why_es": "Es la hoja porque usa la luz para hacer la comida."
+     },
+     {
+      "id": "hz4",
+      "name": "Flower",
+      "emoji": "🌸",
+      "says_en": "Look at my pretty petals!",
+      "text_en": "It helps the plant reproduce and make seeds.",
+      "text_es": "Ayuda a la planta a reproducirse y crear semillas.",
+      "body_en": "It makes seeds so new plants can grow.",
+      "body_es": "Crea semillas para que nazcan nuevas plantas.",
+      "clue_en": "I am colorful and make sweet seeds.",
+      "clue_es": "Soy de colores y creo semillas dulces.",
+      "why_es": "Es la flor porque tiene pétalos y forma las semillas."
+     },
+     {
+      "id": "hz5",
+      "name": "Sunlight",
+      "emoji": "☀️",
+      "says_en": "I send warm energy down!",
+      "text_en": "It gives light and heat to the Earth.",
+      "text_es": "Da luz y energía como una bombilla gigante.",
+      "body_en": "It gives energy for the plant to make food.",
+      "body_es": "Da la energía que la planta necesita para cocinar.",
+      "clue_en": "I shine bright yellow in the sky.",
+      "clue_es": "Brillo de color amarillo brillante en el cielo.",
+      "why_es": "Es la luz del sol porque brilla en el cielo."
+     }
+    ],
+    "fixed": [],
+    "lbl": {
+     "hz1": [
+      402,
+      416
+     ],
+     "hz4": [
+      401,
+      149
+     ],
+     "hz5": [
+      708,
+      94
+     ],
+     "hz3": [
+      496,
+      253
+     ],
+     "hz2": [
+      398,
+      271
+     ]
+    },
+    "badge": true,
+    "story": [
+     {
+      "part": "hz5",
+      "en": "Sunlight shines brightly on the plant.",
+      "es": "La luz del sol brilla intensamente sobre la planta."
+     },
+     {
+      "part": "hz1",
+      "en": "Roots drink water from the soil.",
+      "es": "Las raíces beben agua de la tierra."
+     },
+     {
+      "part": "hz2",
+      "en": "Stem carries the water up to the top.",
+      "es": "El tallo transporta el agua hacia arriba."
+     },
+     {
+      "part": "hz3",
+      "en": "Leaf uses sunlight and water to make food.",
+      "es": "La hoja usa el sol y el agua para hacer comida."
+     },
+     {
+      "part": "hz4",
+      "en": "Flower blooms and makes new seeds.",
+      "es": "La flor florece y crea nuevas semillas."
+     }
+    ],
+    "outro_es": "¡Así es como todas las partes trabajan juntas para mantener viva a la planta!",
+    "photo": "1_1795873648385.svg",
+    "fw": 800.0,
+    "fh": 520.0
+   },
+   {
+    "jv": 3,
+    "scene": "Kingdom Protista",
+    "emoji": "🦠",
+    "story_es": "Érase una vez tres seres microscópicos en el agua que nadaban y buscaban comida muy felices. Vamos a descubrir cómo funcionan por dentro estos pequeños organismos.",
+    "traveler": "💧",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><g id=\"bg\"><!--FIG--></g><g id=\"hz4\"><rect class=\"hl\" x=\"520.0\" y=\"326.4\" width=\"77.6\" height=\"46.0\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz2\"><rect class=\"hl\" x=\"336.8\" y=\"98.8\" width=\"60.8\" height=\"50.4\" rx=\"15.1\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz1\"><rect class=\"hl\" x=\"253.8\" y=\"109.3\" width=\"46.0\" height=\"46.0\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz5\"><rect class=\"hl\" x=\"704.6\" y=\"296.5\" width=\"46.0\" height=\"46.0\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g><g id=\"hz3\"><rect class=\"hl\" x=\"82.6\" y=\"240.1\" width=\"46.0\" height=\"46.0\" rx=\"13.8\" fill=\"#fff\" fill-opacity=\".01\" pointer-events=\"all\"/></g></svg>",
+    "parts": [
+     {
+      "id": "hz1",
+      "name": "Nucleus",
+      "emoji": "🟣",
+      "says_en": "I am the brain!",
+      "text_en": "It is the control center of the cell.",
+      "text_es": "Es el centro de control, como el cerebro de la célula.",
+      "body_en": "It controls everything the cell does.",
+      "body_es": "Controla todo lo que hace la célula.",
+      "clue_en": "I control all cell activities like a brain.",
+      "clue_es": "Controlo todas las actividades de la célula como un cerebro.",
+      "why_es": "Esta pista describe al núcleo porque actúa como el jefe que manda en todo."
+     },
+     {
+      "id": "hz2",
+      "name": "Cilia",
+      "emoji": "🌾",
+      "says_en": "I help to move!",
+      "text_en": "They are tiny hairs for swimming.",
+      "text_es": "Son pelitos diminutos que actúan como remos.",
+      "body_en": "They move water to help the cell swim.",
+      "body_es": "Mueven el agua para ayudar a la célula a nadar.",
+      "clue_en": "We are tiny hairs that help to swim.",
+      "clue_es": "Somos pelitos diminutos que ayudan a nadar.",
+      "why_es": "Esta pista describe a los cilios porque son muchos pelitos alrededor que reman."
+     },
+     {
+      "id": "hz3",
+      "name": "Pseudopod",
+      "emoji": "🖐️",
+      "says_en": "I stretch out!",
+      "text_en": "It is a false foot.",
+      "text_es": "Es un pie falso que se estira.",
+      "body_en": "It helps the amoeba to move and catch food.",
+      "body_es": "Ayuda a la ameba a moverse y atrapar comida.",
+      "clue_en": "I am a false foot that stretches to move.",
+      "clue_es": "Soy un pie falso que se estira para moverme.",
+      "why_es": "Esta pista describe al pseudópodo porque la célula lo usa como un brazo extensible."
+     },
+     {
+      "id": "hz4",
+      "name": "Chloroplasts",
+      "emoji": "🟢",
+      "says_en": "I catch sunlight!",
+      "text_en": "They make food using light.",
+      "text_es": "Hacen comida usando la luz del sol.",
+      "body_en": "They make energy for the cell.",
+      "body_es": "Fabrican energía para la célula.",
+      "clue_en": "We capture sunlight to make food.",
+      "clue_es": "Capturamos la luz del sol para hacer comida.",
+      "why_es": "Esta pista describe a los cloroplastos porque tienen el color verde para captar el sol."
+     },
+     {
+      "id": "hz5",
+      "name": "Flagellum",
+      "emoji": "〰️",
+      "says_en": "I am a long tail!",
+      "text_en": "It is a long whip-like tail.",
+      "text_es": "Es una cola larga en forma de látigo.",
+      "body_en": "It helps the cell to swim fast.",
+      "body_es": "Ayuda a la célula a nadar rápido.",
+      "clue_en": "I am a long tail that whips to swim.",
+      "clue_es": "Soy una cola larga que se agita para nadar.",
+      "why_es": "Esta pista describe al flagelo porque actúa como el motor con hélice de un barco."
+     }
+    ],
+    "fixed": [],
+    "lbl": {
+     "hz4": [
+      558,
+      349
+     ],
+     "hz2": [
+      366,
+      124
+     ],
+     "hz1": [
+      275,
+      132
+     ],
+     "hz5": [
+      728,
+      319
+     ],
+     "hz3": [
+      105,
+      262
+     ]
+    },
+    "badge": true,
+    "story": [
+     {
+      "part": "hz1",
+      "en": "The Nucleus gives the order to start swimming.",
+      "es": "El núcleo da la orden de empezar a nadar."
+     },
+     {
+      "part": "hz2",
+      "en": "The Cilia move together to row in the water.",
+      "es": "Los cilios se mueven juntos para remar en el agua."
+     },
+     {
+      "part": "hz3",
+      "en": "The Pseudopod stretches out to catch a snack.",
+      "es": "El pseudópodo se estira para atrapar un aperitivo."
+     },
+     {
+      "part": "hz4",
+      "en": "The Chloroplasts capture sunlight to create energy.",
+      "es": "Los cloroplastos capturan la luz solar para crear energía."
+     },
+     {
+      "part": "hz5",
+      "en": "The Flagellum whips around to swim away fast!",
+      "es": "¡El flagelo se agita para nadar lejos muy rápido!"
+     }
+    ],
+    "outro_es": "¡Así viven y nadan felices los pequeños protistas en el agua!",
+    "photo": "1_1795873663460.svg",
+    "fw": 800.0,
+    "fh": 520.0
+   }
+  ]
+ }
+}
