@@ -1653,128 +1653,14 @@ def tab_resultados(slug, m, lvl_now):
     elif hay: st.success("🌟 No tienes nada pendiente de repasar. ¡Enhorabuena!")
 
 
-# ───────────────────────── 🗂️ Fichas: tarjetas imprimibles en PDF (pregunta + dibujo en blanco y negro + respuesta) ─────────────────────────
-# Unidad extra, disponible en cualquier momento y en todos los temas (no depende de los niveles ni de haber aprobado nada).
-# Solo necesita que el tema tenga las páginas leídas (base). Usa reportlab para el PDF:  pip install reportlab
-FICHAS_COLS = 2
-
-P_FICHAS = STUDENT + """Create @@Q@@ printable FLASHCARDS (question on the front, answer on the back) that cover the SECTIONS below evenly. Use ONLY facts from the material.
-Sections: @@SECTIONS@@
-Each card has ONE clear question and ONE short answer that a child can check. Vary the question types: define it, name it, what does it do, why/how, complete the sentence, true or false (answer "True" or "False" plus the reason), compare. Every card is different.
-- "q": the question in ENGLISH, max 16 words; the answer must not appear inside it.
-- "a": the answer in ENGLISH, max 14 words.
-- "es": the same answer in SPANISH, max 16 words (a small help for a Spanish-speaking child).
-- "sec": the exact section title the card comes from.
-@@PIC@@
-@@AVOID@@
-Return ONLY JSON: {"cards": [{"sec": "...", "q": "...", "a": "...", "es": "...", "fig": "", "draw": []}]}
-
-MATERIAL:
-@@TEXT@@"""
-
-FICHAS_DRAW = """For printing, every card (unless it uses a textbook picture) needs a "draw": a simple BLACK-AND-WHITE LINE DRAWING that helps to understand or remember the question (a diagram, an object, a sketch), with NO text, letters or numbers in it.
-Canvas 100 x 100, origin top-left, y grows downwards. Use 5 to 18 shapes, big, centred, clearly recognisable, simple outlines. Shapes (f = fill: 0 white, 1 solid black, 2 light grey); later shapes are painted over earlier ones:
-{"t":"circle","c":[x,y],"r":R,"f":0} | {"t":"ellipse","c":[x,y],"rx":RX,"ry":RY,"f":0} | {"t":"rect","p":[x,y],"s":[w,h],"f":0} | {"t":"line","p":[[x1,y1],[x2,y2],...]} (a line or curve made of points) | {"t":"poly","p":[[x,y],...],"closed":true,"f":0}.
-The drawing must not give away the answer in words."""
-
-
-# ── limpieza de lo que devuelve la IA ──
-def clean_draw(d):
-    """Valida el dibujo (lista de formas) que dibuja la IA: recorta coordenadas, descarta lo raro. Devuelve [] si no hay dibujo útil."""
-    def num(v, lo=-10.0, hi=110.0): return max(lo, min(hi, float(v)))
-    def pt(p): return [num(p[0]), num(p[1])]
-    out = []
-    for s in (d if isinstance(d, list) else [])[:40]:
-        try:
-            t = str(s.get("t", "")).lower(); f = int(s.get("f", 0) or 0); f = f if f in (0, 1, 2) else 0
-            if t == "circle": out.append({"t": t, "c": pt(s["c"]), "r": num(s["r"], 0.5, 70), "f": f})
-            elif t == "ellipse": out.append({"t": t, "c": pt(s["c"]), "rx": num(s["rx"], 0.5, 70), "ry": num(s["ry"], 0.5, 70), "f": f})
-            elif t == "rect": out.append({"t": t, "p": pt(s["p"]), "s": [num(s["s"][0], 0.5, 120), num(s["s"][1], 0.5, 120)], "f": f})
-            elif t in ("line", "poly"):
-                pts = [pt(p) for p in s["p"]][:80]
-                if len(pts) >= 2: out.append({"t": t, "p": pts, "closed": bool(s.get("closed", t == "poly")), "f": f})
-        except Exception:
-            continue
-    return out if len(out) >= 2 else []
-
-
-def limpia_fichas(items, titles, figlabels, dib):
-    fl = {l.lower(): l for l in figlabels}; tl = {t.lower(): t for t in titles}; out = []
-    for it in items:
-        try:
-            q, a = " ".join(str(it["q"]).split()), " ".join(str(it["a"]).split())
-            if not q or not a: continue
-            fig = fl.get(str(it.get("fig", "") or "").strip().lower(), "") if dib == "auto" else ""
-            draw = [] if (fig or dib == "no") else clean_draw(it.get("draw"))
-            out.append({"sec": tl.get(str(it.get("sec", "")).strip().lower(), str(it.get("sec", ""))[:60]), "q": q, "a": a,
-                        "es": " ".join(str(it.get("es", "") or "").split()), "fig": fig, "draw": draw})
-        except Exception:
-            continue
-    return out
-
-
+# ───────────────────────── 🧩 Fichas = hojas esquema (más abajo) ─────────────────────────
 # ── generación con Gemini ──
 def fichas_secciones(m):
     secs = split_sections(m["base"]["source_text"])
     return secs or [{"title": m["name"], "text": m["base"]["source_text"]}]
 
 
-def _agrupa(secs, k):
-    tot = sum(len(s["text"].split()) for s in secs) or 1; grupos = [[] for _ in range(k)]; acc = 0
-    for s in secs:
-        w = len(s["text"].split()); grupos[min(k - 1, int((acc + w / 2) / (tot / k)))].append(s); acc += w
-    return [g for g in grupos if g]
-
-
-def _reparte(n, pesos):
-    tot = sum(pesos) or 1; r = [max(1, round(n * p / tot)) for p in pesos]
-    while sum(r) != n:
-        i = max(range(len(r)), key=lambda j: r[j]) if sum(r) > n else min(range(len(r)), key=lambda j: r[j])
-        if sum(r) > n and r[i] <= 1: break
-        r[i] += -1 if sum(r) > n else 1
-    return r
-
-
-def gen_fichas(slug, n, titulos, nivel, dib, evitar=()):
-    """Pide a Gemini n fichas repartidas entre los apartados elegidos. Devuelve la lista de fichas limpias."""
-    m = load(slug); secs = [s for s in fichas_secciones(m) if s["title"] in titulos] or fichas_secciones(m)
-    pal = sum(len(s["text"].split()) for s in secs)
-    grupos = _agrupa(secs, max(1, min(8, len(secs), max(math.ceil(n / 10), math.ceil(pal / 2800)))))
-    cuantas = _reparte(n, [sum(len(s["text"].split()) for s in g) for g in grupos])
-    figs = [f["label"] for f in m["base"].get("figures", [])]; todas = []; vistas = {q.lower() for q in evitar}
-    bar = st.progress(0.0, text="La IA está creando las fichas…")
-    for i, (g, ng) in enumerate(zip(grupos, cuantas)):
-        titles = [s["title"] for s in g]
-        log(f"🗂️ Parte {i + 1}/{len(grupos)}: {ng} fichas de «{' · '.join(titles)[:90]}»")
-        if dib == "no": pic = 'Set "fig" to "" and "draw" to [] on every card (no pictures).'
-        elif dib == "ia": pic = FICHAS_DRAW + ' Set "fig" to "".'
-        else:
-            pic = (("TEXTBOOK PICTURES (black-and-white copies will be printed): " + ", ".join(figs) + '. When one of these pictures shows exactly what a card is about, write its exact label in "fig" and set "draw" to []. ') if figs else "") \
-                + FICHAS_DRAW + ' Otherwise "fig" is "" and you provide the "draw".'
-        ev = [q for q in list(evitar) + [c["q"] for c in todas]][-60:]
-        avoid = ("Do NOT repeat or rephrase any of these existing questions: " + " | ".join(ev)) if ev else ""
-        txt = "\n\n".join(f"## {s['title']}\n{s['text']}" for s in g)[:24000]
-        prompt = fill(P_FICHAS, N=nivel, STYLE=LEVELS[nivel]["style"], Q=ng + 1, SECTIONS=" | ".join(titles), PIC=pic, AVOID=avoid, TEXT=txt)
-        d = ask_json(prompt, min(15000, 1500 + (ng + 1) * 800), lambda d: isinstance(d.get("cards"), list) and len(d["cards"]) >= 1)
-        for c in limpia_fichas(d["cards"], titles, figs, dib):
-            if c["q"].lower() in vistas: continue
-            vistas.add(c["q"].lower()); todas.append(c)
-        bar.progress((i + 1) / len(grupos))
-    bar.empty()
-    if not todas: raise RuntimeError("Gemini no devolvió fichas válidas. Pulsa de nuevo para reintentar.")
-    return todas[:max(n, 1)] if len(todas) > n + 2 else todas
-
-
-def fich_load(slug):
-    p = tdir(slug) / "fichas.json"
-    try: return json.loads(p.read_text("utf-8")) if p.exists() else {"cards": [], "ts": 0}
-    except Exception: return {"cards": [], "ts": 0}
-
-
-def fich_save(slug, d): (tdir(slug) / "fichas.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
-
-
-# ── PDF (reportlab): A4, 2 columnas, líneas de corte; dos caras (reverso en espejo) o una cara con la respuesta abajo ──
+# ── texto seguro para el PDF ──
 def _pdf_txt(s):
     """Helvetica (incluida en el PDF) solo sabe Latin-1/WinAnsi: se cambian símbolos raros y se quitan emojis."""
     ext = {"→": "->", "←": "<-", "↔": "<->", "≥": ">=", "≤": "<=", "≈": "~", "−": "-", "✓": "", "✗": ""}
@@ -1784,127 +1670,6 @@ def _pdf_txt(s):
         try: ch.encode("cp1252"); out.append(ch)
         except UnicodeEncodeError: out.append(unicodedata.normalize("NFKD", ch).encode("ascii", "ignore").decode())
     return " ".join("".join(out).split())
-
-
-def fichas_pdf(cards, nombre, formato, filas, figmap):
-    """cards: lista de fichas ya elegidas · formato: 'dos' (anverso/reverso) o 'una' · filas: 4 (8 por hoja) o 3 (6 por hoja)
-    figmap: etiqueta(minúsculas) -> ruta de la imagen del libro (se imprime en blanco y negro)."""
-    from reportlab.pdfgen import canvas as rl
-    from reportlab.lib.pagesizes import A4
-    from reportlab.lib.units import mm
-    from reportlab.lib.utils import simpleSplit, ImageReader
-    from reportlab.pdfbase.pdfmetrics import stringWidth
-    from PIL import ImageOps
-    if not cards: raise ValueError("No hay fichas que imprimir.")
-    buf = io.BytesIO(); c = rl.Canvas(buf, pagesize=A4); PW, PH = A4; COLS = FICHAS_COLS
-    MX, MY = 10 * mm, 14 * mm; CW, CH = (PW - 2 * MX) / COLS, (PH - 2 * MY) / filas; PER = COLS * filas; P = 3.5 * mm
-    c.setTitle(_pdf_txt(f"Fichas - {nombre}")); c.setAuthor("Study Buddy"); imgs = {}
-
-    def libro(label):
-        pth = figmap.get(str(label).lower())
-        if not pth: return None
-        if pth not in imgs:
-            try:
-                im = ImageOps.autocontrast(Image.open(pth).convert("L"), cutoff=2).point(lambda v: 255 if v > 228 else v)
-                imgs[pth] = ImageReader(im)
-            except Exception: imgs[pth] = None
-        return imgs[pth]
-
-    def recorta(txt, font, sz, w):
-        while txt and stringWidth(txt, font, sz) > w: txt = txt[:-1]
-        return txt
-
-    def fit(txt, font, w, h, mx, mn=6.5):
-        sz = mx
-        while True:
-            lines = simpleSplit(txt, font, sz, w)
-            if len(lines) * sz * 1.2 <= h or sz <= mn: break
-            sz -= 0.5
-        mxl = max(1, int(h // (sz * 1.2)))
-        if len(lines) > mxl: lines = lines[:mxl]; lines[-1] = recorta(lines[-1], font, sz, w - 8) + "..."
-        return lines, sz
-
-    def bloque(lines, sz, font, x, ytop, w, centro, gris=0.0):
-        c.setFont(font, sz); c.setFillGray(gris)
-        for i, ln in enumerate(lines):
-            y = ytop - sz * 1.2 * (i + 1) + sz * 0.25
-            c.drawCentredString(x + w / 2, y, ln) if centro else c.drawString(x, y, ln)
-
-    def formas(shapes, x, y, side):
-        c.saveState(); p = c.beginPath(); p.rect(x, y, side, side); c.clipPath(p, stroke=0, fill=0)
-        c.translate(x, y + side); k = side / 100; c.scale(k, -k)
-        c.setLineWidth(1.8); c.setLineJoin(1); c.setLineCap(1); c.setStrokeGray(0)
-        for s in shapes:
-            c.setFillGray({0: 1, 1: 0, 2: 0.85}[s["f"]])
-            if s["t"] == "circle": c.circle(s["c"][0], s["c"][1], s["r"], stroke=1, fill=1)
-            elif s["t"] == "ellipse": c.ellipse(s["c"][0] - s["rx"], s["c"][1] - s["ry"], s["c"][0] + s["rx"], s["c"][1] + s["ry"], stroke=1, fill=1)
-            elif s["t"] == "rect": c.rect(s["p"][0], s["p"][1], s["s"][0], s["s"][1], stroke=1, fill=1)
-            else:
-                path = c.beginPath(); path.moveTo(*s["p"][0])
-                for q in s["p"][1:]: path.lineTo(*q)
-                if s.get("closed"): path.close()
-                c.drawPath(path, stroke=1, fill=1 if s.get("closed") else 0)
-        c.restoreState()
-
-    def cabecera(num, sec, x, y, w, h, etiqueta=None):
-        hh = 5 * mm; c.setFillGray(0); c.setFont("Helvetica-Bold", 8.5); t = etiqueta or f"#{num}"
-        c.drawString(x + P, y + h - P - 6, t); xs = x + P + stringWidth(t, "Helvetica-Bold", 8.5) + 4
-        if sec:
-            c.setFont("Helvetica-Oblique", 6.5); c.setFillGray(0.4); c.drawString(xs, y + h - P - 5.5, recorta(_pdf_txt(sec), "Helvetica-Oblique", 6.5, x + w - P - xs))
-        return hh
-
-    def frente(cd, num, x, y, w, h):
-        hh = cabecera(num, cd.get("sec"), x, y, w, h)
-        bx, by, bw = x + P, y + P, w - 2 * P; bh = h - 2 * P - hh - 1 * mm
-        img = libro(cd["fig"]) if cd.get("fig") else None; dr = cd.get("draw") or []
-        tx, tw = bx, bw
-        if img or dr:
-            side = min(bh, bw * 0.46); sy = by + (bh - side) / 2
-            if img: c.drawImage(img, bx, sy, side, side, preserveAspectRatio=True, anchor="c", mask=None)
-            else: formas(dr, bx, sy, side)
-            c.setStrokeGray(0); c.setLineWidth(0.7); c.roundRect(bx, sy, side, side, 2 * mm, stroke=1, fill=0)
-            tx, tw = bx + side + 4 * mm, bw - side - 4 * mm
-        lines, sz = fit(_pdf_txt(cd["q"]), "Helvetica-Bold", tw, bh, 14 if (img or dr) else 17)
-        bloque(lines, sz, "Helvetica-Bold", tx, by + bh / 2 + len(lines) * sz * 1.2 / 2, tw, not (img or dr))
-
-    def reverso(cd, num, x, y, w, h, compacto=False):
-        hh = cabecera(num, "", x, y, w, h, "ANSWER" if compacto else f"#{num}  ANSWER") if not compacto else cabecera(0, "", x, y, w, h, "ANSWER")
-        bx, by, bw = x + P, y + P, w - 2 * P; bh = h - 2 * P - hh - 1 * mm
-        es = _pdf_txt(cd.get("es", "")); alto_es = bh * 0.38 if es else 0
-        l1, s1 = fit(_pdf_txt(cd["a"]), "Helvetica-Bold", bw, bh - alto_es - (2 * mm if es else 0), 16)
-        h1 = len(l1) * s1 * 1.2; l2, s2 = (fit(es, "Helvetica-Oblique", bw, alto_es, 10) if es else ([], 8)); h2 = len(l2) * s2 * 1.2
-        tot = h1 + (4 * mm + h2 if es else 0); yt = by + bh / 2 + tot / 2
-        bloque(l1, s1, "Helvetica-Bold", bx, yt, bw, True)
-        if es:
-            c.setStrokeGray(0.6); c.setLineWidth(0.5); c.line(bx + bw * 0.3, yt - h1 - 1.5 * mm, bx + bw * 0.7, yt - h1 - 1.5 * mm)
-            bloque(l2, s2, "Helvetica-Oblique", bx, yt - h1 - 3.5 * mm, bw, True, 0.25)
-
-    def celda(k, espejo=False):
-        col = k % COLS; col = COLS - 1 - col if espejo else col
-        return MX + col * CW, PH - MY - (k // COLS + 1) * CH
-
-    def pie(texto):
-        c.setFont("Helvetica", 7); c.setFillGray(0.45); c.drawCentredString(PW / 2, 7 * mm, _pdf_txt(texto))
-
-    def cortes(n, espejo):
-        c.saveState(); c.setStrokeGray(0.45); c.setLineWidth(0.5); c.setDash(3, 3)
-        for k in range(n): x, y = celda(k, espejo); c.rect(x, y, CW, CH, stroke=1, fill=0)
-        c.restoreState()
-
-    for p0 in range(0, len(cards), PER):
-        grupo = cards[p0:p0 + PER]; hoja = p0 // PER + 1; rango = f"fichas {p0 + 1}-{p0 + len(grupo)}"
-        if formato == "dos":
-            for k, cd in enumerate(grupo): x, y = celda(k); frente(cd, p0 + k + 1, x, y, CW, CH)
-            cortes(len(grupo), False); pie(f"{nombre} · {rango} · hoja {hoja} · DELANTE"); c.showPage()
-            for k, cd in enumerate(grupo): x, y = celda(k, True); reverso(cd, p0 + k + 1, x, y, CW, CH)
-            cortes(len(grupo), True); pie(f"{nombre} · {rango} · hoja {hoja} · DETRÁS (imprime a doble cara, volteando por el lado largo)"); c.showPage()
-        else:
-            ah = CH * (0.60 if filas == 4 else 0.58)
-            for k, cd in enumerate(grupo):
-                x, y = celda(k); frente(cd, p0 + k + 1, x, y + CH - ah, CW, ah); reverso(cd, p0 + k + 1, x, y, CW, CH - ah, True)
-                c.saveState(); c.setStrokeGray(0.35); c.setLineWidth(0.5); c.setDash(1.5, 2.5); c.line(x + P, y + CH - ah, x + CW - P, y + CH - ah); c.restoreState()
-            cortes(len(grupo), False); pie(f"{nombre} · {rango} · hoja {hoja}"); c.showPage()
-    c.save(); return buf.getvalue()
 
 
 # ═══════════════ 🧩 Hojas esquema: como las hojas interactivas del libro (concepto + flechas + huecos con desplegable) ═══════════════
@@ -1996,7 +1761,7 @@ def hojas_save(slug, d): (tdir(slug) / "hojas.json").write_text(json.dumps(d, en
 HOJAS_PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box} body{margin:0;font-family:"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif;color:#222;background:#fff}
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.bar button{font:inherit;font-size:14px;padding:6px 14px;border-radius:10px;border:1px solid #bbb;background:#f7f7f7;cursor:pointer}
+.bar button{font:inherit;font-size:16px;padding:11px 18px;border-radius:10px;border:1px solid #bbb;background:#f7f7f7;cursor:pointer}
 .bar button.p{background:#ff4b4b;border-color:#ff4b4b;color:#fff} #sc{font-weight:bold;font-size:16px;margin-left:6px}
 .wrap{position:relative;margin:14px auto;max-width:880px;padding:0 40px}
 .wrap:before,.wrap:after{content:"";position:absolute;top:0;bottom:0;width:24px;border-radius:14px;
@@ -2009,8 +1774,8 @@ h1{text-align:center;margin:6px 0 12px;font-size:34px;letter-spacing:2px;color:#
 .grp{display:flex;gap:16px;align-items:center;border-top:2px dashed #c9c9c9;padding:10px 0}
 .arrow{flex:0 0 150px;filter:drop-shadow(1.5px 0 0 #333) drop-shadow(-1.5px 0 0 #333) drop-shadow(0 1.5px 0 #333) drop-shadow(0 -1.5px 0 #333)}
 .arrow b{display:block;background:#fff;padding:11px 30px 11px 12px;font-size:15px;clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%)}
-.items{flex:1}.it{margin:3px 0;font-size:16px;line-height:2.1}
-select{font:inherit;font-size:14px;padding:3px 4px;margin:0 4px;border:2px solid #9ca3af;border-radius:6px;background:#f3f4f6;max-width:300px}
+.items{flex:1}.it{margin:4px 0;font-size:17px;line-height:2.9}
+select{font:inherit;font-size:17px;padding:8px 10px;min-height:46px;margin:4px;border:2px solid #9ca3af;border-radius:9px;background:#f3f4f6;max-width:320px}
 select.good{background:#d1fae5;border-color:#10b981} select.bad{background:#fee2e2;border-color:#ef4444}
 </style></head><body>
 <div class="bar"><button class="p" onclick="chk()">✔ Comprobar</button><button onclick="show()">👀 Ver respuestas</button><button onclick="rst()">↺ Borrar</button><span id="sc"></span></div>
@@ -2216,8 +1981,7 @@ def page_hojas(slug, m):
 # ── pantalla ──
 def page_fichas(slug):
     migrar(slug); m = load(slug)
-    st.title(f"🗂️ Fichas · {m['name']}")
-    st.caption("Fichas para imprimir en PDF con preguntas, dibujos en blanco y negro y respuestas. Siempre disponibles, sin depender del nivel en el que estés.")
+    st.title(f"🧩 Fichas · {m['name']}")
     if not m["base"]:
         st.info("Para hacer fichas hay que leer antes las páginas del tema (la IA lo hace una sola vez).")
         if st.session_state.get(f"fich_leer_{slug}"):
@@ -2225,58 +1989,7 @@ def page_fichas(slug):
             run_step(f"err_base_{slug}", f"🪄 Leyendo las {m['npages']} páginas del tema… tarda unos minutos; no pulses nada.", build_base, slug)
         if st.button("📖 Leer las páginas del tema ahora", type="primary", key=f"fich_leer_b_{slug}"): st.session_state[f"fich_leer_{slug}"] = True; st.rerun()
         return
-    modo = st.radio("Tipo de ficha", ["hojas", "tarjetas"], horizontal=True, key=f"fich_modo_{slug}",
-                    format_func={"hojas": "🧩 Hojas esquema (flechas y huecos con desplegable)", "tarjetas": "🗂️ Tarjetas de pregunta y respuesta"}.get)
-    if modo == "hojas": page_hojas(slug, m); return
-    try: import reportlab  # noqa: F401
-    except Exception: st.error("Falta la librería para crear PDF. Instálala con:  `pip install reportlab`"); return
-    secs = [s["title"] for s in fichas_secciones(m)]; deck = fich_load(slug); cards = deck["cards"]
-
-    with st.expander("⚙️ Opciones", expanded=not cards):
-        o1, o2 = st.columns(2)
-        n = o1.slider("Número de fichas", 8, 48, 16, step=4, key=f"fich_n_{slug}")
-        nivel = o2.selectbox("Dificultad del inglés", list(NIV), format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"fich_niv_{slug}")
-        dib = st.radio("Dibujos", ["auto", "ia", "no"], horizontal=True, key=f"fich_dib_{slug}",
-                       format_func={"auto": "🖼️ Del libro si hay (en blanco y negro) y si no, dibujados por la IA", "ia": "✏️ Solo dibujados por la IA", "no": "Sin dibujos"}.get)
-        sel = st.multiselect("Apartados del tema", secs, default=secs, key=f"fich_sec_{slug}")
-        f1, f2 = st.columns(2)
-        formato = f1.radio("Formato", ["dos", "una"], key=f"fich_fmt_{slug}",
-                           format_func={"dos": "Dos caras: pregunta delante, respuesta detrás", "una": "Una cara: respuesta abajo, para doblar"}.get)
-        filas = f2.radio("Tamaño", [4, 3], key=f"fich_fil_{slug}", format_func={4: "8 fichas por hoja", 3: "6 fichas por hoja (más grandes)"}.get)
-
-    if not api_key(): st.error("Falta la clave de Gemini (GOOGLE_API_KEY)."); return
-    b1, b2, b3, _ = st.columns([1.2, 1.2, 1, 1.6])
-    accion = "nueva" if b1.button("✨ Crear fichas nuevas" if cards else "✨ Crear fichas", type="primary", use_container_width=True, disabled=not sel, key=f"fich_go_{slug}") else \
-             "mas" if cards and b2.button("➕ Añadir más", use_container_width=True, disabled=not sel, key=f"fich_more_{slug}") else None
-    if cards and b3.button("🗑️ Quitar", use_container_width=True, key=f"fich_del_{slug}"): fich_save(slug, {"cards": [], "ts": 0}); st.rerun()
-    if accion:
-        estado = st.empty(); LOGF[0] = lambda msg: estado.caption(msg)
-        try:
-            with st.spinner("Creando las fichas con la IA… tarda un momento"):
-                nuevas = gen_fichas(slug, n, sel, nivel, dib, [c["q"] for c in cards] if accion == "mas" else [])
-            fich_save(slug, {"cards": (cards + nuevas) if accion == "mas" else nuevas, "ts": time.time()}); st.rerun()
-        except LimiteIA as e: st.error("🛑 " + str(e))
-        except Exception as e: st.error(f"No se pudieron crear las fichas: {e}")
-        finally: LOGF[0] = None
-    if not cards: return
-
-    st.markdown(f"**{len(cards)} fichas.** Puedes corregir el texto o desmarcar las que no quieras imprimir.")
-    filas_ed = [{"Incluir": True, "Apartado": c.get("sec", ""), "Pregunta": c["q"], "Respuesta": c["a"], "Español": c.get("es", ""),
-                 "Dibujo": "📖 libro" if c.get("fig") else "✏️ IA" if c.get("draw") else "—"} for c in cards]
-    ed = st.data_editor(filas_ed, hide_index=True, use_container_width=True, num_rows="fixed", key=f"fich_ed_{slug}_{deck.get('ts', 0)}_{len(cards)}",
-                        disabled=["Apartado", "Dibujo"], column_config={"Incluir": st.column_config.CheckboxColumn(width="small")})
-    ed = ed.to_dict("records") if hasattr(ed, "to_dict") else list(ed)
-    elegidas = []
-    for c, e in zip(cards, ed):
-        if e.get("Incluir", True) and str(e.get("Pregunta", "")).strip() and str(e.get("Respuesta", "")).strip():
-            elegidas.append({**c, "q": str(e["Pregunta"]).strip(), "a": str(e["Respuesta"]).strip(), "es": str(e.get("Español") or "").strip()})
-    if not elegidas: st.warning("No hay ninguna ficha marcada para imprimir."); return
-    figmap = {f["label"].lower(): str(tdir(slug) / "figs" / f["file"]) for f in m["base"].get("figures", [])}
-    try: pdf = fichas_pdf(elegidas, m["name"], st.session_state.get(f"fich_fmt_{slug}", "dos"), st.session_state.get(f"fich_fil_{slug}", 4), figmap)
-    except Exception as e: st.error(f"No se pudo crear el PDF: {e}"); return
-    nombre_pdf = re.sub(r"[^A-Za-z0-9]+", "_", unicodedata.normalize("NFKD", m["name"]).encode("ascii", "ignore").decode()).strip("_") or "tema"
-    st.download_button(f"📄 Descargar PDF ({len(elegidas)} fichas)", pdf, file_name=f"Fichas_{nombre_pdf}.pdf", mime="application/pdf", type="primary", key=f"fich_dl_{slug}")
-    st.caption("Impresión a doble cara: elige «voltear por el borde largo». Las líneas de puntos son para recortar.")
+    page_hojas(slug, m)
 
 
 # ───────────────────────── app ─────────────────────────
@@ -2588,7 +2301,16 @@ def copia_ui():
 
 nube_obj()   # al arrancar, recupera de GitHub los temas guardados (antes de listar los temas)
 
-st.markdown("<style>.block-container{padding-top:1.5rem} div.stButton>button{border-radius:12px}</style>", unsafe_allow_html=True)
+st.markdown("""<style>
+.block-container{padding-top:1.5rem} div.stButton>button{border-radius:12px}
+/* táctil: casillas, opciones y listas un poco más grandes para el dedo */
+div[data-testid="stRadio"] label, div[data-testid="stCheckbox"] label{min-height:46px;padding:6px 4px;align-items:center}
+div[data-testid="stRadio"] label p, div[data-testid="stCheckbox"] label p{font-size:1.08rem}
+div[data-testid="stRadio"] label > div:first-child, div[data-testid="stCheckbox"] label > span:first-of-type{transform:scale(1.3);margin-right:.7rem}
+div[data-baseweb="select"] > div{min-height:50px;font-size:1.05rem}
+li[role="option"]{min-height:46px}
+div.stButton>button, div.stDownloadButton>button{min-height:46px}
+</style>""", unsafe_allow_html=True)
 def _menu(v): st.session_state["menu_oculto"] = v
 if st.session_state.get("menu_oculto"):   # menú plegado: se esconde la columna y queda un botón para volver a abrirla
     st.markdown('<style>section[data-testid="stSidebar"],div[data-testid="stSidebarCollapsedControl"],button[data-testid="stExpandSidebarButton"]{display:none !important}</style>', unsafe_allow_html=True)
@@ -2600,7 +2322,7 @@ with st.sidebar:
     st.title("🎓 Study Buddy")
     st.button("◀ Ocultar menú", key="menu_cerrar", on_click=_menu, args=(True,), use_container_width=True)
     slugs = topics()
-    cur = st.radio("📚 Tus temas", slugs, format_func=lambda s: ("⏳ " if tareas(s) else "✅ ") + load(s)["name"], key="cur") if slugs else None
+    cur = st.radio("📚 Tus temas", slugs, format_func=lambda s: ("⏳ " if tareas(s) else "✅ ") + load(s)["name"], index=len(slugs) - 1, key="cur") if slugs else None
     vista = st.radio("Modo", ["study", "fichas"], horizontal=True, key="vista", label_visibility="collapsed",
                      format_func={"study": "📚 Estudiar", "fichas": "🗂️ Fichas"}.get) if slugs else "study"
     with st.expander("➕ Subir un tema nuevo", expanded=not slugs):
