@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Study Buddy v2: sube un tema (ZIP de imágenes) y Gemini genera 3 niveles que, juntos, cubren TODO el tema.
+"""Study Buddy v2: sube un tema (ZIP de imágenes) y Gemini genera 2 niveles que, juntos, cubren TODO el tema.
 Se desbloquea el siguiente nivel aprobando el test. Ejecutar:  streamlit run estudia_app.py
 (usa la misma GOOGLE_API_KEY de .streamlit/secrets.toml que IAG.py)"""
 import hmac, base64, difflib, io, json, math, random, re, shutil, time, unicodedata, zipfile, os
@@ -42,11 +42,10 @@ VERSION = 2
 LEVELS = {
     1: dict(nombre="Explorador", est="⭐", rows=5, style="VERY simple English (CEFR A1-A2), sentences of max 10 words, easy distractors.",
             game=dict(rounds=6, grid=2, pairs=4, groups=2)),
-    2: dict(nombre="Aventurero", est="⭐⭐", rows=5, style="Simple English (A2), sentences of max 15 words, mix of facts and easy why/how.",
-            game=dict(rounds=8, grid=3, pairs=6, groups=3)),
-    3: dict(nombre="Experto", est="⭐⭐⭐", rows=6, style="Textbook-level English (A2-B1) with technical terms, cause/effect and comparison, plausible distractors.",
-            game=dict(rounds=10, grid=4, pairs=8, groups=4)),
+    2: dict(nombre="Aventurero", est="⭐⭐", rows=6, style="Simple-to-textbook English (A2-B1): sentences of max 18 words, the key technical terms of the material, a mix of facts, why/how and cause-effect, plausible distractors.",
+            game=dict(rounds=9, grid=3, pairs=7, groups=3)),
 }
+NIV = tuple(LEVELS)   # (1, 2): Explorador y Aventurero (el Experto de antes se fundió en el Aventurero)
 
 LOGF = [None]   # función que muestra el registro en vivo mientras se prepara un tema (None = no se registra nada)
 def log(msg):
@@ -198,9 +197,8 @@ Each question: exactly 4 options, one correct, plausible distractors, "section" 
 ALL 4 options MUST have about the same length (within 15 %), the same grammatical shape and the same level of detail: the correct answer must NOT be longer, more precise or better written than the wrong ones, so it cannot be guessed from its style. Wrong options must be plausible but clearly wrong for someone who studied the material.
 Return ONLY JSON: {"test": [{"section": "...", "q": "...", "options": ["A", "B", "C", "D"], "answer_idx": 0, "explain_es": "..."}]}""" + PART
 
-TREE_ROWS = {2: 9, 3: 15}   # nodos por esquema en árbol (niveles 2 y 3)
-TREE_DEPTH = {2: "Use depths 0 to 2 only (title -> main branches -> details).",
-              3: "Use depths 0 to 3 and DEVELOP the whole process or topic of the section stage by stage, in order, down to the details: every main stage (d=1) has its own sub-steps (d=2) and the details (d=3) that explain how or why."}
+TREE_ROWS = {2: 13}   # nodos por esquema en árbol (nivel 2)
+TREE_DEPTH = {2: "Use depths 0 to 3 and DEVELOP the topic of the section stage by stage, in order: every main stage (d=1) has its sub-steps (d=2) and, when the material gives them, the details that explain how or why (d=3)."}
 P_SCHEMES_TREE = STUDENT + """Create @@K@@ MULTI-LEVEL fill-in-the-blank schemes (concept trees, like an indented textbook scheme) that TOGETHER cover all the key ideas of the PART: one scheme per section (merge neighbouring sections if there are more than @@K@@); use the section title as the scheme title.
 Each scheme is a list of @@ROWS@@ nodes in READING ORDER (a parent always comes before its children). Each node has a depth "d": d=0 is the single title idea of the scheme, d=1 the main branches, d=2 the sub-branches, d=3 the details or steps. @@DEPTH@@
 Text in ENGLISH (short phrases or one sentence, max 12 words); instructions and hints in SPANISH (max 2 sentences, hints guide without giving the answer).
@@ -209,11 +207,10 @@ Return ONLY JSON: {"schemes": [{"title": "...", "instructions_es": "...", "layou
 
 MAX_STOPS = 6   # paradas máximas del viaje por nivel (una por apartado; si hay más apartados se agrupan)
 JV = 3          # versión de las paradas guardadas (si cambia, se vuelven a dibujar)
-KIT_RANGE = {1: "3-5", 2: "4-7", 3: "5-9"}
+KIT_RANGE = {1: "3-5", 2: "5-8"}
 LEVEL_RULE = {
     1: "LEVEL 1 (youngest): every English text is ONE very short sentence (max 10 words). says_en is playful and tiny. body_en: ONE short sentence. Generic drawing: 4-5 parts.",
-    2: "LEVEL 2: English sentences max 15 words. body_en: 1-2 sentences saying what the part does for the whole and why that matters. Generic drawing: 5-6 parts.",
-    3: "LEVEL 3 (expert): use the technical terms from the material. body_en: 2 sentences with cause and effect or comparison. Generic drawing: 6-7 parts.",
+    2: "LEVEL 2 (adventurer): English sentences max 15 words, using the technical terms from the material. body_en: 2 sentences saying what the part does for the whole and why it matters, with cause and effect. Generic drawing: 6-7 parts.",
 }
 P_JOURNEY = STUDENT + """Create ONE STOP of a virtual guided tour in the spirit of the TV series "Once Upon a Time... Life" (Érase una vez la vida):
 friendly little characters, where every piece of the picture has a personality and tells what it does and why it is useful for the WHOLE (the body, the cell, the planet, the machine...).
@@ -293,7 +290,7 @@ def crop_figs(d, figs):
     return out
 
 
-# ───────────────────────── plan: repartir TODO el tema en 3 niveles ─────────────────────────
+# ───────────────────────── plan: repartir TODO el tema en 2 niveles ─────────────────────────
 def split_sections(text):
     parts = re.split(r"(?m)^##\s+(.+?)\s*$", text); secs = []
     for i in range(1, len(parts), 2):
@@ -312,10 +309,10 @@ def make_plan(text):
     if len(secs) < 3:  # el modelo no puso apartados: troceamos por párrafos
         paras = [p for p in re.split(r"\n\s*\n|\n", text) if p.strip()] or [text]
         k = max(3, min(6, len(paras))); secs = [{"title": f"Part {i + 1}", "text": "\n".join(paras[i * len(paras) // k:(i + 1) * len(paras) // k])} for i in range(k)]
-    tot = sum(len(s["text"].split()) for s in secs) or 1; groups, acc = [[], [], []], 0
+    tot = sum(len(s["text"].split()) for s in secs) or 1; K = len(NIV); groups, acc = [[] for _ in range(K)], 0
     for s in secs:
-        w = len(s["text"].split()); groups[min(2, int((acc + w / 2) / (tot / 3)))].append(s); acc += w
-    if not all(groups): n = len(secs); groups = [secs[i * n // 3:(i + 1) * n // 3] for i in range(3)]
+        w = len(s["text"].split()); groups[min(K - 1, int((acc + w / 2) / (tot / K)))].append(s); acc += w
+    if not all(groups): n = len(secs); groups = [secs[i * n // K:(i + 1) * n // K] for i in range(K)]
     return {str(i + 1): {"sections": [s["title"] for s in g], "text": "\n\n".join(f"## {s['title']}\n{s['text']}" for s in g)} for i, g in enumerate(groups)}
 
 
@@ -356,7 +353,7 @@ def build_base(slug):
         bar.progress((b + 1) / nb)
     if not texts or len(saltadas) > len(pages) // 2:
         raise RuntimeError("Gemini no pudo leer las páginas: " + "; ".join(f"pág. {n}: {e}" for n, e in saltadas[:3]) + ". Pulsa Reintentar.")
-    text = "\n\n".join(texts); log("✂️ Recortando las imágenes del tema y repartiendo el contenido en 3 niveles…")
+    text = "\n\n".join(texts); log("✂️ Recortando las imágenes del tema y repartiendo el contenido en 2 niveles…")
     m["base"] = {"v": VERSION, "source_text": text, "figures": crop_figs(d, figs)}
     m["plan"] = make_plan(text); m["base_ts"] = time.time(); m["levels"] = {}; m["progress"] = {}; m.pop("summary_all", None)
     save(slug, m); log(f"✅ Tema leído: {len(text.split())} palabras, {len(m['base']['figures'])} imágenes. Plan: " + " | ".join(f"nivel {k}: {len(v['sections'])} apartados" for k, v in m["plan"].items()))
@@ -434,7 +431,7 @@ def rebalance_test(slug, n):
 
 
 def build_summary_all(slug):
-    """Sumario ÚNICO de TODO el tema: se escribe una vez y lo comparten los 3 niveles."""
+    """Sumario ÚNICO de TODO el tema: se escribe una vez y lo comparten los 2 niveles."""
     m = load(slug)
     if m.get("summary_all"): return
     text = m["base"]["source_text"]; titles = [s["title"] for s in split_sections(text)] or [m["name"]]; words = len(text.split())
@@ -455,13 +452,13 @@ def build_level(slug, n):
     pack = m["levels"].setdefault(str(n), {}); bar = st.progress(0.0, text="Creando el resumen…")
     common = dict(N=n, STYLE=L["style"], SECTIONS=" | ".join(titles), TEXT=text)
     if "summary_md" not in pack:
-        build_summary_all(slug); m = load(slug); pack = m["levels"].setdefault(str(n), {})   # el sumario es el mismo (y completo) en los 3 niveles
+        build_summary_all(slug); m = load(slug); pack = m["levels"].setdefault(str(n), {})   # el sumario es el mismo (y completo) en los 2 niveles
         pack["summary_md"] = m["summary_all"]["summary_md"]; pack["vocab"] = m["summary_all"]["vocab"]
         save(slug, m); log(f"✅ Nivel {n}: sumario completo del tema añadido")
     bar.progress(0.33, text="Creando los esquemas…")
     if "schemes" not in pack:
         log(f"🧩 Nivel {n}: creando los esquemas…")
-        tree = n >= 2   # niveles 2 y 3: esquemas en árbol (por niveles); el 3 desarrolla todo el proceso hasta el detalle
+        tree = n >= 2   # nivel 2 (Aventurero): esquemas en árbol por niveles, desarrollando el proceso hasta el detalle
         d = ask_json(fill(P_SCHEMES_TREE if tree else P_SCHEMES, K=max(1, min(6, len(titles))), ROWS=TREE_ROWS[n] if tree else L["rows"], DEPTH=TREE_DEPTH.get(n, ""), **common),
                      14000 if tree else 9000, lambda d: d.get("schemes"))
         sch = [s for s in (clean_scheme(x) for x in d["schemes"]) if sum(1 for r in s["rows"] if r["answer"]) >= 2]
@@ -839,7 +836,7 @@ def build_journey(slug, n, bar=None):
 
 # ───────────────────────── viaje con TU dibujo (lo subes en SVG; la IA lo mira, reconoce las piezas y monta la parada en inglés) ─────────────────────────
 import copy
-PHOTO_MAX = {1: 5, 2: 8, 3: 12}   # piezas máximas por nivel
+PHOTO_MAX = {1: 5, 2: 10}   # piezas máximas por nivel
 _XLINK = "http://www.w3.org/1999/xlink"
 _INK = {"#000", "#000000", "black", "#fff", "#ffffff", "white", "none", "currentcolor", "rgb(0,0,0)", "rgb(255,255,255)"}
 _BLACK = {"#000", "#000000", "black", "rgb(0,0,0)"}; _WHITE = {"#fff", "#ffffff", "white", "rgb(255,255,255)"}
@@ -1052,7 +1049,7 @@ def set_progress(slug, lvl, **kw):
 
 
 def passed(m, n): return bool(m["progress"].get(str(n), {}).get("passed"))
-def cur_level(m): return next((n for n in (1, 2, 3) if not passed(m, n)), 3)
+def cur_level(m): return next((n for n in NIV if not passed(m, n)), NIV[-1])
 
 
 # ── partes del nivel: van EN ORDEN; al terminar una queda completada y pasa a la siguiente ──
@@ -1294,7 +1291,7 @@ function journey(){
   const D=P.data,STOPS=D.stops,KEY='sb_j2_'+D.key,LV=D.level,NS='http://www.w3.org/2000/svg';
   let prog={};try{prog=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
   const saveP=()=>{try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}};
-  const PH=[['name','🔤','Nombra'],['quiz','🎯','Reto']];if(LV>=2)PH.push(['fnc','🧠','Función']);if(LV>=3)PH.push(['seq','📖','Historia']);
+  const PH=[['name','🔤','Nombra'],['quiz','🎯','Reto']];if(LV>=2)PH.push(['fnc','🧠','Función']);if(LV>=2)PH.push(['seq','📖','Historia']);
   const stars=n=>n?'⭐'.repeat(n):'☆☆☆';
 
   function map(){
@@ -1447,9 +1444,9 @@ def render(mode, data, cfg, figs, height):
 def tab_resumen(slug, m, pack, lvl):
     part = m["plan"][str(lvl)]
     if not m.get("summary_all"):   # tema creado antes: se escribe ahora el sumario completo (una sola vez)
-        run_step(f"err_sumall_{slug}", "📝 Escribiendo el sumario de TODO el tema (el mismo para los 3 niveles)… no pulses nada.", build_summary_all, slug)
+        run_step(f"err_sumall_{slug}", "📝 Escribiendo el sumario de TODO el tema (el mismo para los 2 niveles)… no pulses nada.", build_summary_all, slug)
     sa = m["summary_all"]
-    st.caption("Sumario de TODO el tema: es el mismo en los 3 niveles. En este nivel practicas: " + " · ".join(part["sections"]))
+    st.caption("Sumario de TODO el tema: es el mismo en los 2 niveles. En este nivel practicas: " + " · ".join(part["sections"]))
     c1, c2 = st.columns([3, 2], gap="large")
     with c1:
         st.markdown(sa["summary_md"])
@@ -1547,7 +1544,7 @@ def tab_esquemas(slug, m, pack, lvl):
             try:
                 part = m["plan"][str(lvl)]
                 if lvl >= 2:
-                    fmt = (f"English text, Spanish hints. It is a MULTI-LEVEL tree of {TREE_ROWS[lvl]} nodes in reading order (parent before its children), each with depth d (0 = title, 1 = branches, 2 = sub-branches{', 3 = details of the process' if lvl == 3 else ''}); "
+                    fmt = (f"English text, Spanish hints. It is a MULTI-LEVEL tree of {TREE_ROWS[lvl]} nodes in reading order (parent before its children), each with depth d (0 = title, 1 = branches, 2 = sub-branches{', 3 = details of the process' if lvl == NIV[-1] else ''}); "
                            f"about 70% of the nodes contain one ___ blank. Return ONLY JSON {{\"title\":\"\",\"instructions_es\":\"\",\"layout\":\"tree\",\"bank\":[],\"rows\":[{{\"d\":0,\"text\":\"\",\"answer\":\"\",\"hint_es\":\"\"}}]}}")
                 else:
                     fmt = (f"English text, Spanish hints. Return ONLY JSON {{\"title\":\"\",\"instructions_es\":\"\",\"layout\":\"flow or list\",\"bank\":[],\"rows\":[{{\"text\":\"sentence with one ___\",\"answer\":\"\",\"hint_es\":\"\"}}]}} "
@@ -1623,7 +1620,7 @@ def estado_nivel(m, n, lvl):
 
 def tab_resultados(slug, m, lvl_now):
     bad_all, hay = {}, False
-    for n in (1, 2, 3):
+    for n in NIV:
         pr = m["progress"].get(str(n), {}); att = pr.get("attempts", []); act = parte_actual(m, n)
         st.markdown(f"### {LEVELS[n]['est']} Level {n} · {estado_nivel(m, n, lvl_now)}")
         st.markdown("  →  ".join(("✅" if fase_hecha(m, n, f) else "▶️" if f == act and n_hechas(m, n) + (n == lvl_now) > 0 else "⬜") + " " + pname(f) for f in FASES))
@@ -2021,8 +2018,8 @@ select.good{background:#d1fae5;border-color:#10b981} select.bad{background:#fee2
 <script>
 function chk(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;s.classList.remove('good','bad');if(!s.value)return;
  if(s.value===s.dataset.a){ok++;s.classList.add('good')}else s.classList.add('bad')});document.getElementById('sc').textContent=ok+' / '+tot+(ok===tot?' 🎉':'')}
-function show(){document.querySelectorAll('select').forEach(s=>{s.value=s.dataset.a});chk()}
-function rst(){document.querySelectorAll('select').forEach(s=>{s.value='';s.classList.remove('good','bad')});document.getElementById('sc').textContent=''}
+function show(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;const g=s.value===s.dataset.a;if(g)ok++;s.title=g?'':'Tu respuesta: '+(s.value||'(vacío)');s.value=s.dataset.a;s.classList.remove('good','bad');s.classList.add(g?'good':'bad')});document.getElementById('sc').textContent=ok+' / '+tot+(ok===tot?' 🎉':'')}
+function rst(){document.querySelectorAll('select').forEach(s=>{s.value='';s.title='';s.classList.remove('good','bad')});document.getElementById('sc').textContent=''}
 </script></body></html>"""
 
 
@@ -2180,7 +2177,7 @@ def page_hojas(slug, m):
     secs = [s["title"] for s in fichas_secciones(m)]; deck = hojas_load(slug); sheets = deck["sheets"]
     st.caption("Hojas esquema como las del libro: un concepto, flechas con su etiqueta y huecos que se rellenan eligiendo en una lista. En pantalla se comprueban solas; en PDF van con banco de palabras.")
     with st.expander("⚙️ Opciones", expanded=not sheets):
-        nivel = st.selectbox("Dificultad del inglés", [1, 2, 3], format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"hoj_niv_{slug}")
+        nivel = st.selectbox("Dificultad del inglés", list(NIV), format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"hoj_niv_{slug}")
         sel = st.multiselect("Apartados del tema (una hoja por apartado)", secs, default=secs, key=f"hoj_sec_{slug}")
     if not api_key(): st.error("Falta la clave de Gemini (GOOGLE_API_KEY)."); return
     b1, b2, _ = st.columns([1.3, 1, 3])
@@ -2238,7 +2235,7 @@ def page_fichas(slug):
     with st.expander("⚙️ Opciones", expanded=not cards):
         o1, o2 = st.columns(2)
         n = o1.slider("Número de fichas", 8, 48, 16, step=4, key=f"fich_n_{slug}")
-        nivel = o2.selectbox("Dificultad del inglés", [1, 2, 3], format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"fich_niv_{slug}")
+        nivel = o2.selectbox("Dificultad del inglés", list(NIV), format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"fich_niv_{slug}")
         dib = st.radio("Dibujos", ["auto", "ia", "no"], horizontal=True, key=f"fich_dib_{slug}",
                        format_func={"auto": "🖼️ Del libro si hay (en blanco y negro) y si no, dibujados por la IA", "ia": "✏️ Solo dibujados por la IA", "no": "Sin dibujos"}.get)
         sel = st.multiselect("Apartados del tema", secs, default=secs, key=f"fich_sec_{slug}")
@@ -2303,6 +2300,19 @@ def migrar(slug):
     m = load(slug)
     if m["base"] and m["base"].get("v") != VERSION:  # tema creado con la versión anterior: hay que releerlo
         m["base"] = None; m["levels"] = {}; m["progress"] = {}; save(slug, m)
+    m = load(slug); ok = [str(n) for n in NIV]; antes = json.dumps(m, sort_keys=True)
+    if m.get("base") and m.get("plan") and any(k not in ok for k in m["plan"]):   # tema con el nivel Experto de antes: se quita
+        lv = m.setdefault("levels", {})
+        if not any(lv.get(k) for k in ok): m["plan"] = make_plan(m["base"]["source_text"])   # aún no hay ningún nivel creado: se reparte de nuevo en 2
+        else:
+            extra = [m["plan"].pop(k) for k in sorted(m["plan"]) if k not in ok]
+            if not lv.get(ok[-1]):   # el Aventurero aún no está creado: absorbe los apartados del Experto
+                for e in extra: m["plan"][ok[-1]]["sections"] += e["sections"]; m["plan"][ok[-1]]["text"] += "\n\n" + e["text"]
+    for d_ in (m.get("levels", {}), m.get("progress", {})):
+        for k in [k for k in d_ if k not in ok]: d_.pop(k)    # restos del nivel Experto
+    for k in ("focus", "last"):
+        if m.get(k) is not None and m.get(k) not in NIV: m[k] = None
+    if json.dumps(m, sort_keys=True) != antes: save(slug, m)
 
 
 def tareas(slug):
@@ -2310,7 +2320,7 @@ def tareas(slug):
     m = load(slug)
     if not m["base"]: return [("base", 0)]
     out = []
-    for n in (1, 2, 3):
+    for n in NIV:
         pk = m["levels"].get(str(n), {})
         if not level_ready(m, n): out.append(("nivel", n))
         elif len(journey_ready(pk)) < len(journey_groups(m["plan"][str(n)])): out.append(("viaje", n))
@@ -2319,27 +2329,27 @@ def tareas(slug):
 
 
 def unidades(slug):
-    """(hechas, total) para la barra de progreso: 1 por la lectura + 3 por nivel."""
+    """(hechas, total) para la barra de progreso: 1 por la lectura + 3 por nivel (2 niveles)."""
     m = load(slug); hechas = 0
     if m["base"]:
         hechas = 1
-        for n in (1, 2, 3):
+        for n in NIV:
             pk = m["levels"].get(str(n), {})
             if level_ready(m, n):
                 hechas += 1 + (len(journey_ready(pk)) >= len(journey_groups(m["plan"][str(n)]))) + (pk.get("test_bal") == 1)
-    return hechas, 10
+    return hechas, 1 + 3 * len(NIV)
 
 
-TXT_TAREA = {"base": "leyendo las páginas y repartiendo el tema en 3 niveles", "nivel": "creando resumen, esquemas y test del nivel {n}",
+TXT_TAREA = {"base": "leyendo las páginas y repartiendo el tema en 2 niveles", "nivel": "creando resumen, esquemas y test del nivel {n}",
              "viaje": "dibujando el viaje del nivel {n}", "bal": "equilibrando las preguntas del nivel {n}"}
 
 
 def checklist(slug):
     """Lista de lo hecho (✅) y de lo que queda (⏳) en un tema."""
     m = load(slug); ic = lambda ok: "✅" if ok else "⏳"
-    out = [f"**{m['name']}**", f"- {ic(m['base'])} Leer las páginas y repartir en 3 niveles"]
+    out = [f"**{m['name']}**", f"- {ic(m['base'])} Leer las páginas y repartir en 2 niveles"]
     if not m["base"]: return "\n".join(out)
-    for n in (1, 2, 3):
+    for n in NIV:
         pk = m["levels"].get(str(n), {}); g = len(journey_groups(m["plan"][str(n)])); j = len(journey_ready(pk))
         out.append(f"- **Nivel {n}**\n  - {ic('summary_md' in pk)} Resumen\n  - {ic('schemes' in pk)} Esquemas\n  - {ic('test' in pk)} Test\n"
                    f"  - {ic(pk.get('test_bal') == 1)} Preguntas equilibradas\n  - {ic(j >= g)} Viaje: {j}/{g} paradas")
@@ -2347,7 +2357,7 @@ def checklist(slug):
 
 
 def preparar_todo(orden):
-    """Hace TODO el trabajo de IA pendiente (3 niveles completos). Si Gemini rechaza, espera y sigue intentándolo hasta terminar.
+    """Hace TODO el trabajo de IA pendiente (2 niveles completos). Si Gemini rechaza, espera y sigue intentándolo hasta terminar.
     Muestra en vivo cada paso (registro), lo que está haciendo y lo que queda. Lo ya hecho queda guardado."""
     for s_ in orden: migrar(s_)
     if not any(tareas(s_) for s_ in orden): return
@@ -2374,7 +2384,7 @@ def preparar_todo(orden):
         while True:
             pend = [(s_, t) for s_ in orden for t in tareas(s_)]
             if not pend: break
-            hechas = sum(unidades(s_)[0] for s_ in orden); tot = 10 * len(orden)
+            hechas = sum(unidades(s_)[0] for s_ in orden); tot = (1 + 3 * len(NIV)) * len(orden)
             barra.progress(min(1.0, hechas / tot), text=f"{hechas} de {tot} pasos completados · {len(pend)} tareas pendientes · {int((time.time() - t0) // 60)} min {int((time.time() - t0) % 60)} s")
             s_, (tipo, n) = pend[0]
             estado.info(f"⚙️ **{load(s_)['name']}** · {TXT_TAREA[tipo].format(n=n)}…" + (f"  (reintento {fallos})" if fallos else ""))
@@ -2418,12 +2428,177 @@ def run_step(key, aviso, fn, *args):
     st.rerun()
 
 
+# ───────────────────────── ☁️ Copia automática en GitHub (la nube de Streamlit olvida los archivos al reiniciar) ─────────────────────────
+# Secrets (App → Settings → Secrets):  GITHUB_TOKEN = "github_pat_…"   (token con permiso Contents: Read and write SOLO sobre el repo)
+#   opcionales: GITHUB_REPO = "libertad6080/IsabelStudy"   GITHUB_BRANCH = "datos"
+# Los datos (carpeta temas/) se suben a una RAMA APARTE (datos): así no se reinicia la app con cada guardado. Al arrancar se recuperan de allí.
+import threading, hashlib
+import requests
+from urllib.parse import quote
+
+
+def _gh_cfg():
+    try:
+        tk = str(st.secrets.get("GITHUB_TOKEN", "")).strip()
+        if not tk: return None
+        return {"token": tk, "repo": str(st.secrets.get("GITHUB_REPO", "libertad6080/IsabelStudy")).strip(), "branch": str(st.secrets.get("GITHUB_BRANCH", "datos")).strip()}
+    except Exception:
+        return None
+
+
+def _locales():
+    """ruta en el repo ('temas/…') -> archivo local. Se ignora lo que empieza por _ (archivos de diagnóstico)."""
+    out = {}
+    for p in BASE.rglob("*"):
+        rel = p.relative_to(BASE)
+        if p.is_file() and not any(x.startswith("_") for x in rel.parts): out["temas/" + rel.as_posix()] = p
+    return out
+
+
+def _gsha(data): return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()   # mismo hash que usa git: así se sabe si un archivo ya está subido
+
+
+class _Nube:
+    def __init__(self, cfg):
+        self.br = cfg["branch"]; self.api = f"https://api.github.com/repos/{cfg['repo']}"
+        self.h = {"Authorization": f"Bearer {cfg['token']}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+        self.sha = {}; self.vistos = set(); self.ok = False; self.error = ""; self.ultimo = 0.0; self.lock = threading.Lock()
+
+    def _req(self, met, url, **kw):
+        h = {**self.h, **kw.pop("headers", {})}; return requests.request(met, url, headers=h, timeout=90, **kw)
+
+    def rama(self):
+        r = self._req("GET", f"{self.api}/git/ref/heads/{self.br}")
+        if r.status_code == 200: return
+        if r.status_code != 404: r.raise_for_status()
+        base = self._req("GET", self.api).json()["default_branch"]   # la rama de datos no existe: se crea a partir de la principal
+        s = self._req("GET", f"{self.api}/git/ref/heads/{base}").json()["object"]["sha"]
+        self._req("POST", f"{self.api}/git/refs", json={"ref": f"refs/heads/{self.br}", "sha": s}).raise_for_status()
+
+    def arbol(self):
+        r = self._req("GET", f"{self.api}/git/trees/{self.br}", params={"recursive": "1"}); r.raise_for_status()
+        return {t["path"]: t["sha"] for t in r.json().get("tree", []) if t.get("type") == "blob" and t["path"].startswith("temas/")}
+
+    def restaurar(self):
+        """Baja de GitHub lo que falte o esté distinto (al arrancar la app, lo de GitHub es lo más reciente)."""
+        remoto = self.arbol(); self.sha = dict(remoto)
+        for ruta, sh in remoto.items():
+            p = BASE / ruta[len("temas/"):]
+            if p.exists() and _gsha(p.read_bytes()) == sh: self.vistos.add(ruta); continue
+            r = self._req("GET", f"{self.api}/contents/{quote(ruta)}", params={"ref": self.br}, headers={"Accept": "application/vnd.github.raw+json"}); r.raise_for_status()
+            p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(r.content); self.vistos.add(ruta)
+
+    def conectar(self):
+        with self.lock:
+            try: self.rama(); self.restaurar(); self.ok = True; self.error = ""
+            except Exception as e: self.ok = False; self.error = str(e)[:200]
+
+    def _put(self, ruta, data):
+        body = {"message": f"datos: {ruta}", "content": base64.b64encode(data).decode(), "branch": self.br}
+        if ruta in self.sha: body["sha"] = self.sha[ruta]
+        r = self._req("PUT", f"{self.api}/contents/{quote(ruta)}", json=body)
+        if r.status_code in (409, 422):   # el hash que teníamos ya no vale: se refresca y se reintenta una vez
+            self.sha = self.arbol(); body.pop("sha", None)
+            if ruta in self.sha: body["sha"] = self.sha[ruta]
+            r = self._req("PUT", f"{self.api}/contents/{quote(ruta)}", json=body)
+        r.raise_for_status(); self.sha[ruta] = r.json()["content"]["sha"]
+
+    def subir(self):
+        """Sube lo nuevo o cambiado y borra de GitHub lo que se borró aquí. Devuelve cuántas operaciones hizo."""
+        if not self.ok: return 0
+        n = 0
+        with self.lock:
+            loc = _locales(); ahora = time.time()
+            for ruta, p in loc.items():
+                try:
+                    if ahora - p.stat().st_mtime < 3: continue            # se está escribiendo ahora mismo: en la próxima vuelta
+                    data = p.read_bytes(); self.vistos.add(ruta)
+                    if self.sha.get(ruta) == _gsha(data): continue
+                    self._put(ruta, data); n += 1; time.sleep(0.3)
+                except FileNotFoundError:
+                    continue
+            for ruta in [r for r in self.sha if r in self.vistos and r not in loc]:   # solo se borra lo que antes estuvo aquí (nunca por un fallo al recuperar)
+                r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
+                if r.status_code in (200, 404, 422): self.sha.pop(ruta, None); self.vistos.discard(ruta); n += 1
+                else: r.raise_for_status()
+            if n: self.ultimo = time.time()
+        return n
+
+    def guardar_ya(self):
+        if not self.ok: self.conectar()
+        return self.subir()
+
+    def bucle(self):
+        while True:
+            time.sleep(15)
+            try:
+                if not self.ok: self.conectar()
+                if self.ok: self.subir(); self.error = ""
+            except Exception as e:
+                self.error = str(e)[:200]
+
+
+@st.cache_resource(show_spinner="Recuperando tus temas de GitHub…")
+def nube_obj():
+    """Se crea una vez por arranque de la app: recupera los temas de GitHub y deja un hilo subiendo los cambios cada 15 s."""
+    cfg = _gh_cfg()
+    if not cfg: return None
+    nb = _Nube(cfg); nb.conectar(); threading.Thread(target=nb.bucle, daemon=True).start(); return nb
+
+
+def backup_zip():
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w", zipfile.ZIP_DEFLATED) as z:
+        for ruta, p in _locales().items(): z.write(p, ruta)
+    return b.getvalue()
+
+
+def restaurar_zip(f):
+    n = 0; raiz = BASE.resolve()
+    with zipfile.ZipFile(f) as z:
+        for i in z.infolist():
+            if i.is_dir() or not i.filename.startswith("temas/"): continue
+            dest = (BASE.parent / i.filename).resolve()
+            if raiz not in dest.parents: continue                    # protección: solo se escribe dentro de temas/
+            dest.parent.mkdir(parents=True, exist_ok=True); dest.write_bytes(z.read(i)); n += 1
+    return n
+
+
+def copia_ui():
+    with st.expander("☁️ Copia de seguridad"):
+        nb = nube_obj()
+        if nb:
+            if nb.error: st.error("GitHub: " + nb.error)
+            elif not nb.ok: st.warning("Conectando con GitHub…")
+            else: st.success("Se guarda sola en GitHub" + (f" · última subida a las {time.strftime('%H:%M:%S', time.localtime(nb.ultimo))}" if nb.ultimo else ""))
+            if st.button("☁️ Guardar ahora", key="nube_ya", use_container_width=True):
+                with st.spinner("Subiendo a GitHub…"):
+                    try: st.toast(f"Hecho: {nb.guardar_ya()} archivos subidos o borrados")
+                    except Exception as e: st.error(str(e)[:200])
+        else:
+            st.info("Falta conectar GitHub (GITHUB_TOKEN en Secrets). Mientras tanto, descarga la copia a mano.")
+        if st.button("📦 Preparar copia (ZIP)", key="zip_prep", use_container_width=True): st.session_state["zip_bytes"] = backup_zip()
+        if st.session_state.get("zip_bytes"):
+            st.download_button("⬇️ Descargar copia", st.session_state["zip_bytes"], file_name=f"StudyBuddy_{time.strftime('%Y%m%d_%H%M')}.zip", mime="application/zip", key="zip_dl", use_container_width=True)
+        up = st.file_uploader("Restaurar desde una copia (ZIP)", type=["zip"], key="zip_up")
+        if up and st.button("♻️ Restaurar esta copia", key="zip_rest", use_container_width=True):
+            try: n = restaurar_zip(up); st.session_state.pop("cur", None); st.session_state.pop("zip_bytes", None); st.toast(f"Restaurados {n} archivos"); st.rerun()
+            except Exception as e: st.error(f"No se pudo restaurar: {e}")
+
+
+nube_obj()   # al arrancar, recupera de GitHub los temas guardados (antes de listar los temas)
+
 st.markdown("<style>.block-container{padding-top:1.5rem} div.stButton>button{border-radius:12px}</style>", unsafe_allow_html=True)
+def _menu(v): st.session_state["menu_oculto"] = v
+if st.session_state.get("menu_oculto"):   # menú plegado: se esconde la columna y queda un botón para volver a abrirla
+    st.markdown('<style>section[data-testid="stSidebar"],div[data-testid="stSidebarCollapsedControl"],button[data-testid="stExpandSidebarButton"]{display:none !important}</style>', unsafe_allow_html=True)
+    st.button("☰ Menú", key="menu_abrir", on_click=_menu, args=(False,))
 if not api_key():
     st.error("Falta la clave de Gemini: crea `.streamlit/secrets.toml` junto a este archivo con `GOOGLE_API_KEY = \"tu_clave\"` (la misma que usa IAG.py).")
 
 with st.sidebar:
     st.title("🎓 Study Buddy")
+    st.button("◀ Ocultar menú", key="menu_cerrar", on_click=_menu, args=(True,), use_container_width=True)
     slugs = topics()
     cur = st.radio("📚 Tus temas", slugs, format_func=lambda s: ("⏳ " if tareas(s) else "✅ ") + load(s)["name"], key="cur") if slugs else None
     vista = st.radio("Modo", ["study", "fichas"], horizontal=True, key="vista", label_visibility="collapsed",
@@ -2434,10 +2609,11 @@ with st.sidebar:
         if st.button("Crear tema", disabled=not (nm.strip() and zf)):
             try: import_zip(nm.strip(), zf); st.session_state.pop("cur", None); st.rerun()
             except Exception as e: st.error(str(e))
+    copia_ui()
 
 if not cur:
     st.header("¡Bienvenida! 👋")
-    st.write("Sube un tema desde el menú de la izquierda (un ZIP con las fotos de las páginas). Gemini creará 3 niveles que juntos cubren todo el tema; se pasa al siguiente aprobando el test.")
+    st.write("Sube un tema desde el menú de la izquierda (un ZIP con las fotos de las páginas). Gemini creará 2 niveles que juntos cubren todo el tema; se pasa al siguiente aprobando el test.")
     st.stop()
 
 if vista == "fichas": page_fichas(cur); st.stop()   # 🗂️ Fichas: disponible siempre, en cualquier tema y sin depender del nivel
@@ -2448,7 +2624,7 @@ if tareas(cur):   # tema sin preparar (o a medias): tú decides cuándo preparar
     if not api_key(): st.stop()
     if st.session_state.get(f"prep_{cur}"): preparar_todo([cur])
     if st.session_state.get(f"limite_{cur}"): st.error("🛑 " + st.session_state[f"limite_{cur}"] + " Lo ya hecho queda guardado; entonces pulsa «Continuar preparando».")
-    st.info(f"Este tema todavía no está preparado ({hechas} de {total} pasos). Pulsa **Preparar** y la IA dejará listos los 3 niveles; tarda un rato, pero después no hay que esperar.")
+    st.info(f"Este tema todavía no está preparado ({hechas} de {total} pasos). Pulsa **Preparar** y la IA dejará listos los 2 niveles; tarda un rato, pero después no hay que esperar.")
     if hechas: st.progress(hechas / total)
     c1, c2, _ = st.columns([1, 1, 2])
     if c1.button("🪄 Preparar tema" if not hechas else "🪄 Continuar preparando", type="primary", use_container_width=True, key=f"go_prep_{cur}"):
@@ -2464,12 +2640,12 @@ if tareas(cur):   # tema sin preparar (o a medias): tú decides cuándo preparar
 m = load(cur)
 if m["base"] and m["base"].get("v") != VERSION:  # temas creados con la versión anterior: hay que releerlos con el método nuevo
     m["base"] = None; m["levels"] = {}; m["progress"] = {}; save(cur, m); st.toast("Este tema se creó con la versión anterior: hay que prepararlo de nuevo.")
-lvl = m.get("focus") if m.get("focus") in (1, 2, 3) else cur_level(m)   # siempre se entra donde lo dejaste
+lvl = m.get("focus") if m.get("focus") in NIV else cur_level(m)   # siempre se entra donde lo dejaste
 
 with st.sidebar:
     if m["base"]:
         st.markdown("**🏆 Tu camino**")
-        for n in (1, 2, 3):
+        for n in NIV:
             f = parte_actual(m, n)
             if passed(m, n): txt = "✅ Level %d · %s — completed" % (n, LEVELS[n]["nombre"])
             else: txt = f"{'▶️' if n == lvl else '⬜'} Level {n} · {LEVELS[n]['nombre']} — {pname(f) if f else 'Done'} ({n_hechas(m, n)}/{len(FASES)})"
@@ -2477,8 +2653,8 @@ with st.sidebar:
     with st.expander("⚙️ Gestionar este tema"):
         if m["base"]:
             if st.button("▶️ Continuar en el último punto", use_container_width=True):
-                m["focus"] = m.get("last") if m.get("last") in (1, 2, 3) else cur_level(m); save(cur, m); st.rerun()
-            go = st.number_input("Cambiar al nivel", min_value=1, max_value=3, value=int(lvl), step=1, key=f"go_{cur}_{lvl}")
+                m["focus"] = m.get("last") if m.get("last") in NIV else cur_level(m); save(cur, m); st.rerun()
+            go = st.number_input("Cambiar al nivel", min_value=1, max_value=NIV[-1], value=int(lvl), step=1, key=f"go_{cur}_{lvl}")
             if st.button(f"➡️ Ir al nivel {go}", use_container_width=True, disabled=int(go) == lvl):
                 m["focus"] = int(go); save(cur, m); st.rerun()
         if st.button("🗑️ Borrar tema", use_container_width=True): st.session_state[f"del_{cur}"] = True
@@ -2491,7 +2667,7 @@ with st.sidebar:
 
 st.title(m["name"])
 if not m["base"]:
-    run_step(f"err_base_{cur}", f"🪄 Preparando el tema con IA ({m['npages']} páginas). Tarda unos minutos: Gemini lee todas las páginas, reparte el contenido en 3 niveles y recorta las imágenes. "
+    run_step(f"err_base_{cur}", f"🪄 Preparando el tema con IA ({m['npages']} páginas). Tarda unos minutos: Gemini lee todas las páginas, reparte el contenido en 2 niveles y recorta las imágenes. "
              "Déjalo trabajar y no pulses nada mientras tanto.", build_base, cur)
 
 jp = st.session_state.get("just_passed")
@@ -2499,13 +2675,13 @@ if jp and jp[0] == cur:
     _, l, sc, n = jp
     if st.session_state.get("jp_shown") != jp: st.balloons(); st.session_state["jp_shown"] = jp
     st.success(f"### 🎉 ¡Has aprobado el nivel {l}!  {sc}/{n}")
-    if l < 3 and not level_ready(m, l + 1):
+    if l < NIV[-1] and not level_ready(m, l + 1):
         run_step(f"err_lvl_{cur}_{l + 1}", f"🪄 Estoy preparando el nivel {l + 1}. Tarda unos minutos; no pulses nada.", build_level, cur, l + 1)
-    st.write("🏆 ¡Has completado todo el tema! Puedes seguir repasando cuando quieras." if l >= 3 else f"Ya puedes pasar al **nivel {l + 1}**.")
-    st.button(f"➡️ Empezar el nivel {l + 1}" if l < 3 else "Ver mis resultados", type="primary", on_click=lambda: st.session_state.pop("just_passed", None))
+    st.write("🏆 ¡Has completado todo el tema! Puedes seguir repasando cuando quieras." if l >= NIV[-1] else f"Ya puedes pasar al **nivel {l + 1}**.")
+    st.button(f"➡️ Empezar el nivel {l + 1}" if l < NIV[-1] else "Ver mis resultados", type="primary", on_click=lambda: st.session_state.pop("just_passed", None))
     st.stop()
 
-st.caption(f"{LEVELS[lvl]['est']} Level {lvl} · {LEVELS[lvl]['nombre']}" + (" · topic completed 🏆" if all(passed(m, k) for k in (1, 2, 3)) else ""))
+st.caption(f"{LEVELS[lvl]['est']} Level {lvl} · {LEVELS[lvl]['nombre']}" + (" · topic completed 🏆" if all(passed(m, k) for k in NIV) else ""))
 pack = m["levels"].get(str(lvl), {})
 if not level_ready(m, lvl):
     run_step(f"err_lvl_{cur}_{lvl}", f"🪄 Creando el nivel {lvl} (resumen, esquemas, escenas y preguntas). Tarda unos minutos; no pulses nada mientras tanto. "
