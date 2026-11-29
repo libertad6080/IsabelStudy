@@ -1306,7 +1306,8 @@
  "progress": {
   "1": {
    "fases": {
-    "summary": true
+    "summary": true,
+    "explore": true
    }
   }
  },
