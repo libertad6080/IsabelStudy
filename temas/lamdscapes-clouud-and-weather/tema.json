@@ -2833,6 +2833,1631 @@
     }
    },
    "test_bal": 1
+  },
+  "3": {
+   "summary_md": "## Clouds and Cloud Levels\n\n**Clouds** are formed when warm air rises, cools down, and water vapour changes into tiny **water droplets** or **ice crystals**. These droplets join together to form clouds at different heights in the atmosphere, classified into three main levels:\n- **High-level clouds** (5-13 km): Very high, thin, and made of ice crystals. Includes **Cirrus**, **Cirrocumulus**, and **Cirrostratus**.\n- **Mid-level clouds** (2-7 km): Form in the middle layer, made of water droplets and sometimes ice crystals. Includes **Altocumulus**, **Altostratus**, and **Nimbostratus**.\n- **Low-level clouds** (0-2 km): Closer to the ground, thicker, and may bring rain. Includes **Stratus**, **Cumulus**, **Stratocumulus**, and **Cumulonimbus**.\n\n💡 Imagina que el cielo es como un edificio de tres pisos. En el piso de arriba (alto) hace tanto frío que las nubes son como hielos triturados. En el piso del medio hay vapor y gotitas, y en el piso de abajo (cerca del suelo) las nubes son gorditas y pueden traer lluvia, como una esponja mojada.\n\n## TYPES OF CLOUDS\n\nClouds have specific shapes, colours, and weather effects:\n- **Cirrus**: Thin, white, silky, made of ice crystals. First to appear, last to disappear.\n- **Cirrocumulus**: Small, white, like tiny cotton balls in groups. No rain.\n- **Cirrostratus**: Thin, transparent veil creating a halo around the Sun or Moon before rain.\n- **Altocumulus**: White or grey rounded shapes appearing before storms.\n- **Altostratus**: Grey layer linked to light rain or snow.\n- **Nimbostratus**: Thick, dark clouds bringing continuous rain or snow, blocking sunlight.\n- **Stratus**: Low, grey blanket creating mist, fog, or drizzle.\n- **Cumulus**: White, fluffy with a flat base, meaning good weather.\n- **Stratocumulus**: Large, thick grey or white patches with light rain.\n- **Cumulonimbus**: Large, tall vertical clouds causing thunderstorms, heavy rain, lightning, and hail.\n\n💡 Piensa en las nubes como disfraces que lleva el cielo. Un Nimbostratus es como un abrigo gris gigante y pesado que trae lluvia continua, mientras que un Cumulus es como un algodón de azúcar blanco y alegre que nos dice que hace buen tiempo.\n\n## LET'S REVIEW\n\nThis section contains learning activities to test knowledge:\n- **Activity 1**: Write water cycle stages in order.\n- **Activity 2**: Read and circle options about natural vs. man-made landscapes.\n- **Activity 3**: Match pictures.\n- **Activity 4**: True/False questions about climate, weather, **temperature** (how hot or cold air is), **precipitation** (water falling from clouds), **wind** (moving air), **humidity** (water vapour in the air), and factors like **latitude** and **altitude**.\n- **Activity 5**: Complete a graph on Spain's climate.\n- **Activity 6**: Match definitions to cloud types like **Cumulus** and **Cumulonimbus**.\n\n💡 Esta sección es como un juego de preguntas y respuestas para comprobar si has guardado toda la información en tu cerebro, igual que cuando repasas un videojuego antes de pasar al siguiente nivel.\n\n## OUR PROJECT!\n\nStudents create 4 small **3D cloud models** using simple and recycled materials (cotton wool, paper, cardboard, scissors, glue, paint) to understand cloud characteristics.\n- Step 1: Choose four cloud types (**cumulus**, **stratus**, **cirrus**, **cumulonimbus**).\n- Step 2: Identify characteristics like **shape** (fluffy, flat, thin, tall), **colour** (white, grey, dark), and **position** (high or low).\n- Step 3 & 4: Plan and prepare recycled materials.\n- Step 5 & 6: Build the models and add labels with names and characteristics.\n- Outcome: Four 3D models showing visual understanding of weather.\n\n💡 Imagina que eres un científico en un laboratorio y, en vez de solo leer sobre plantas o nubes, construyes maquetas con plastilina y algodón para ver cómo son en la vida real. ¡Es aprender creando!\n\n## AMAZING FACTS ABOUT THE WATER CYCLE\n\n- The **water cycle** is a continuous natural process where water moves, changing from liquid to gas and back. The **Sun** is its engine, causing **evaporation** from oceans and lakes.\n- Rising vapour cools and forms clouds through **condensation**. Heavy droplets fall as **precipitation** (rain, snow, hail).\n- Plants release water through **transpiration**.\n- Only **3%** of Earth's water is **freshwater** (97% is salty), making water conservation vital.\n- Did You Know?: Water has been on Earth for millions of years (used by dinosaurs!), clouds hold millions of litres, and the cycle never stops.\n\n💡 El ciclo del agua es como una montaña rusa gigante y eterna. El Sol tira de la carretilla subiendo el agua en forma de vapor, se forman nubes que son como esponjas, llueve, y el agua vuelve a empezar el viaje. ¡Es el mismo agua que bebían los dinosaurios!\n",
+   "vocab": [
+    {
+     "en": "Water droplets",
+     "es": "Gotitas de agua"
+    },
+    {
+     "en": "Ice crystals",
+     "es": "Cristales de hielo"
+    },
+    {
+     "en": "High-level clouds",
+     "es": "Nubes altas"
+    },
+    {
+     "en": "Low-level clouds",
+     "es": "Nubes bajas"
+    },
+    {
+     "en": "Precipitation",
+     "es": "Precipitación"
+    },
+    {
+     "en": "Thunderstorms",
+     "es": "Tormentas"
+    },
+    {
+     "en": "Temperature",
+     "es": "Temperatura"
+    },
+    {
+     "en": "Humidity",
+     "es": "Humedad"
+    },
+    {
+     "en": "Wind",
+     "es": "Viento"
+    },
+    {
+     "en": "Evaporation",
+     "es": "Evaporación"
+    },
+    {
+     "en": "Condensation",
+     "es": "Condensación"
+    },
+    {
+     "en": "Transpiration",
+     "es": "Transpiración"
+    },
+    {
+     "en": "Freshwater",
+     "es": "Agua dulce"
+    },
+    {
+     "en": "Atmosphere",
+     "es": "Atmósfera"
+    },
+    {
+     "en": "Recycled materials",
+     "es": "Materiales reciclados"
+    }
+   ],
+   "schemes": [
+    {
+     "title": "Clouds and Cloud Levels",
+     "instructions_es": "Completa el esquema sobre la formación y niveles de las nubes. Lee con atención y usa las palabras del banco.",
+     "layout": "tree",
+     "bank": [
+      "cumulonimbus",
+      "Low-level clouds",
+      "altocumulus",
+      "atmosphere",
+      "altitude",
+      "extra",
+      "droplets",
+      "cirrus",
+      "cirrostratus",
+      "High-level clouds",
+      "stratus",
+      "0-2 km",
+      "rain",
+      "warm air",
+      "fog",
+      "5-13 km",
+      "Mid-level clouds",
+      "ice crystals"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Clouds and Cloud Levels",
+       "answer": "",
+       "hint_es": "Tema principal de la sección."
+      },
+      {
+       "d": 1,
+       "text": "Cloud Formation Process",
+       "answer": "",
+       "hint_es": "Cómo se forman las nubes en el cielo."
+      },
+      {
+       "d": 2,
+       "text": "Warm air rises and cools down in the ___.",
+       "answer": "atmosphere",
+       "hint_es": "Capa de gases que rodea la Tierra."
+      },
+      {
+       "d": 2,
+       "text": "Water vapour changes into tiny water ___ or ice crystals.",
+       "answer": "droplets",
+       "hint_es": "Pequeñas gotas de agua."
+      },
+      {
+       "d": 1,
+       "text": "Cloud Levels by Altitude",
+       "answer": "",
+       "hint_es": "Clasificación según la altura."
+      },
+      {
+       "d": 2,
+       "text": "___ are very high, thin and made of ice crystals.",
+       "answer": "High-level clouds",
+       "hint_es": "Nubes situadas en la parte más alta."
+      },
+      {
+       "d": 3,
+       "text": "They are located between ___.",
+       "answer": "5-13 km",
+       "hint_es": "Kilómetros de altura para las nubes altas."
+      },
+      {
+       "d": 3,
+       "text": "Examples include cirrus, cirrocumulus and ___.",
+       "answer": "cirrostratus",
+       "hint_es": "Busca un tipo de nube alta."
+      },
+      {
+       "d": 2,
+       "text": "___ form in the middle layer of the atmosphere.",
+       "answer": "Mid-level clouds",
+       "hint_es": "Nubes de nivel medio."
+      },
+      {
+       "d": 3,
+       "text": "Examples include altostratus, nimbostratus and ___.",
+       "answer": "altocumulus",
+       "hint_es": "Nube media con aspecto de pequeños copos."
+      },
+      {
+       "d": 2,
+       "text": "___ are closer to the ground and thicker.",
+       "answer": "Low-level clouds",
+       "hint_es": "Nubes bajas cercanas al suelo."
+      },
+      {
+       "d": 3,
+       "text": "They are located between ___.",
+       "answer": "0-2 km",
+       "hint_es": "Altura muy baja sobre el suelo."
+      },
+      {
+       "d": 3,
+       "text": "Examples include stratus, cumulus and ___.",
+       "answer": "cumulonimbus",
+       "hint_es": "Nube grande de tormenta."
+      },
+      {
+       "d": 2,
+       "text": "Low clouds can bring light ___ or drizzle.",
+       "answer": "rain",
+       "hint_es": "Precipitación ligera."
+      },
+      {
+       "d": 2,
+       "text": "Stratus clouds can also form mist or ___.",
+       "answer": "fog",
+       "hint_es": "Neblina baja."
+      }
+     ]
+    },
+    {
+     "title": "TYPES OF CLOUDS",
+     "instructions_es": "Identifica los diferentes tipos de nubes y sus características. Rellena los huecos con el banco de palabras.",
+     "layout": "tree",
+     "bank": [
+      "thunderstorms",
+      "continuous rain",
+      "veil",
+      "cirrus",
+      "blanket",
+      "stratus",
+      "cotton balls",
+      "silky appearance",
+      "altocumulus",
+      "flat base",
+      "extraword",
+      "cumulus",
+      "storms",
+      "large patches"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Types of Clouds",
+       "answer": "",
+       "hint_es": "Clasificación detallada de las nubes."
+      },
+      {
+       "d": 1,
+       "text": "High Clouds Types",
+       "answer": "",
+       "hint_es": "Nubes altas."
+      },
+      {
+       "d": 2,
+       "text": "___ are thin and white with a silky appearance.",
+       "answer": "cirrus",
+       "hint_es": "Nubes altas y finas hechas de cristales de hielo."
+      },
+      {
+       "d": 2,
+       "text": "Cirrocumulus look like tiny ___ spread across the sky.",
+       "answer": "cotton balls",
+       "hint_es": "Bolas de algodón pequeñas."
+      },
+      {
+       "d": 2,
+       "text": "Cirrostratus cover the sky like a ___.",
+       "answer": "veil",
+       "hint_es": "Velo transparente."
+      },
+      {
+       "d": 1,
+       "text": "Medium Clouds Types",
+       "answer": "",
+       "hint_es": "Nubes medias."
+      },
+      {
+       "d": 2,
+       "text": "Altocumulus can appear before ___ and changes in weather.",
+       "answer": "storms",
+       "hint_es": "Fenómenos meteorológicos intensos."
+      },
+      {
+       "d": 2,
+       "text": "Altostratus form a grey layer linked to light rain or snow.",
+       "answer": "",
+       "hint_es": "Capa gris que cubre el cielo."
+      },
+      {
+       "d": 2,
+       "text": "Nimbostratus are thick, dark clouds bringing ___.",
+       "answer": "continuous rain",
+       "hint_es": "Lluvia que no para."
+      },
+      {
+       "d": 1,
+       "text": "Low Clouds Types",
+       "answer": "",
+       "hint_es": "Nubes bajas."
+      },
+      {
+       "d": 2,
+       "text": "Stratus cover the sky like a ___.",
+       "answer": "blanket",
+       "hint_es": "Manta gris en el cielo."
+      },
+      {
+       "d": 2,
+       "text": "Cumulus are fluffy clouds with a ___.",
+       "answer": "flat base",
+       "hint_es": "Base plana y parte superior esponjosa."
+      },
+      {
+       "d": 2,
+       "text": "Stratocumulus look like large, thick ___.",
+       "answer": "large patches",
+       "hint_es": "Grandes parches o zonas."
+      },
+      {
+       "d": 2,
+       "text": "Cumulonimbus are tall clouds responsible for ___.",
+       "answer": "thunderstorms",
+       "hint_es": "Tormentas con truenos y rayos."
+      },
+      {
+       "d": 3,
+       "text": "They can also produce heavy rain, lightning and hail.",
+       "answer": "",
+       "hint_es": "Fenómeno extremo de las nubes verticales."
+      }
+     ]
+    },
+    {
+     "title": "LET'S REVIEW",
+     "instructions_es": "Repasa los conceptos clave sobre clima, tiempo y nubes. Selecciona la palabra correcta del banco.",
+     "layout": "tree",
+     "bank": [
+      "grams",
+      "stratus",
+      "atmosphere",
+      "humidity",
+      "cumulus",
+      "climate",
+      "temperature",
+      "wind",
+      "altocumulus",
+      "weather",
+      "extra",
+      "long period",
+      "precipitation"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Let's Review Weather and Climate",
+       "answer": "",
+       "hint_es": "Repaso general de la unidad."
+      },
+      {
+       "d": 1,
+       "text": "Atmospheric Concepts",
+       "answer": "",
+       "hint_es": "Conceptos básicos de la atmósfera."
+      },
+      {
+       "d": 2,
+       "text": "The ___ is what the atmosphere is like at a particular moment.",
+       "answer": "weather",
+       "hint_es": "Estado del tiempo hoy."
+      },
+      {
+       "d": 2,
+       "text": "___ is the usual weather conditions over a long period of time.",
+       "answer": "climate",
+       "hint_es": "Patrón a largo plazo."
+      },
+      {
+       "d": 1,
+       "text": "Weather Elements",
+       "answer": "",
+       "hint_es": "Elementos para medir el tiempo."
+      },
+      {
+       "d": 2,
+       "text": "___ tells us how hot or cold the air is.",
+       "answer": "temperature",
+       "hint_es": "Medida del calor."
+      },
+      {
+       "d": 3,
+       "text": "It is measured in degrees, not in ___.",
+       "answer": "grams",
+       "hint_es": "Unidad de peso, incorrecta aquí."
+      },
+      {
+       "d": 2,
+       "text": "___ is any form of water that falls from clouds.",
+       "answer": "precipitation",
+       "hint_es": "Lluvia, nieve o granizo."
+      },
+      {
+       "d": 2,
+       "text": "___ is defined as moving air.",
+       "answer": "wind",
+       "hint_es": "Aire en movimiento."
+      },
+      {
+       "d": 2,
+       "text": "___ is the amount of water vapour in the air.",
+       "answer": "humidity",
+       "hint_es": "Cantidad de vapor de agua."
+      },
+      {
+       "d": 1,
+       "text": "Cloud Definitions Review",
+       "answer": "",
+       "hint_es": "Repaso de descripciones de nubes."
+      },
+      {
+       "d": 2,
+       "text": "White fluffy clouds with a flat base are called ___.",
+       "answer": "cumulus",
+       "hint_es": "Nubes de buen tiempo."
+      },
+      {
+       "d": 2,
+       "text": "Low, grey clouds covering the sky like a blanket are ___.",
+       "answer": "stratus",
+       "hint_es": "Nubes bajas y grises."
+      },
+      {
+       "d": 2,
+       "text": "White or grey rounded shapes are ___.",
+       "answer": "altocumulus",
+       "hint_es": "Nubes medias agrupadas."
+      },
+      {
+       "d": 3,
+       "text": "Large tall clouds that grow vertically are cumulonimbus.",
+       "answer": "",
+       "hint_es": "Nubes de gran desarrollo vertical."
+      }
+     ]
+    },
+    {
+     "title": "OUR PROJECT!",
+     "instructions_es": "Sigue los pasos para crear tu proyecto de modelos 3D de nubes. Completa las frases con el banco.",
+     "layout": "tree",
+     "bank": [
+      "label",
+      "cardboard",
+      "cumulus",
+      "stratus",
+      "cirrus",
+      "colour",
+      "extra",
+      "weather",
+      "cumulonimbus",
+      "3D cloud models",
+      "cotton wool",
+      "shape",
+      "position"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Our Project: 3D Clouds",
+       "answer": "",
+       "hint_es": "Proyecto de construcción de nubes."
+      },
+      {
+       "d": 1,
+       "text": "Project Goals",
+       "answer": "",
+       "hint_es": "Lo que aprenderás en la tarea."
+      },
+      {
+       "d": 2,
+       "text": "Understand how clouds help us understand the ___.",
+       "answer": "weather",
+       "hint_es": "Estado atmosférico."
+      },
+      {
+       "d": 2,
+       "text": "Create four small ___ using recycled materials.",
+       "answer": "3D cloud models",
+       "hint_es": "Modelos tridimensionales."
+      },
+      {
+       "d": 1,
+       "text": "Cloud Characteristics to Identify",
+       "answer": "",
+       "hint_es": "Rasgos a estudiar antes de construir."
+      },
+      {
+       "d": 2,
+       "text": "Examine the ___ such as fluffy, flat, thin or tall.",
+       "answer": "shape",
+       "hint_es": "Forma externa de la nube."
+      },
+      {
+       "d": 2,
+       "text": "Check the ___ (white, grey or dark).",
+       "answer": "colour",
+       "hint_es": "Tonalidad de la nube."
+      },
+      {
+       "d": 2,
+       "text": "Determine the ___ in the sky (high or low).",
+       "answer": "position",
+       "hint_es": "Ubicación en altura."
+      },
+      {
+       "d": 1,
+       "text": "Materials Preparation",
+       "answer": "",
+       "hint_es": "Materiales sencillos y reciclados."
+      },
+      {
+       "d": 2,
+       "text": "Use soft ___ to represent fluffy clouds.",
+       "answer": "cotton wool",
+       "hint_es": "Algodón."
+      },
+      {
+       "d": 2,
+       "text": "Use paper and ___ for structure.",
+       "answer": "cardboard",
+       "hint_es": "Cartón."
+      },
+      {
+       "d": 1,
+       "text": "Building and Labelling",
+       "answer": "",
+       "hint_es": "Montaje final de los modelos."
+      },
+      {
+       "d": 2,
+       "text": "Build models for cumulus, stratus, ___ and cumulonimbus.",
+       "answer": "cirrus",
+       "hint_es": "Tipo de nube alta y delgada."
+      },
+      {
+       "d": 2,
+       "text": "Include a ___ on each model with its name.",
+       "answer": "label",
+       "hint_es": "Etiqueta identificativa."
+      },
+      {
+       "d": 3,
+       "text": "Show characteristics like shape, colour and position.",
+       "answer": "",
+       "hint_es": "Detalles finales del modelo."
+      }
+     ]
+    },
+    {
+     "title": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "instructions_es": "Descubre datos increíbles sobre el ciclo del agua. Completa el esquema utilizando el banco de palabras.",
+     "layout": "tree",
+     "bank": [
+      "precipitation",
+      "millions of years",
+      "Sun",
+      "extra",
+      "roots",
+      "save water",
+      "dinosaurs",
+      "transpiration",
+      "evaporate",
+      "clouds",
+      "condensation",
+      "freshwater"
+     ],
+     "rows": [
+      {
+       "d": 0,
+       "text": "Amazing Facts About the Water Cycle",
+       "answer": "",
+       "hint_es": "Curiosidades sobre el agua en la Tierra."
+      },
+      {
+       "d": 1,
+       "text": "Water Duration and Recycling",
+       "answer": "",
+       "hint_es": "Antigüedad del agua en el planeta."
+      },
+      {
+       "d": 2,
+       "text": "Water has been travelling around Earth for ___.",
+       "answer": "millions of years",
+       "hint_es": "Muchísimo tiempo en el planeta."
+      },
+      {
+       "d": 2,
+       "text": "The same water was used by ___ and people in history.",
+       "answer": "dinosaurs",
+       "hint_es": "Grandes reptiles prehistóricos."
+      },
+      {
+       "d": 1,
+       "text": "The Engine and Stages",
+       "answer": "",
+       "hint_es": "Cómo funciona el ciclo."
+      },
+      {
+       "d": 2,
+       "text": "The ___ is the engine that drives the water cycle.",
+       "answer": "Sun",
+       "hint_es": "Estrella que aporta calor."
+      },
+      {
+       "d": 2,
+       "text": "Heat causes water to ___ from oceans and rivers.",
+       "answer": "evaporate",
+       "hint_es": "Pasar de líquido a gas."
+      },
+      {
+       "d": 2,
+       "text": "Vapour cools and forms tiny droplets through ___.",
+       "answer": "condensation",
+       "hint_es": "Proceso de formación de nubes."
+      },
+      {
+       "d": 3,
+       "text": "These droplets form ___ in the sky.",
+       "answer": "clouds",
+       "hint_es": "Acumulaciones de vapor condensado."
+      },
+      {
+       "d": 2,
+       "text": "Heavy droplets fall back to Earth as ___.",
+       "answer": "precipitation",
+       "hint_es": "Lluvia, nieve o granizo."
+      },
+      {
+       "d": 1,
+       "text": "Plants and Conservation",
+       "answer": "",
+       "hint_es": "El papel de las plantas y el ahorro."
+      },
+      {
+       "d": 2,
+       "text": "Plants absorb water through their ___.",
+       "answer": "roots",
+       "hint_es": "Parte de la planta bajo tierra."
+      },
+      {
+       "d": 2,
+       "text": "They release water into the air via ___.",
+       "answer": "transpiration",
+       "hint_es": "Liberación de vapor por las hojas."
+      },
+      {
+       "d": 2,
+       "text": "Only 3% of Earth's water is ___.",
+       "answer": "freshwater",
+       "hint_es": "Agua apta para consumir."
+      },
+      {
+       "d": 3,
+       "text": "Therefore, it is essential to ___ carefully.",
+       "answer": "save water",
+       "hint_es": "Acción de cuidar el recurso hídrico."
+      }
+     ]
+    }
+   ],
+   "test": [
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "How do clouds form in the sky?",
+     "options": [
+      "Cold air rises, warms up, and ice crystals turn into vapour.",
+      "Warm air rises, cools down, and water vapour forms droplets.",
+      "Cold air sinks, warms up, and ocean water turns into dust.",
+      "Warm air sinks, cools down, and liquid water turns into gas."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las nubes se forman cuando el aire cálido sube, se enfría y el vapor de agua se transforma en gotitas de agua o cristales de hielo."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "Into how many main levels are clouds classified based on their altitude?",
+     "options": [
+      "Clouds are grouped into three main cloud levels.",
+      "Clouds are grouped into five main cloud levels.",
+      "Clouds are grouped into four main cloud levels.",
+      "Clouds are grouped into two main cloud levels."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las nubes se clasifican en tres niveles principales según su altitud: altas, medias y bajas."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "What is the altitude range for high-level clouds?",
+     "options": [
+      "High-level clouds form from 8 to 15 kilometres high.",
+      "High-level clouds form from 5 to 13 kilometres high.",
+      "High-level clouds form from 0 to 2 kilometres high.",
+      "High-level clouds form from 2 to 7 kilometres high."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las nubes de nivel alto se encuentran entre los 5 y los 13 kilómetros de altitud."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "What are high-level clouds usually made of?",
+     "options": [
+      "High-level clouds are mainly made of liquid water drops.",
+      "High-level clouds are mainly made of cold ice crystals.",
+      "High-level clouds are mainly made of grey dust particles.",
+      "High-level clouds are mainly made of warm desert sand."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las nubes de nivel alto son normalmente delgadas y están compuestas por cristales de hielo."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "Which group of clouds belongs to the high-level category?",
+     "options": [
+      "This group includes Cirrus, Cirrocumulus, and Cirrostratus.",
+      "This group includes Altocumulus, Altostratus, and Nimbostratus.",
+      "This group includes Cumulonimbus, Stratus, and Altostratus.",
+      "This group includes Stratus, Cumulus, and Stratocumulus."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Cirrus, Cirrocumulus y Cirrostratus son las nubes catalogadas dentro del nivel alto (5-13 km)."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "What is the altitude range for mid-level clouds?",
+     "options": [
+      "Mid-level clouds stay between 0 and 2 kilometres high.",
+      "Mid-level clouds stay between 5 and 13 kilometres high.",
+      "Mid-level clouds stay between 2 and 7 kilometres high.",
+      "Mid-level clouds stay between 7 and 10 kilometres high."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes de nivel medio se forman en la capa atmosférica ubicada entre los 2 y los 7 kilómetros."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "Which types of clouds are classified as mid-level clouds?",
+     "options": [
+      "Mid-level clouds are Cumulonimbus, Cirrus, and Stratus.",
+      "Mid-level clouds are Altocumulus, Altostratus, and Nimbostratus.",
+      "Mid-level clouds are Cirrus, Cirrocumulus, and Cirrostratus.",
+      "Mid-level clouds are Stratus, Cumulus, and Stratocumulus."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las nubes de nivel medio incluyen Altocumulus, Altostratus y Nimbostratus."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "What is the altitude range for low-level clouds?",
+     "options": [
+      "Low-level clouds stay between 2 and 7 kilometres high.",
+      "Low-level clouds stay between 3 and 6 kilometres high.",
+      "Low-level clouds stay between 0 and 2 kilometres high.",
+      "Low-level clouds stay between 5 and 13 kilometres high."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes de nivel bajo son las más cercanas a la tierra y se sitúan entre los 0 y los 2 kilómetros."
+    },
+    {
+     "section": "Clouds and Cloud Levels",
+     "q": "Which list contains clouds from the low-level category?",
+     "options": [
+      "This group has Stratus, Cumulus, Stratocumulus, and Cumulonimbus.",
+      "This group has Altocumulus, Altostratus, Stratocumulus, and Cirrus.",
+      "This group has Cirrus, Cirrocumulus, Cirrostratus, and Altocumulus.",
+      "This group has Altostratus, Nimbostratus, Cirrus, and Cumulus."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Stratus, Cumulus, Stratocumulus y Cumulonimbus son las nubes que forman el nivel bajo."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What is a main feature of Cirrus clouds?",
+     "options": [
+      "They are thin, white clouds made completely of ice crystals.",
+      "They are low, thick clouds that cover the ground like mist.",
+      "They are dark, grey clouds bringing heavy storms of rain.",
+      "They are large, puffy clouds made completely of water drops."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las nubes Cirrus son delgadas, blancas, con aspecto sedoso y compuestas totalmente por cristales de hielo."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "When do Cirrus clouds often appear in the sky?",
+     "options": [
+      "They are seen during the middle of the afternoon only.",
+      "They appear only when light rain or drizzle is falling.",
+      "They show up in red or yellow near sunrise or sunset.",
+      "They form during heavy electrical storms in the night."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes Cirrus suelen aparecer antes del amanecer o después del atardecer con tonos rojos o amarillos."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "How can Cirrocumulus clouds be identified?",
+     "options": [
+      "They are tall, grey structures that produce heavy hail.",
+      "They are thick, low blankets that cause continuous rain.",
+      "They are dark, heavy layers covering all the sky.",
+      "They are small, white, and look like tiny cotton balls."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Las nubes Cirrocumulus son pequeñas, blancas y parecen diminutas bolas de algodón repartidas por el cielo."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What special visual effect can Cirrostratus clouds create?",
+     "options": [
+      "They can show a red storm light during noon hours.",
+      "They can create a heavy curtain of dark fog.",
+      "They can make a bright halo around the Sun or Moon.",
+      "They can form a thick black pattern in the sky."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes Cirrostratus son delgadas y transparentes como un velo, creando un efecto de halo alrededor del Sol o la Luna."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What do Altocumulus clouds look like?",
+     "options": [
+      "They look like thin silky threads high in the sky.",
+      "They look like low grey blankets creating thick fog.",
+      "They look like white or grey groups of rounded shapes.",
+      "They look like tall dark masses reaching the ground."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes Altocumulus son de color blanco o gris y tienen la apariencia de grupos de formas redondeadas."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What type of weather is often linked to Altostratus clouds?",
+     "options": [
+      "They frequently bring thunderstorms with large hail.",
+      "They always bring heavy downpours for many weeks.",
+      "They often bring light rain or snow before a storm.",
+      "They usually bring completely clear and sunny days."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes Altostratus forman una capa gris y suelen asociarse con lluvia ligera o nieve antes del mal tiempo."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "Which statement describes Nimbostratus clouds?",
+     "options": [
+      "They are thin, clear layers that make a sun halo.",
+      "They are thick, dark layers that bring steady rain.",
+      "They are light, fluffy shapes that show clear skies.",
+      "They are small cotton puffs that never bring rain."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Las nubes Nimbostratus son gruesas y oscuras, y traen consigo lluvia o nieve de forma continua."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What is a main characteristic of Stratus clouds?",
+     "options": [
+      "They are low, grey layers that cover the whole sky.",
+      "They are high layers made only of ice crystals.",
+      "They are white cotton shapes showing sunny weather.",
+      "They are tall towers that bring severe lightning."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las nubes Stratus son nubes bajas y grises que cubren el cielo a modo de manta y pueden formar niebla o llovizna."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "What do Cumulus clouds usually indicate?",
+     "options": [
+      "They usually show the arrival of a thick fog layer.",
+      "They usually show constant rain blocking the sun.",
+      "They usually show good weather, but can grow bigger.",
+      "They usually show continuous heavy snowfall."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Las nubes Cumulus son esponjosas y de base plana; generalmente significan buen tiempo, aunque pueden crecer."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "How do Stratocumulus clouds appear in the sky?",
+     "options": [
+      "They appear as dark vertical towers bringing hail.",
+      "They appear as high, thin veil layers with halos.",
+      "They appear as small white cotton balls everywhere.",
+      "They appear as large, thick patches of grey or white."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Las nubes Stratocumulus parecen parches grandes y gruesos de color gris o blanco que pueden producir lluvia ligera."
+    },
+    {
+     "section": "TYPES OF CLOUDS",
+     "q": "Which clouds grow vertically and cause thunderstorms, lightning, and hail?",
+     "options": [
+      "They are tall storm clouds bringing rain and lightning.",
+      "They are thin middle layers bringing gentle snow.",
+      "They are high ice clouds bringing light breezes.",
+      "They are tiny crystal clouds bringing morning frost."
+     ],
+     "answer_idx": 0,
+     "explain_es": "Las nubes Cumulonimbus son grandes y altas, crecen verticalmente y son responsables de las tormentas eléctricas."
+    },
+    {
+     "section": "LET'S REVIEW",
+     "q": "According to the review section, what is a landscape without cities?",
+     "options": [
+      "A city landscape",
+      "A ruined landscape",
+      "A farmed landscape",
+      "A natural landscape"
+     ],
+     "answer_idx": 3,
+     "explain_es": "El repaso aclara que un paisaje sin ciudades ni construcciones humanas es un paisaje natural."
+    },
+    {
+     "section": "LET'S REVIEW",
+     "q": "What is the correct scientific definition of climate?",
+     "options": [
+      "The usual weather over a long time",
+      "The daily temperature in the morning",
+      "The sudden rainfall during a storm",
+      "The changing wind speed on a beach"
+     ],
+     "answer_idx": 0,
+     "explain_es": "El clima es el estado habitual del tiempo en un lugar durante un largo periodo de tiempo."
+    },
+    {
+     "section": "LET'S REVIEW",
+     "q": "How is weather defined in contrast to climate?",
+     "options": [
+      "The atmosphere at a single moment",
+      "The normal weather over many years",
+      "The yearly pattern of cold snow",
+      "The average heat of a summer season"
+     ],
+     "answer_idx": 0,
+     "explain_es": "El tiempo meteorológico es cómo se encuentra la atmósfera en un momento o día determinado."
+    },
+    {
+     "section": "LET'S REVIEW",
+     "q": "What is precipitation according to the review facts?",
+     "options": [
+      "Wind that blows across the ocean",
+      "Heat that comes from the bright sun",
+      "Steam that rises from hot water",
+      "Water that falls from the clouds"
+     ],
+     "answer_idx": 3,
+     "explain_es": "La precipitación se define como cualquier forma de agua que cae desde las nubes."
+    },
+    {
+     "section": "LET'S REVIEW",
+     "q": "What are three geographical factors that affect climate?",
+     "options": [
+      "Rainfall, humidity, and wind speed",
+      "River length, soil type, and forests",
+      "Cloud height, air pressure, and storms",
+      "Latitude, altitude, and sea distance"
+     ],
+     "answer_idx": 3,
+     "explain_es": "La latitud, la altitud y la distancia respecto al mar son tres factores geográficos que afectan al clima."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "How many 3D cloud models will students create in the project?",
+     "options": [
+      "Four small cloud models",
+      "Five small cloud models",
+      "Ten small cloud models",
+      "Six small cloud models"
+     ],
+     "answer_idx": 0,
+     "explain_es": "El proyecto requiere que los estudiantes construyan cuatro modelos 3D, uno para cada tipo principal de nube."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "Which four main cloud types are focused on during the project?",
+     "options": [
+      "Nimbus, altocumulus, cirrostratus, and fog",
+      "Cirrocumulus, nimbostratus, haze, and dew",
+      "Cumulus, stratus, cirrus, and cumulonimbus",
+      "Stratocumulus, altostratus, storm, and mist"
+     ],
+     "answer_idx": 2,
+     "explain_es": "El proyecto trabaja con los cuatro tipos principales: cumulus, stratus, cirrus y cumulonimbus."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "What feature must be identified before building each cloud model?",
+     "options": [
+      "Rain amount, speed, and time",
+      "Height in metres, size, and sound",
+      "Weight, temperature, and age",
+      "Shape, colour, and sky position"
+     ],
+     "answer_idx": 3,
+     "explain_es": "Antes de construir el modelo, se deben identificar la forma, el color y la posición en el cielo."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "What suggested materials can be used to make the 3D models?",
+     "options": [
+      "Heavy stones, glass, and iron",
+      "Liquid water, ice, and mud",
+      "Wood planks, bricks, and sand",
+      "Cotton wool, paper, and cardboard"
+     ],
+     "answer_idx": 3,
+     "explain_es": "Se utilizan materiales sencillos y reciclados como algodón, papel, cartón, pegamento y tijeras."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "What specific characteristics represent the Cumulonimbus model?",
+     "options": [
+      "Flat and grey structure",
+      "Tall and dark appearance",
+      "Fluffy and white shape",
+      "Thin and high position"
+     ],
+     "answer_idx": 1,
+     "explain_es": "En el paso de construcción, el modelo de Cumulonimbus se define como alto y oscuro (tall and dark)."
+    },
+    {
+     "section": "OUR PROJECT!",
+     "q": "What must be included on the label attached to each model?",
+     "options": [
+      "Recycled items used in building.",
+      "Student name and project date.",
+      "Cloud type name and main features.",
+      "Air pressure measured that day."
+     ],
+     "answer_idx": 2,
+     "explain_es": "Cada etiqueta debe incluir el nombre del tipo de nube y sus características principales."
+    },
+    {
+     "section": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "q": "Why is the water you drink today special?",
+     "options": [
+      "It stays completely frozen inside ocean ice.",
+      "It falls from high clouds as brand-new water.",
+      "It was created by green plants recently.",
+      "It has existed on Earth for millions of years."
+     ],
+     "answer_idx": 3,
+     "explain_es": "El agua se recicla continuamente, por lo que el agua que bebemos ha estado en la Tierra durante millones de años."
+    },
+    {
+     "section": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "q": "What acts as the engine of the water cycle?",
+     "options": [
+      "The water in plant roots.",
+      "The moving ocean tides.",
+      "The strong wind forces.",
+      "The heat from the Sun."
+     ],
+     "answer_idx": 3,
+     "explain_es": "El Sol es el motor del ciclo del agua, ya que su calor provoca la evaporación del agua."
+    },
+    {
+     "section": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "q": "How do plants contribute to the water cycle?",
+     "options": [
+      "They melt deep mountain snow using root heat.",
+      "They cool down rising water vapour with bark.",
+      "They turn salty water directly into white clouds.",
+      "They release water into the air through leaves."
+     ],
+     "answer_idx": 3,
+     "explain_es": "Las plantas absorben agua por sus raíces y devuelven parte de ella a la atmósfera a través de la transpiración."
+    },
+    {
+     "section": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "q": "What percentage of Earth's water is freshwater?",
+     "options": [
+      "Only about 50% of Earth's water.",
+      "Only about 3% of Earth's water.",
+      "Only about 97% of Earth's water.",
+      "Only about 10% of Earth's water."
+     ],
+     "answer_idx": 1,
+     "explain_es": "Alrededor del 97 % del agua de la Tierra es salada, lo que significa que solo el 3 % es agua dulce."
+    },
+    {
+     "section": "AMAZING FACTS ABOUT THE WATER CYCLE",
+     "q": "Which statement about the water cycle is true?",
+     "options": [
+      "It never stops moving and works every day.",
+      "It stops completely in cold winter months.",
+      "It only occurs above very deep oceans.",
+      "It relies entirely on heavy human work."
+     ],
+     "answer_idx": 0,
+     "explain_es": "El ciclo del agua nunca se detiene; funciona todos los días continuamente en todo el planeta."
+    }
+   ],
+   "test_bal": 1,
+   "journey": {
+    "0": {
+     "jv": 3,
+     "scene": "Clouds and Cloud Levels",
+     "emoji": "☁️",
+     "story_es": "Érase una vez en el cielo, donde el aire cálido sube y se enfría para formar nubes a diferentes alturas.",
+     "traveler": "✈️",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"220\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"115\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">❄️</text></g><g id=\"p2\"><ellipse cx=\"580\" cy=\"241\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"83\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"475\" y=\"67\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">⛅</text></g><g id=\"p3\"><ellipse cx=\"400\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"295\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌧️</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "High-level clouds",
+       "emoji": "❄️",
+       "says_en": "I float very high in the sky and I am made of ice crystals!",
+       "text_en": "Clouds found between 5 and 13 kilometres high in the atmosphere.",
+       "text_es": "Nubes que se encuentran muy altas, entre 5 y 13 kilómetros de altura.",
+       "body_en": "High-level clouds form at extreme altitudes because temperatures are much colder, resulting in thin structures made of ice crystals compared to lower clouds.",
+       "body_es": "Las nubes altas se forman a gran altitud porque hace más frío, creando estructuras delgadas de cristales de hielo comparadas con las nubes bajas.",
+       "clue_en": "I am located between 5 and 13 kilometres high and I am usually thin and made of ice crystals.",
+       "clue_es": "Estoy situada entre 5 y 13 kilómetros de altura, suelo ser delgada y estoy hecha de cristales de hielo.",
+       "why_es": "Porque esta pista menciona la altitud exacta de 5 a 13 km y su composición de cristales de hielo, igual que un sombrero de copa muy alto."
+      },
+      {
+       "id": "p2",
+       "name": "Mid-level clouds",
+       "emoji": "⛅",
+       "says_en": "I hang out in the middle layer of the sky with water droplets!",
+       "text_en": "Clouds that form in the middle layer of the atmosphere between 2 and 7 kilometres.",
+       "text_es": "Nubes que se forman en la capa media de la atmósfera entre 2 y 7 kilómetros.",
+       "body_en": "Mid-level clouds form in the middle layer of the atmosphere because warm air cools halfway up, producing water droplets and sometimes ice crystals.",
+       "body_es": "Las nubes de nivel medio se forman en la capa media porque el aire cálido se enfría a mitad de camino, produciendo gotas de agua y a veces cristales de hielo.",
+       "clue_en": "I form in the middle layer of the atmosphere between 2 and 7 kilometres high.",
+       "clue_es": "Me formo en la capa media de la atmósfera entre 2 y 7 kilómetros de altura.",
+       "why_es": "Porque describe su posición intermedia en la atmósfera, como estar en el piso del medio de un edificio."
+      },
+      {
+       "id": "p3",
+       "name": "Low-level clouds",
+       "emoji": "🌧️",
+       "says_en": "I am close to the ground and I can bring rain!",
+       "text_en": "Clouds that are closer to the ground between 0 and 2 kilometres.",
+       "text_es": "Nubes que están más cerca del suelo entre 0 y 2 kilómetros.",
+       "body_en": "Low-level clouds stay closer to the ground because they are thicker, which makes them heavier and often able to bring rain compared to higher clouds.",
+       "body_es": "Las nubes de nivel bajo se quedan más cerca del suelo porque son más gruesas, lo que las hace más pesadas y capaces de traer lluvia en comparación con las nubes altas.",
+       "clue_en": "I am closer to the ground, usually thicker, and may bring rain.",
+       "clue_es": "Estoy más cerca del suelo, suelo ser más gruesa y puedo traer lluvia.",
+       "why_es": "Porque destaca su cercanía al suelo y su capacidad de producir lluvia, como una esponja mojada y pesada abajo."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "Warm air rises high into the sky, cools down, and forms thin ice crystal clouds at 5-13 km.",
+       "es": "El aire cálido sube alto al cielo, se enfría y forma nubes delgadas de cristales de hielo a 5-13 km."
+      },
+      {
+       "part": "p2",
+       "en": "Water vapour also stops in the middle layer at 2-7 km to create mid-level clouds.",
+       "es": "El vapor de agua también se detiene en la capa media a 2-7 km para crear nubes de nivel medio."
+      },
+      {
+       "part": "p3",
+       "en": "Finally, heavier droplets stay close to the ground at 0-2 km as low-level clouds that may bring rain.",
+       "es": "Finalmente, las gotas más pesadas se quedan cerca del suelo a 0-2 km como nubes bajas que pueden traer lluvia."
+      }
+     ],
+     "outro_es": "¡Así es como las nubes se organizan en diferentes niveles según su altura en el cielo!"
+    },
+    "1": {
+     "jv": 3,
+     "scene": "Types of Clouds",
+     "emoji": "☁️",
+     "story_es": "Érase una vez en el gran cielo azul, donde cada pequeña nube tiene una misión especial para mantener el tiempo en equilibrio. ¡Vamos a descubrir cómo trabajan juntas!",
+     "traveler": "✈️",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"160\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"66\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">❄️</text></g><g id=\"p2\"><ellipse cx=\"400\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"306\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">☀️</text></g><g id=\"p3\"><ellipse cx=\"640\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"546\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌫️</text></g><g id=\"p4\"><ellipse cx=\"160\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#d49b00\"/><rect x=\"66\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT3)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌧️</text></g><g id=\"p5\"><ellipse cx=\"400\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#6a4cc2\"/><rect x=\"306\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT4)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">⚡</text></g><g id=\"p6\"><ellipse cx=\"640\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#c4488f\"/><rect x=\"546\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT5)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌥️</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Cirrus",
+       "emoji": "❄️",
+       "says_en": "I am made completely of ice crystals and look like silk!",
+       "text_en": "Thin and white clouds with a silky appearance.",
+       "text_es": "Nubes finas y blancas con apariencia sedosa.",
+       "body_en": "Because they are made completely of ice crystals, they often appear before sunrise or after sunset to show colorful red or yellow hues. They act as early messengers in the sky compared to lower, thicker clouds.",
+       "body_es": "Como están hechas completamente de cristales de hielo, aparecen antes del amanecer mostrando tonos rojos o amarillos, actuando como mensajeras anticipadas en comparación con las nubes bajas.",
+       "clue_en": "I am thin and white with a silky look, made completely of ice crystals.",
+       "clue_es": "Soy fina y blanca con aspecto sedoso, hecha completamente de cristales de hielo.",
+       "why_es": "Esta pista describe los cristales de hielo y la apariencia sedosa que caracterizan únicamente a este tipo de nube alta."
+      },
+      {
+       "id": "p2",
+       "name": "Cumulus",
+       "emoji": "☀️",
+       "says_en": "I am fluffy with a flat base, usually bringing good weather!",
+       "text_en": "White, fluffy clouds with a flat base.",
+       "text_es": "Nubes blancas y esponjosas con una base plana.",
+       "body_en": "They usually mean good weather because their fluffy structure floats peacefully, although they can grow into storm clouds if they get too tall.",
+       "body_es": "Suelen significar buen tiempo porque su estructura esponjosa flota pacíficamente, aunque pueden crecer y convertirse en nubes de tormenta.",
+       "clue_en": "I am white and fluffy with a flat base, usually meaning good weather.",
+       "clue_es": "Soy blanca y esponjosa con una base plana, y normalmente indico buen tiempo.",
+       "why_es": "La mención de la base plana y la esponjosidad identifica perfectamente a esta nube."
+      },
+      {
+       "id": "p3",
+       "name": "Stratus",
+       "emoji": "🌫️",
+       "says_en": "I cover the sky like a grey blanket and can form mist or fog!",
+       "text_en": "Low, grey clouds that cover the sky like a blanket.",
+       "text_es": "Nubes bajas y grises que cubren el cielo como una manta.",
+       "body_en": "Compared to high clouds, they stay low to the ground and can produce light rain or drizzle because they form a dense layer.",
+       "body_es": "En comparación con las nubes altas, se mantienen bajas en el suelo y pueden producir llovizna porque forman una capa densa.",
+       "clue_en": "I am a low, grey blanket in the sky that can form mist or fog.",
+       "clue_es": "Soy una manta baja y gris en el cielo que puede formar niebla.",
+       "why_es": "Describe una capa baja y gris que actúa como una manta, igual que la niebla."
+      },
+      {
+       "id": "p4",
+       "name": "Nimbostratus",
+       "emoji": "🌧️",
+       "says_en": "I am thick and dark, bringing continuous rain or snow!",
+       "text_en": "Thick, dark clouds that bring continuous rain or snow.",
+       "text_es": "Nubes gruesas y oscuras que traen lluvia o nieve continua.",
+       "body_en": "They block sunlight completely because they form a thick, dark layer, causing continuous precipitation for the whole area.",
+       "body_es": "Bloquean la luz del sol por completo porque forman una capa gruesa y oscura, provocando precipitación continua en toda la zona.",
+       "clue_en": "I am thick and dark, covering the sky completely to bring continuous rain.",
+       "clue_es": "Soy gruesa y oscura, cubriendo el cielo por completo para traer lluvia continua.",
+       "why_es": "Su grosor y oscuridad son claves para bloquear el Sol y traer lluvia continua."
+      },
+      {
+       "id": "p5",
+       "name": "Cumulonimbus",
+       "emoji": "⚡",
+       "says_en": "I grow vertically and cause powerful thunderstorms and lightning!",
+       "text_en": "Large, tall clouds that grow vertically and cause thunderstorms.",
+       "text_es": "Nubes grandes y altas que crecen verticalmente y causan tormentas.",
+       "body_en": "Because they grow very tall vertically, they are responsible for dangerous thunderstorms, heavy rain, lightning and sometimes hail compared to flat clouds.",
+       "body_es": "Como crecen muy altas verticalmente, son responsables de tormentas peligrosas, lluvia intensa y rayos en comparación con las nubes planas.",
+       "clue_en": "I am a large, tall cloud growing vertically and responsible for thunderstorms.",
+       "clue_es": "Soy una nube grande y alta que crece verticalmente y causa tormentas.",
+       "why_es": "El crecimiento vertical gigante y los rayos identifican esta tormenta."
+      },
+      {
+       "id": "p6",
+       "name": "Altocumulus",
+       "emoji": "🌥️",
+       "says_en": "I look like groups of rounded shapes and can indicate weather changes!",
+       "text_en": "White or grey clouds looking like groups of rounded shapes.",
+       "text_es": "Nubes blancas o grises que parecen grupos de formas redondeadas.",
+       "body_en": "They appear before storms to signal changes in the weather, acting as a middle-level warning system for the atmosphere.",
+       "body_es": "Aparecen antes de las tormentas para señalar cambios en el tiempo, actuando como un sistema de alerta de nivel medio para la atmósfera.",
+       "clue_en": "I am white or grey with groups of rounded shapes that appear before storms.",
+       "clue_es": "Soy blanca o gris con grupos de formas redondeadas que aparecen antes de tormentas.",
+       "why_es": "Las formas redondeadas agrupadas son la seña de identidad de esta altitud."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "High in the sky, Cirrus ice crystals catch the early sunlight and shine like silk.",
+       "es": "Muy alto en el cielo, los cristales de hielo de Cirrus capturan la luz del sol y brillan como la seda."
+      },
+      {
+       "part": "p6",
+       "en": "Suddenly, Altocumulus rounded shapes gather together to signal that a weather change is coming.",
+       "es": "De repente, las formas redondeadas de Altocumulus se juntan para indicar que se avecina un cambio."
+      },
+      {
+       "part": "p2",
+       "en": "Fluffy Cumulus clouds float peacefully, enjoying the nice weather while it lasts.",
+       "es": "Las nubes esponjosas de Cumulus flotan pacíficamente, disfrutando del buen tiempo mientras dura."
+      },
+      {
+       "part": "p3",
+       "en": "Below them, a low Stratus blanket rolls in, turning the sky grey and forming gentle mist.",
+       "es": "Debajo de ellas, una manta baja de Stratus se extiende, volviendo el cielo gris y formando niebla suave."
+      },
+      {
+       "part": "p4",
+       "en": "Then Nimbostratus blocks the sunlight completely, bringing heavy and continuous rain.",
+       "es": "Entonces Nimbostratus bloquea la luz del sol por completo, trayendo lluvia abundante y continua."
+      },
+      {
+       "part": "p5",
+       "en": "Finally, towering Cumulonimbus grows vertically, unleashing mighty thunder and lightning across the sky!",
+       "es": "Finalmente, el gigantesco Cumulonimbus crece verticalmente, ¡desatando truenos y rayos poderosos por todo el cielo!"
+      }
+     ],
+     "outro_es": "¡Así es como las diferentes nubes trabajan juntas en equipo para formar el clima de nuestro planeta!"
+    },
+    "2": {
+     "jv": 3,
+     "scene": "Factors Affecting Climate and Weather Elements",
+     "emoji": "🌡️",
+     "story_es": "Érase una vez… la gran máquina del tiempo de la Tierra. Aquí, cada elemento y factor trabaja en equipo para decidir si hoy llevamos abrigo o bañador.",
+     "traveler": "☀️",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"160\" cy=\"181\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"70\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"66\" y=\"54\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"105\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">🌐</text></g><g id=\"p2\"><ellipse cx=\"400\" cy=\"181\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"70\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"306\" y=\"54\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"105\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">🏔️</text></g><g id=\"p3\"><ellipse cx=\"640\" cy=\"181\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"70\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"546\" y=\"54\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"105\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">🌊</text></g><g id=\"p4\"><ellipse cx=\"160\" cy=\"327\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"217\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#d49b00\"/><rect x=\"66\" y=\"201\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT3)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">🌡️</text></g><g id=\"p5\"><ellipse cx=\"400\" cy=\"327\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"217\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#6a4cc2\"/><rect x=\"306\" y=\"201\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT4)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">🌧️</text></g><g id=\"p6\"><ellipse cx=\"640\" cy=\"327\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"217\" width=\"187\" height=\"103\" rx=\"26\" fill=\"#c4488f\"/><rect x=\"546\" y=\"201\" width=\"187\" height=\"103\" rx=\"26\" fill=\"url(#gT5)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"252\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">💧</text></g><g id=\"p7\"><ellipse cx=\"400\" cy=\"474\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"295\" y=\"363\" width=\"210\" height=\"103\" rx=\"26\" fill=\"#d4691a\"/><rect x=\"295\" y=\"347\" width=\"210\" height=\"103\" rx=\"26\" fill=\"url(#gT6)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"399\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"56\">💨</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Latitude",
+       "emoji": "🌐",
+       "says_en": "I am latitude, and I control how directly the sun rays hit the Earth!",
+       "text_en": "Latitude is the distance of a place from the equator.",
+       "text_es": "La latitud es como la distancia al radiador de una habitación: cuanto más cerca del centro (ecuador), más calor hace.",
+       "body_en": "Higher latitude causes lower temperatures, whereas places near the equator receive direct sunlight and remain warmer.",
+       "body_es": "A mayor latitud la temperatura es más baja, mientras que cerca del ecuador hace más calor.",
+       "clue_en": "This geographic factor measures how far a place is from the equator line.",
+       "clue_es": "Este factor geográfico mide la distancia desde una zona hasta la línea del ecuador.",
+       "why_es": "Es la latitud porque mide lo cerca o lejos que estás del centro caluroso del planeta."
+      },
+      {
+       "id": "p2",
+       "name": "Altitude",
+       "emoji": "🏔️",
+       "says_en": "I am altitude, and the higher up you go, the colder it gets!",
+       "text_en": "Altitude is the height of a place above sea level.",
+       "text_es": "La altitud es como subir la escalera de un rascacielos: cuanto más alto subes, más fresco es el aire.",
+       "body_en": "As altitude increases, the temperature decreases, which makes high mountains colder than low plains.",
+       "body_es": "Al aumentar la altitud, la temperatura disminuye, haciendo que las montañas sean más frías que las llanuras.",
+       "clue_en": "This factor measures how high a mountain or land is above the level of the sea.",
+       "clue_es": "Este factor mide la altura de una montaña o terreno por encima del nivel del mar.",
+       "why_es": "Es la altitud porque indica cuánto nos elevamos hacia el cielo respecto al mar."
+      },
+      {
+       "id": "p3",
+       "name": "Distance from the sea",
+       "emoji": "🌊",
+       "says_en": "I am the ocean, and I keep coastal weather mild and soft!",
+       "text_en": "Distance from the sea is how far inland a region is located.",
+       "text_es": "La distancia al mar actúa como una manta térmica gigante que suaviza las temperaturas de la costa.",
+       "body_en": "Water warms up and cools down slower than land, so coastal areas have milder climates compared to inland zones.",
+       "body_es": "El agua se calienta y enfría más despacio que la tierra, por lo que la costa tiene un clima más suave que el interior.",
+       "clue_en": "This factor explains why coastal places have softer temperatures than inland cities.",
+       "clue_es": "Este factor explica por qué las ciudades costeras tienen temperaturas más suaves que las del interior.",
+       "why_es": "Es la distancia al mar porque el agua del océano ayuda a regular la temperatura cercana."
+      },
+      {
+       "id": "p4",
+       "name": "Temperature",
+       "emoji": "🌡️",
+       "says_en": "I am temperature, and I tell you how hot or cold the air is!",
+       "text_en": "Temperature is a weather element measured in degrees Celsius.",
+       "text_es": "La temperatura es la voz del aire que nos dice si hace calor de helado o frío de sopa caliente.",
+       "body_en": "Higher thermal energy makes the air warm, while lower energy results in cold conditions for the atmosphere.",
+       "body_es": "Una mayor energía hace que el aire esté caliente, mientras que menos energía provoca frío.",
+       "clue_en": "This weather element indicates how hot or cold the atmosphere is at a specific moment.",
+       "clue_es": "Este elemento del tiempo indica lo caliente o frío que está el aire en un momento determinado.",
+       "why_es": "Es la temperatura porque nos dice cuántos grados marca el termómetro."
+      },
+      {
+       "id": "p5",
+       "name": "Precipitation",
+       "emoji": "🌧️",
+       "says_en": "I am precipitation, bringing liquid water or snow down from clouds!",
+       "text_en": "Precipitation is any form of water that falls from clouds to the ground.",
+       "text_es": "La precipitación es el regalo del agua que cae del cielo, ya sea en forma de lluvia, nieve o granizo.",
+       "body_en": "When cloud droplets become heavy, gravity pulls them down as rain or snow to feed rivers.",
+       "body_es": "Cuando las gotas de las nubes pesan mucho, la gravedad las hace caer como lluvia o nieve para llenar los ríos.",
+       "clue_en": "This term includes rain, snow, and hail falling down from clouds.",
+       "clue_es": "Este término incluye la lluvia, la nieve y el granizo que caen desde las nubes.",
+       "why_es": "Es la precipitación porque abarca todas las formas de agua que caen del cielo."
+      },
+      {
+       "id": "p6",
+       "name": "Humidity",
+       "emoji": "💧",
+       "says_en": "I am humidity, the invisible water vapour floating around you!",
+       "text_en": "Humidity is the amount of water vapour contained in the air.",
+       "text_es": "La humedad es el agua fantasma e invisible que flota en el aire antes de formar nubes.",
+       "body_en": "High humidity causes air to feel moist, whereas low humidity leaves the air dry.",
+       "body_es": "La alta humedad hace que el aire se sienta húmedo, mientras que la baja humedad lo deja seco.",
+       "clue_en": "This element measures the quantity of invisible water vapour present in the air.",
+       "clue_es": "Este elemento mide la cantidad de vapor de agua invisible presente en el aire.",
+       "why_es": "Es la humedad porque cuenta cuánto vapor de agua se esconde en el aire."
+      },
+      {
+       "id": "p7",
+       "name": "Wind",
+       "emoji": "💨",
+       "says_en": "I am wind, the moving air pushing clouds across the sky!",
+       "text_en": "Wind is simply air in motion across the landscape.",
+       "text_es": "El viento es el aire travieso que corre sin parar y mueve las hojas de los árboles.",
+       "body_en": "Differences in air pressure cause air to move, which creates light breezes or strong storms.",
+       "body_es": "Las diferencias de presión hacen que el aire se mueva, creando suaves brisas o fuertes tormentas.",
+       "clue_en": "This atmospheric element is defined as air that is constantly moving.",
+       "clue_es": "Este elemento atmosférico se define simplemente como aire en movimiento.",
+       "why_es": "Es el viento porque se refiere al aire desplazándose de un lugar a otro."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p1",
+       "en": "Latitude determines how much solar heat reaches the region.",
+       "es": "La latitud determina cuánto calor del sol llega a la región."
+      },
+      {
+       "part": "p2",
+       "en": "As terrain goes up in altitude, the atmospheric temperature drops.",
+       "es": "A medida que el terreno sube en altitud, la temperatura atmosférica baja."
+      },
+      {
+       "part": "p3",
+       "en": "The distance from the sea regulates extreme temperatures near the coast.",
+       "es": "La distancia al mar regula las temperaturas extremas cerca de la costa."
+      },
+      {
+       "part": "p4",
+       "en": "Temperature measures how hot or cold the air becomes.",
+       "es": "La temperatura mide cómo de caliente o frío se vuelve el aire."
+      },
+      {
+       "part": "p6",
+       "en": "Humidity gathers invisible water vapour into the air.",
+       "es": "La humedad acumula vapor de agua invisible en el aire."
+      },
+      {
+       "part": "p7",
+       "en": "Wind moves the moist air high into the sky.",
+       "es": "El viento mueve el aire húmedo hacia lo alto del cielo."
+      },
+      {
+       "part": "p5",
+       "en": "Precipitation releases water back to the ground as rain or snow.",
+       "es": "La precipitación devuelve el agua al suelo en forma de lluvia o nieve."
+      }
+     ],
+     "outro_es": "¡Y así es como los factores y elementos del clima trabajan juntos en la gran máquina de la atmósfera!"
+    },
+    "3": {
+     "jv": 3,
+     "scene": "Our Cloud Project",
+     "emoji": "☁️",
+     "story_es": "Érase una vez, un grupo de valientes estudiantes decidió construir un gran proyecto sobre el cielo y las nubes con materiales reciclados.",
+     "traveler": "✂️",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"160\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"66\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">☁️</text></g><g id=\"p2\"><ellipse cx=\"400\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"306\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌫️</text></g><g id=\"p3\"><ellipse cx=\"640\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"546\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌬️</text></g><g id=\"p4\"><ellipse cx=\"220\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"115\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#d49b00\"/><rect x=\"115\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT3)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"220\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">⚡</text></g><g id=\"p5\"><ellipse cx=\"580\" cy=\"461\" rx=\"105\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"475\" y=\"303\" width=\"210\" height=\"150\" rx=\"26\" fill=\"#6a4cc2\"/><rect x=\"475\" y=\"287\" width=\"210\" height=\"150\" rx=\"26\" fill=\"url(#gT4)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"580\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">✂️</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Cumulus",
+       "emoji": "☁️",
+       "says_en": "I am fluffy and white!",
+       "text_en": "Cumulus cloud model",
+       "text_es": "Modelo de nube cúmulo",
+       "body_en": "Because cumulus clouds are fluffy and white, they represent sunny weather for the project.",
+       "body_es": "Como las nubes cúmulo son esponjosas y blancas, representan el tiempo soleado para el proyecto.",
+       "clue_en": "I look fluffy and white in the sky.",
+       "clue_es": "Tengo un aspecto esponjoso y blanco en el cielo.",
+       "why_es": "La pista menciona que es esponjosa y blanca, lo que define perfectamente a las nubes cúmulo."
+      },
+      {
+       "id": "p2",
+       "name": "Stratus",
+       "emoji": "🌫️",
+       "says_en": "I am flat and grey like a blanket.",
+       "text_en": "Stratus cloud model",
+       "text_es": "Modelo de nube estrato",
+       "body_en": "Stratus models are flat and grey, which helps students show overcast days.",
+       "body_es": "Los modelos de estrato son planos y grises, lo que ayuda a los estudiantes a mostrar días nublados.",
+       "clue_en": "I am flat, grey and low in the sky.",
+       "clue_es": "Soy plana, gris y baja en el cielo.",
+       "why_es": "Describe una nube que es plana y gris, características únicas de las nubes stratus."
+      },
+      {
+       "id": "p3",
+       "name": "Cirrus",
+       "emoji": "🌬️",
+       "says_en": "I am thin and high up!",
+       "text_en": "Cirrus cloud model",
+       "text_es": "Modelo de nube cirro",
+       "body_en": "Cirrus models are thin and high, showing how ice crystals form far up in the atmosphere.",
+       "body_es": "Los modelos de cirro son finos y altos, mostrando cómo los cristales de hielo se forman arriba en la atmósfera.",
+       "clue_en": "I am thin and located very high.",
+       "clue_es": "Soy fina y estoy situada muy arriba.",
+       "why_es": "Identifica claramente a las nubes cirrus por ser finas y estar altas."
+      },
+      {
+       "id": "p4",
+       "name": "Cumulonimbus",
+       "emoji": "⚡",
+       "says_en": "I am tall, dark and bring storms!",
+       "text_en": "Cumulonimbus cloud model",
+       "text_es": "Modelo de nube cumulonimbo",
+       "body_en": "Cumulonimbus models are tall and dark, helping us understand powerful storm clouds.",
+       "body_es": "Los modelos de cumulonimbo son altos y oscuros, ayudándonos a entender las nubes de tormenta potentes.",
+       "clue_en": "I am tall and dark with stormy weather.",
+       "clue_es": "Soy alta y oscura con clima de tormenta.",
+       "why_es": "Se refiere al tamaño alto y color oscuro típico de las nubes de tormenta."
+      },
+      {
+       "id": "p5",
+       "name": "Materials",
+       "emoji": "✂️",
+       "says_en": "Use us to build the 3D models!",
+       "text_en": "Recycled materials",
+       "text_es": "Materiales reciclados",
+       "body_en": "Simple and recycled materials allow students to represent real scientific concepts creatively.",
+       "body_es": "Los materiales simples y reciclados permiten a los estudiantes representar conceptos científicos reales de forma creativa.",
+       "clue_en": "We are simple and recycled items like cotton and paper.",
+       "clue_es": "Somos elementos simples y reciclados como algodón y papel.",
+       "why_es": "Describe los objetos físicos usados para manualidades y proyectos escolares."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p5",
+       "en": "Students gather cotton wool, paper, and cardboard to start building.",
+       "es": "Los estudiantes reúnen lana de algodón, papel y cartón para empezar a construir."
+      },
+      {
+       "part": "p1",
+       "en": "They shape the fluffy and white Cumulus model first.",
+       "es": "Primero moldean el modelo de Cúmulo, que es esponjoso y blanco."
+      },
+      {
+       "part": "p2",
+       "en": "Next, they create the flat and grey Stratus model using grey paper.",
+       "es": "Luego, crean el modelo de Estrato, plano y gris, usando papel gris."
+      },
+      {
+       "part": "p3",
+       "en": "Then, they design thin Cirrus clouds positioned high up.",
+       "es": "Después, diseñan nubes Cirrus finas posicionadas muy arriba."
+      },
+      {
+       "part": "p4",
+       "en": "Finally, they build the tall and dark Cumulonimbus model for storms.",
+       "es": "Finalmente, construyen el modelo de Cumulonimbo, alto y oscuro, para las tormentas."
+      }
+     ],
+     "outro_es": "¡Con estos cuatro modelos 3D, los estudiantes completaron su fantástico proyecto sobre las nubes!"
+    },
+    "4": {
+     "jv": 3,
+     "scene": "Amazing Facts About the Water Cycle",
+     "emoji": "💧",
+     "story_es": "Érase una vez un viaje increíble donde el agua de nuestro planeta nunca deja de moverse y transformarse para darnos vida.",
+     "traveler": "☀️",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><linearGradient id=\"gT0\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3ff\"/><stop offset=\"1\" stop-color=\"#6cb4f2\"/></linearGradient><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd6d6\"/><stop offset=\"1\" stop-color=\"#ff8c8c\"/></linearGradient><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d3f5d0\"/><stop offset=\"1\" stop-color=\"#7fd67a\"/></linearGradient><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1b8\"/><stop offset=\"1\" stop-color=\"#ffd24d\"/></linearGradient><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e4d9ff\"/><stop offset=\"1\" stop-color=\"#a98cf2\"/></linearGradient><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9ee\"/><stop offset=\"1\" stop-color=\"#f58ac2\"/></linearGradient><linearGradient id=\"gT6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0c2\"/><stop offset=\"1\" stop-color=\"#ffa45c\"/></linearGradient><linearGradient id=\"gT7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9f5ee\"/><stop offset=\"1\" stop-color=\"#5fd8c4\"/></linearGradient><linearGradient id=\"gT8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d8dcff\"/><stop offset=\"1\" stop-color=\"#8e97f0\"/></linearGradient></defs><g id=\"bg\"><rect x=\"10\" y=\"10\" width=\"780\" height=\"500\" rx=\"40\" fill=\"#eef2f7\" stroke=\"#cbd5e1\" stroke-width=\"5\"/></g><g id=\"p1\"><ellipse cx=\"160\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#2f7bc4\"/><rect x=\"66\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT0)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">☀️</text></g><g id=\"p2\"><ellipse cx=\"400\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#d14a4a\"/><rect x=\"306\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT1)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">💨</text></g><g id=\"p3\"><ellipse cx=\"640\" cy=\"241\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"83\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#3d9c3a\"/><rect x=\"546\" y=\"67\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT2)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">☁️</text></g><g id=\"p4\"><ellipse cx=\"160\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"66\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#d49b00\"/><rect x=\"66\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT3)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"160\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌧️</text></g><g id=\"p5\"><ellipse cx=\"400\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"306\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#6a4cc2\"/><rect x=\"306\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT4)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"400\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌳</text></g><g id=\"p6\"><ellipse cx=\"640\" cy=\"461\" rx=\"94\" ry=\"10\" fill=\"#000\" fill-opacity=\".18\"/><rect x=\"546\" y=\"303\" width=\"187\" height=\"150\" rx=\"26\" fill=\"#c4488f\"/><rect x=\"546\" y=\"287\" width=\"187\" height=\"150\" rx=\"26\" fill=\"url(#gT5)\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"3\"/><text x=\"640\" y=\"362\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"82\">🌊</text></g></svg>",
+     "parts": [
+      {
+       "id": "p1",
+       "name": "Sun",
+       "emoji": "☀️",
+       "says_en": "I am the engine that heats the water!",
+       "text_en": "The heat source that drives the water cycle.",
+       "text_es": "La fuente de calor que impulsa el ciclo del agua.",
+       "body_en": "Its heat causes water to evaporate from oceans and rivers, whereas colder areas cause vapor to condense.",
+       "body_es": "Su calor hace que el agua se evapore de los océanos y ríos, mientras que las áreas másfrías hacen que el vapor se condense.",
+       "clue_en": "I act as the main engine by providing heat to lift water up.",
+       "clue_es": "Actúo como el motor principal proporcionando calor para elevar el agua.",
+       "why_es": "La pista describe al Sol porque es el motor que da calor para que el agua empiece a moverse."
+      },
+      {
+       "id": "p2",
+       "name": "Evaporation",
+       "emoji": "💨",
+       "says_en": "I turn liquid water into gas so I can rise!",
+       "text_en": "The process of liquid changing into gas.",
+       "text_es": "El proceso en el que el líquido se convierte en gas.",
+       "body_en": "Liquid water changes into gas and rises into the air, which helps circulate moisture around the planet.",
+       "body_es": "El agua líquida se convierte en gas y asciende al aire, lo que ayuda a circular la humedad por el planeta.",
+       "clue_en": "I change liquid into rising gas because of heat.",
+       "clue_es": "Convierto el líquido en gas ascendente debido al calor.",
+       "why_es": "Describe la evaporación porque muestra cómo el agua sube en forma de gas."
+      },
+      {
+       "id": "p3",
+       "name": "Clouds",
+       "emoji": "☁️",
+       "says_en": "I hold millions of litres of water droplets high in the sky!",
+       "text_en": "Tiny water droplets formed by condensation.",
+       "text_es": "Pequeñas gotitas de agua formadas por condensación.",
+       "body_en": "Cooling vapor changes into tiny droplets through condensation, forming massive water carriers.",
+       "body_es": "El vapor que se enfría cambia a pequeñas gotas mediante la condensación, formando grandes acumulaciones de agua.",
+       "clue_en": "I am formed when rising vapor cools down into tiny droplets.",
+       "clue_es": "Me formo cuando el vapor ascendente se enfría convirtiéndose en pequeñas gotas.",
+       "why_es": "Se refiere a las nubes porque se forman cuando el vapor se enfría y se junta."
+      },
+      {
+       "id": "p4",
+       "name": "Precipitation",
+       "emoji": "🌧️",
+       "says_en": "I fall back down when droplets become too heavy!",
+       "text_en": "Water falling from clouds as rain, snow, or hail.",
+       "text_es": "Agua que cae de las nubes en forma de lluvia, nieve o granizo.",
+       "body_en": "Heavy droplets fall as rain, snow, or hail, which supplies freshwater to rivers and land.",
+       "body_es": "Las gotas pesadas caen como lluvia, nieve o granizo, lo que suministra agua dulce a los ríos y la tierra.",
+       "clue_en": "I bring water down to Earth when it gets too heavy to stay up.",
+       "clue_es": "Traigo el agua de vuelta a la Tierra cuando se vuelve demasiado pesada para mantenerse arriba.",
+       "why_es": "Describe la precipitación porque es la caída del agua desde las nubes."
+      },
+      {
+       "id": "p5",
+       "name": "Plants",
+       "emoji": "🌳",
+       "says_en": "I help return water to the atmosphere through my leaves!",
+       "text_en": "Living organisms that absorb and release water.",
+       "text_es": "Organismos vivos que absorben y liberan agua.",
+       "body_en": "They absorb water through roots and release it through leaves, which helps maintain atmospheric moisture.",
+       "body_es": "Absorben agua a través de las raíces y la liberan por las hojas, lo que ayuda a mantener la humedad atmosférica.",
+       "clue_en": "I use roots and leaves to pump water back into the air.",
+       "clue_es": "Utilizo raíces y hojas para bombear agua de vuelta al aire.",
+       "why_es": "Habla de las plantas porque devuelven el agua al aire con la transpiración."
+      },
+      {
+       "id": "p6",
+       "name": "Oceans",
+       "emoji": "🌊",
+       "says_en": "I hold most of the Earth's water for the cycle!",
+       "text_en": "Large bodies of salty water covering most of the planet.",
+       "text_es": "Grandes masas de agua salada que cubren la mayor parte del planeta.",
+       "body_en": "They store 97% of the Earth's water, serving as the main source for continuous global evaporation.",
+       "body_es": "Almacenan el 97% del agua de la Tierra, sirviendo como la fuente principal para la evaporación global continua.",
+       "clue_en": "I am the giant salty reservoir where most global water is stored.",
+       "clue_es": "Soy el gran depósito salado donde se almacena la mayor parte del agua global.",
+       "why_es": "Se refiere a los océanos porque contienen la mayor parte del agua del planeta."
+      }
+     ],
+     "fixed": [],
+     "lbl": {},
+     "story": [
+      {
+       "part": "p6",
+       "en": "The Sun heats the vast oceans, starting the journey.",
+       "es": "El sol calienta los vastos océanos, comenzando el viaje."
+      },
+      {
+       "part": "p2",
+       "en": "Water changes into gas and rises through evaporation.",
+       "es": "El agua se convierte en gas y asciende mediante la evaporación."
+      },
+      {
+       "part": "p3",
+       "en": "The rising vapor cools to form fluffy clouds.",
+       "es": "El vapor ascendente se enfría para formar nubes esponjosas."
+      },
+      {
+       "part": "p5",
+       "en": "Meanwhile, plants release even more water through transpiration.",
+       "es": "Mientras tanto, las plantas liberan aún más agua a través de la transpiración."
+      },
+      {
+       "part": "p4",
+       "en": "Heavy droplets fall as precipitation to nourish the Earth.",
+       "es": "Las gotas pesadas caen como precipitación para nutrir la Tierra."
+      }
+     ],
+     "outro_es": "¡El ciclo del agua nunca se detiene y lleva viajando por la Tierra desde hace millones de años!"
+    }
+   }
   }
  },
  "progress": {
@@ -2882,6 +4507,16 @@
     "Spain's Climate"
    ],
    "text": "## EVAPORATION\nEvaporation occurs when the Sun heats water in oceans, seas, rivers, lakes, and reservoirs. The liquid water changes into an invisible gas called water vapour and rises into the atmosphere.\nThis process happens every day, especially in warm and sunny places.\nExample: On a hot summer day in Madrid, puddles disappear because the water evaporates.\n\n## CONDENSATION\nAs water vapour rises, the air becomes cooler. The water vapour changes back into tiny drops of liquid water.\nThese tiny droplets gather together and form clouds.\nThis process is called condensation.\nWithout condensation, clouds would not form and there would be no rain.\n\n## PRECIPITATION\nWhen the water droplets in clouds become too heavy, they fall back to Earth as precipitation.\nPrecipitation can be:\n- Rain\n- Snow\n- Hail\n- Sleet\nThe type of precipitation depends on the temperature of the air.\n\n## COLLECTION AND RUNOFF\nAfter precipitation falls, water returns to rivers, lakes, reservoirs, seas, and oceans.\nSome water flows over the land. This movement is called runoff.\nRunoff helps fill rivers and reservoirs that provide water for towns, cities, and farms.\nIn the Community of Madrid, reservoirs store water that is later treated and distributed to homes.\n\n## INFILTRATION\nSome rainwater does not stay on the surface. Instead, it seeps into the ground through the soil.\nThis process is called infiltration.\nThe water is stored underground in natural reservoirs called aquifers.\nPlants absorb part of this water through their roots.\n\n## WHY IS THE WATER CYCLE IMPORTANT?\nThe water cycle is essential because it:\n- Provides fresh water for people, animals, and plants.\n- Refills rivers, lakes, and reservoirs.\n- Helps regulate Earth's temperature.\n- Distributes water around the planet.\n- Supports agriculture and food production.\n- Maintains ecosystems and habitats.\nWithout the water cycle, many places would not receive the water needed for life.\n\nActivity 6. Describe. How is the water cycle process?\n\nActivity 7. Answer in your notebook:\n- What provides the energy for the water cycle? Why does water change during the cycle?\n- What would happen if there were no water cycle?\n\nOBSERVE! During the next few days, observe your surroundings and look for examples of the water cycle:\n- A puddle that disappears after a sunny day.\n- Drops of water on a cold bottle or window.\n- Clouds forming in the sky.\n\n## Spain Rivers and Watersheds\nSpanish rivers flow into three different seas. The areas in which all the rivers flow into the same sea is called a watershed. Spain has three watersheds:\n\n## Rivers in the Atlantic Watershed\nAll rivers in the Atlantic watershed flow into the Atlantic Ocean. It is the largest watershed.\nNorth:\n- Rivers are short because they rise close to the sea.\n- They are abundant (carry lots of water) and have a regular flow regime because it rains a lot.\nCentre:\n- Rivers are long because they rise far from the sea.\n- They have an irregular flow as they are quite dry in summer but carry lots of water in spring and autumn.\nSouth:\n- All these rivers have an irregular flow and are short, except the Guadalquivir river which is quite long.\n\n## Rivers in the Mediterranean Watershed\nAll the rivers in the Mediterranean watershed flow into the Mediterranean sea.\n- Most rivers are short.\n- Generally, they don't carry much water because it does not rain much.\n- Their flow is irregular: they do not carry much water in summer, but the flow increases in the wetter months.\n- The Ebro river is the longest in Spain and the one that carries the most water\n\n## Rivers in the Cantabrian Watershed\nAll the rivers in the Cantabrian watershed flow into the Cantabrian Sea. It is the smallest watershed.\n- Rivers are short because they rise in the Cantabrian Range, close to the sea.\n- They are abundant and have a regular flow because it rains a lot throughout the year.\n\n## Rivers in Spain\nDID YOU KNOW? - RIVERS IN SPAIN\nSpain's rivers have some interesting facts that you may not know!\n- The Ebro is special!\nMost of the longest rivers in Spain flow into the Atlantic Ocean, but the Ebro flows into the Mediterranean Sea. It is the longest river in Spain and has a large amount of water.\n- Some rivers cross two countries.\nSome Spanish rivers continue into Portugal before reaching the Atlantic Ocean. The Tagus, Duero and Guadiana are examples. Rivers do not stop at country borders!\n- Mountains help decide where rivers go.\nMountain ranges act like natural walls. Rainwater that falls on one side of a mountain can flow towards one sea, while water on the other side can flow towards another sea. These mountain areas are called watersheds.\n- A river can change a lot during the year.\nThe amount of water in a river depends mainly on rainfall and temperature. After periods of heavy rain, some rivers can grow very quickly and cause floods. This is especially important in some Mediterranean areas during autumn.\n- Rivers are landscape builders.\nRivers do more than carry water. Over thousands of years, they can erode rocks and soil and create valleys, waterfalls, canyons and other landforms. They can also carry small pieces of rock and soil to other places.\n- Rivers are not only important for nature.\nPeople use river water for drinking, farming, industry and producing electricity. This is why protecting rivers from pollution is very important.\nDISCUSS!\nWhy do you think most of the longest rivers in Spain flow towards the Atlantic Ocean?\n\n## Climate and Elements of Climate\nCLIMATE\nClimate is the usual weather conditions of a place over a long period of time. It tells us what the weather is normally like in a region during the year.\nClimate is different from weather:\n- The weather is what the atmosphere is like at a particular moment or day. For example, \"It is raining today.\"\n- Climate is the pattern of weather over many years. For example, \"Summers are usually hot and dry.\"\nScientists study climate by observing temperatures, rainfall, wind, and other weather conditions over long periods of time.\n\nELEMENTS OF CLIMATE\nClimate is determined by several elements:\nTemperature\nTemperature tells us how hot or cold the air is. It is measured in degrees Celsius (°C).\n- High temperatures are common in summer.\n- Low temperatures are common in winter.\nPrecipitation\nPrecipitation is any form of water that falls from clouds.\nIt can be:\n- Rain\n- Snow\n- Hail\n- Sleet\nSome places receive a lot of precipitation, while others are very dry.\nWind\nWind is moving air. It can be gentle or very strong.\nWind helps move clouds and influences temperature and rainfall.\n- Warm air has lower density (low pressure), so it rises to the atmosphere.\n- Cold air has higher density (high pressure), so it descends. Those movements produce the wind.\nHumidity\nHumidity is the amount of water vapour in the air.\nHigh humidity can make the air feel warmer, while low humidity makes it feel drier.\n\n## Factors that Affect Climate\nFACTORS THAT AFFECT CLIMATE\nDifferent places have different climates because of several factors:\nLatitude\nPlaces near the Equator receive more sunlight and are usually warmer.\nPlaces closer to the poles receive less sunlight and are colder.\nAltitude\nThe higher a place is above sea level, the colder it becomes.\nFor example, mountain areas are usually cooler than nearby lowlands.\nDistance from the Sea\nThe sea influences temperatures.\n- Coastal areas usually have milder temperatures.\n- Inland areas often experience hotter summers and colder winters.\n\n## Spain's Climate\nSPAIN'S CLIMATE\nOceanic Climate\n- Temperatures: Mild throughout the year.\n- Precipitation: Abundant and regular.\nThis climate is found in the north of Spain. The landscape is very green because it rains frequently.\nCharacteristics:\n- Mild summers.\n- Mild winters.\n- Frequent rainfall.\n- Green forests and meadows.\n\nMediterranean Climate\n- Temperatures: Mild winters and hot summers.\n- Precipitation: Scarce and irregular.\nThis climate is found along the Mediterranean coast and in southern Spain.\nCharacteristics:\n- Hot, dry summers.\n- Mild winters.\n- Little rainfall.\n- Long periods of sunshine.\n\nMediterranean Continental Climate\n- Temperatures: Extreme temperatures. Hot summers and cold winters.\n- Precipitation: Scarce.\nThis climate is typical of inland areas, including the Community of Madrid.\nCharacteristics:\n- Very hot summers.\n- Cold winters.\n- Large differences between seasons.\n- Low rainfall.\n\nMountain Climate\n- Temperatures: Low.\n- Precipitation: Abundant, often as snow in winter.\nThis climate is found in the highest mountain ranges.\nCharacteristics:\n- Cold winters.\n- Cool summers.\n- Frequent snowfall.\n- Abundant precipitation.\n\nSubtropical Climate\n- Temperatures: Mild all year round.\n- Precipitation: Scarce.\nThis climate is found in the Canary Islands.\nCharacteristics:\n- Warm temperatures throughout the year.\n- Little rainfall.\n- Many sunny days.\n- Unique vegetation adapted to dry conditions"
+  },
+  "3": {
+   "sections": [
+    "Clouds and Cloud Levels",
+    "TYPES OF CLOUDS",
+    "LET'S REVIEW",
+    "OUR PROJECT!",
+    "AMAZING FACTS ABOUT THE WATER CYCLE"
+   ],
+   "text": "## Clouds and Cloud Levels\nCLOUDS\nClouds are formed when warm air rises, cools down, and water vapour in the air changes into tiny water droplets or ice crystals. These droplets join together and form clouds in the sky.\nClouds are found at different heights in the atmosphere. They can be classified into three main levels depending on their altitude.\n\nCLOUD LEVELS\nHigh-level clouds (5-13 km)\nThese clouds are very high in the sky. They are usually thin and made of ice crystals.\n- Cirrus\n- Cirrocumulus\n- Cirrostratus\n\nMid-level clouds (2-7 km)\nThese clouds form in the middle layer of the atmosphere. They are made of water droplets and sometimes ice crystals.\n- Altocumulus\n- Altostratus\n- Nimbostratus\n\nLow-level clouds (0-2 km)\nThese clouds are closer to the ground. They are usually thicker and may bring rain.\n- Stratus\n- Cumulus\n- Stratocumulus\n- Cumulonimbus\n\n## TYPES OF CLOUDS\nCirrus\nCirrus clouds are thin and white, with a silky appearance. They are made completely of ice crystals. They often appear before sunrise or after sunset and can look red or yellow. They are one of the first clouds to appear in the sky and the last to disappear.\n\nCirrocumulus\nCirrocumulus clouds are small, white and look like tiny cotton balls spread across the sky. They do not produce rain. They often appear in large groups covering the sky like a pattern.\n\nCirrostratus\nCirrostratus clouds are thin and transparent, covering the sky like a veil. They can create a halo effect around the Sun or Moon. This type of cloud often appears before rain arrives or Moon.\n\nAltocumulus\nAltocumulus clouds are white or grey and look like groups of rounded shapes. They can appear before storms and sometimes indicate changes in the weather.\n\nAltostratus\nAltostratus clouds form a grey layer covering large parts of the sky. They are often linked to light rain or snow and usually appear before bad weather.\n\nNimbostratus\nNimbostratus clouds are thick, dark clouds that bring continuous rain or snow. They can cover the sky completely and block sunlight.\n\nStratus\nStratus clouds are low, grey clouds that cover the sky like a blanket. They can form mist or fog and may produce light rain or drizzle.\n\nCumulus\nCumulus clouds are white, fluffy clouds with a flat base. They usually mean good weather, but they can grow into storm clouds.\n\nStratocumulus\nStratocumulus clouds look like large, thick patches of cloud. They are grey or white and may produce light rain.\n\nCumulonimbus\nCumulonimbus clouds are large, tall clouds that grow vertically. They are responsible for thunderstorms, heavy rain, lightning and sometimes hail.\n\n## LET'S REVIEW\nActivity 1. Write the stages of the water cycle in the correct order.\nActivity 2. Read and circle the correct option.\na. The landscape without cities is Man-Made / Natural landscape.\nb. It is divided into three / four different types of landscapes.\nc. Landscapes are / are not always changing.\nActivity 3. Look at the pictures and match.\n\nActivity 4. Read and write T (True) or F (False). Then correct the false sentences.\nClimate is the usual weather of a place at a specific moment.\nClimate is the usual weather conditions of a place over a long period of time.\nThe weather is what the atmosphere is like at a particular moment or day.\nTemperature tells us how hot or cold the air is.\nTemperature is measured in grams.\nPrecipitation is any form of water that falls from clouds.\nPrecipitation only means rain.\nWind is moving air.\nHumidity is the amount of water vapour in the air.\nLatitude, altitude and distance from the sea are factors that affect climate.\nWrite the correct sentences for the false ones:\n\nActivity 5. Complete the graph about Spain's climate.\nActivity 6. Read the definitions and choose the correct word from the unit.\na. White fluffy clouds with a flat base.\nb. Small, White and look like tiny cotton balls spread across the sky.\nc. White or grey and look like groups of rounded shapes.\nd. Low, grey clouds that cover the sky like a blanket.\ne. Large, tall clouds that grow vertically.\n\n## OUR PROJECT!\nClouds are an important part of the atmosphere. They help us understand the weather and the climate of a place. Different types of clouds have different shapes and characteristics.\nIn this task, students will create 4 small 3D cloud models, one for each main cloud type, using simple and recycled materials.\n\nWhat will you learn?\nIn this project, you will learn to:\n- Identify the main types of clouds: cumulus, stratus, cirrus and cumulonimbus\n- Describe the main characteristics of each cloud type\n- Understand how clouds differ in shape, colour and position in the sky\n- Represent real scientific concepts using 3D models\n- Use simple and recycled materials in a creative way\n\nStep 1: Choose your clouds\nEach student or group will create four different 3D cloud models, one for each cloud type.\n\nStep 2: Identify Characteristics\nBefore building each model, identify the main features of each cloud:\n- Shape (fluffy, flat, thin or tall)\n- Colour (white, grey or dark)\n- Position in the sky (high or low)\n\nStep 3: Plan each model\nDecide how each cloud will be represented in 3D:\n- Choose materials\n- Design the shape\n- Think about texture and appearance\n\nStep 4: Prepare materials\nUse simple and recycled materials such as:\n- Cotton wool\n- Paper (white and grey)\n- Cardboard\n- Plastic or recycled objects\n- Glue and scissors\n- Markers or paint\n\nStep 5: Build the models\nCreate one cloud at a time. Each model should clearly represent its characteristics:\n- Cumulus -> fluffy and white\n- Stratus -> flat and grey\n- Cirrus -> thin and high\n- Cumulonimbus -> tall and dark\n\nStep 6: Label each model\nEach cloud must include a label with:\n- Name of the cloud type\n- Main characteristics (shape, colour and position in the sky)\n\nPROJECT OUTCOME\nBy the end of this project, you will have:\n- Four completed 3D cloud models\n- A clear representation of the main cloud types\n- A visual and creative understanding of how clouds differ\n- A collection of models that show how weather can be observed and studied\n\nAre you ready to build your own Clouds?\n\n## AMAZING FACTS ABOUT THE WATER CYCLE\nThe water cycle is one of the most important natural processes on Earth. It is always happening even if we cannot see it. Water moves around the planet in a continuous cycle, changing from liquid to gas and back again. Thanks to this process, people, animals, and plants always have water.\nDid you know that the water you drink today may have been on Earth for millions of years? Water is constantly recycled, so the same water has been used by dinosaurs, animals, and people throughout history.\nThe Sun is the engine of the water cycle. Its heat causes water to evaporate from oceans, rivers, lakes, and other water sources. As the water vapour rises, it cools and changes into tiny droplets through condensation, forming clouds. When the droplets become too heavy, they fall as precipitation, such as rain, snow, or hail.\nPlants also help the water cycle through transpiration. They absorb water through their roots and release some of it into the air through their leaves.\nAlthough about 97% of the Earth's water is salty, only 3% is freshwater, so it is very important to save water and use it carefully.\nThe water cycle is essential for life. It provides water for people, animals, and plants, helps rops grow, and shapes rivers, lakes, and landscapes.\nWithout the water cycle, life on Earth would not be possible.\n\nDid You Know?\n- The same water has been travelling around Earth for millions of years.\n- Clouds can contain millions of litres of water.\n- Trees help return water to the atmosphere through transpiration.\n- The water cycle never stops. It works every day, all around the world."
   }
  },
  "base_ts": 1795613001.894122,
