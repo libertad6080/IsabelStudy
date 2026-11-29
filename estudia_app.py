@@ -1759,8 +1759,10 @@ def hojas_save(slug, d): (tdir(slug) / "hojas.json").write_text(json.dumps(d, en
 
 
 HOJAS_PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
-*{box-sizing:border-box} body{margin:0;font-family:"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif;color:#222;background:#fff}
-.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+*{box-sizing:border-box} html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{display:flex;flex-direction:column;font-family:"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif;color:#222;background:#fff}
+.scroll{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.bar{flex:0 0 auto;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .bar .info{font-family:"Source Sans Pro",Arial,sans-serif;font-size:15px;margin-left:6px}
 .bar button{font:inherit;font-size:16px;padding:11px 18px;border-radius:10px;border:1px solid #bbb;background:#f7f7f7;cursor:pointer}
 .bar button.p{background:#ff4b4b;border-color:#ff4b4b;color:#fff} #sc{font-weight:bold;font-size:16px;margin-left:6px}
@@ -1780,7 +1782,7 @@ select{font:inherit;font-size:17px;padding:8px 10px;min-height:46px;margin:4px;b
 select.good{background:#d1fae5;border-color:#10b981} select.bad{background:#fee2e2;border-color:#ef4444}
 </style></head><body>
 <div class="bar"><button class="p" onclick="chk()">✔ Comprobar</button><button onclick="rst()">↺ Reiniciar</button><button onclick="salir()">← Salir</button><span class="info">__INFO__</span><span id="sc"></span></div>
-<div class="wrap"><h1>__TITLE__</h1>__BODY__</div>
+<div class="scroll"><div class="wrap"><h1>__TITLE__</h1>__BODY__</div></div>
 <script>
 function chk(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;s.classList.remove('good','bad');if(!s.value)return;
  if(s.value===s.dataset.a){ok++;s.classList.add('good')}else s.classList.add('bad')});document.getElementById('sc').textContent=ok+' / '+tot+(ok===tot?' 🎉':'')}
@@ -1944,7 +1946,9 @@ def _css_fichas_pantalla():
     así la barra Comprobar / Reiniciar / Salir queda siempre visible arriba."""
     st.markdown("""<style>
 [data-testid="stMainBlockContainer"],.block-container{padding-top:3.6rem!important;padding-bottom:0!important}
-[data-testid="stMain"] iframe,.main iframe{height:calc(100dvh - 90px)!important;min-height:380px;border:0}
+html,body,[data-testid="stApp"],[data-testid="stMain"],.main{overflow:hidden!important;height:100dvh!important}
+[data-testid="stHeader"]{display:none!important}
+[data-testid="stMain"] iframe,.main iframe{position:fixed!important;top:0;left:0;width:100vw!important;height:100dvh!important;z-index:999999;border:0;background:#fff}
 .st-key-hoj_salir_box{display:none!important}
 </style>""", unsafe_allow_html=True)
 
