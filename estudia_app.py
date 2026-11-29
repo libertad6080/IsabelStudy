@@ -1938,16 +1938,56 @@ def hojas_pdf(sheets, nombre, figmap, respuestas=True):
     c.save(); return buf.getvalue()
 
 
+def _css_fichas_pantalla():
+    """Modo fichas: el marco ocupa toda la altura de la pantalla y las preguntas se desplazan DENTRO,
+    así la barra Comprobar / Ver respuestas / Borrar queda siempre visible arriba."""
+    st.markdown("""<style>
+[data-testid="stMainBlockContainer"],.block-container{padding-top:3.6rem!important;padding-bottom:0!important}
+[data-testid="stMain"] iframe,.main iframe{height:calc(100dvh - 140px)!important;min-height:380px;border:0}
+</style>""", unsafe_allow_html=True)
+
+
+def _pdf_fichas(slug, m, sheets, deck, figmap):
+    try: import reportlab  # noqa: F401
+    except Exception: st.error("Falta la librería para crear PDF. Instálala con:  `pip install reportlab`"); return
+    nombres = [f"{sh['title']}" for sh in sheets]
+    ch = st.multiselect("Hojas a imprimir", nombres, default=nombres, key=f"hoj_pr_{slug}_{deck.get('ts', 0)}")
+    resp = st.checkbox("Añadir hoja de respuestas al final", value=True, key=f"hoj_resp_{slug}")
+    elegidas = [sh for sh in sheets if sh["title"] in ch]
+    if not elegidas: st.warning("No hay ninguna hoja marcada para imprimir."); return
+    try: pdf = hojas_pdf(elegidas, m["name"], figmap, resp)
+    except Exception as e: st.error(f"No se pudo crear el PDF: {e}"); return
+    nom = re.sub(r"[^A-Za-z0-9]+", "_", unicodedata.normalize("NFKD", m["name"]).encode("ascii", "ignore").decode()).strip("_") or "tema"
+    st.download_button(f"📄 Descargar PDF ({len(elegidas)} hojas)", pdf, file_name=f"Hojas_{nom}.pdf", mime="application/pdf", type="primary", key=f"hoj_dl_{slug}")
+    st.caption("En papel, los huecos se rellenan con las palabras del banco. La hoja de respuestas va al final para corregir.")
+
+
 def page_hojas(slug, m):
-    secs = [s["title"] for s in fichas_secciones(m)]; deck = hojas_load(slug); sheets = deck["sheets"]
+    deck = hojas_load(slug); sheets = deck["sheets"]; kj = f"hoj_jugar_{slug}"
+    figmap = {f["label"].lower(): str(tdir(slug) / "figs" / f["file"]) for f in m["base"].get("figures", [])}
+    # ── Modo fichas: solo se ven las preguntas, con la barra de Comprobar siempre arriba ──
+    if sheets and st.session_state.get(kj):
+        _css_fichas_pantalla()
+        n_items = sum(len(g["items"]) for sh in sheets for g in sh["groups"])
+        c1, c2 = st.columns([1.2, 3], vertical_alignment="center")
+        if c1.button("← Salir", use_container_width=True, key=f"hoj_salir_{slug}"): st.session_state[kj] = False; st.rerun()
+        c2.markdown(f"**{len(sheets)} hojas · {n_items} huecos.** Elige en cada lista y pulsa «Comprobar».")
+        _mostrar_html(hojas_html(sheets, m["name"], figmap), 700)
+        return
+    # ── Preparación: crear hojas, opciones, PDF e «Iniciar fichas» ──
+    secs = [s["title"] for s in fichas_secciones(m)]
     st.caption("Hojas esquema como las del libro: un concepto, flechas con su etiqueta y huecos que se rellenan eligiendo en una lista. En pantalla se comprueban solas; en PDF van con banco de palabras.")
+    if sheets:
+        n_items = sum(len(g["items"]) for sh in sheets for g in sh["groups"])
+        st.markdown(f"**{len(sheets)} hojas · {n_items} huecos** listas.")
+        if st.button("▶️ Iniciar fichas", type="primary", use_container_width=True, key=f"hoj_start_{slug}"): st.session_state[kj] = True; st.rerun()
     with st.expander("⚙️ Opciones", expanded=not sheets):
         nivel = st.selectbox("Dificultad del inglés", list(NIV), format_func=lambda k: f"{LEVELS[k]['est']} {LEVELS[k]['nombre']}", key=f"hoj_niv_{slug}")
         sel = st.multiselect("Apartados del tema (una hoja por apartado)", secs, default=secs, key=f"hoj_sec_{slug}")
     if not api_key(): st.error("Falta la clave de Gemini (GOOGLE_API_KEY)."); return
     b1, b2, _ = st.columns([1.3, 1, 3])
-    crear = b1.button("✨ Crear hojas nuevas" if sheets else "✨ Crear hojas", type="primary", use_container_width=True, disabled=not sel, key=f"hoj_go_{slug}")
-    if sheets and b2.button("🗑️ Quitar", use_container_width=True, key=f"hoj_del_{slug}"): hojas_save(slug, {"sheets": [], "ts": 0}); st.rerun()
+    crear = b1.button("✨ Crear hojas nuevas" if sheets else "✨ Crear hojas", type="secondary" if sheets else "primary", use_container_width=True, disabled=not sel, key=f"hoj_go_{slug}")
+    if sheets and b2.button("🗑️ Quitar", use_container_width=True, key=f"hoj_del_{slug}"): hojas_save(slug, {"sheets": [], "ts": 0}); st.session_state[kj] = False; st.rerun()
     if crear:
         estado = st.empty(); LOGF[0] = lambda msg: estado.caption(msg)
         try:
@@ -1957,31 +1997,13 @@ def page_hojas(slug, m):
         except Exception as e: st.error(f"No se pudieron crear las hojas: {e}")
         finally: LOGF[0] = None
     if not sheets: return
-    figmap = {f["label"].lower(): str(tdir(slug) / "figs" / f["file"]) for f in m["base"].get("figures", [])}
-    t1, t2 = st.tabs(["🖥️ Hacerlas en pantalla", "🖨️ Imprimir (PDF)"])
-    with t1:
-        n_items = sum(len(g["items"]) for sh in sheets for g in sh["groups"])
-        st.markdown(f"**{len(sheets)} hojas · {n_items} huecos.** Elige en cada lista y pulsa «Comprobar».")
-        _mostrar_html(hojas_html(sheets, m["name"], figmap), 820)
-    with t2:
-        try: import reportlab  # noqa: F401
-        except Exception: st.error("Falta la librería para crear PDF. Instálala con:  `pip install reportlab`"); return
-        nombres = [f"{sh['title']}" for sh in sheets]
-        ch = st.multiselect("Hojas a imprimir", nombres, default=nombres, key=f"hoj_pr_{slug}_{deck.get('ts', 0)}")
-        resp = st.checkbox("Añadir hoja de respuestas al final", value=True, key=f"hoj_resp_{slug}")
-        elegidas = [sh for sh in sheets if sh["title"] in ch]
-        if not elegidas: st.warning("No hay ninguna hoja marcada para imprimir."); return
-        try: pdf = hojas_pdf(elegidas, m["name"], figmap, resp)
-        except Exception as e: st.error(f"No se pudo crear el PDF: {e}"); return
-        nom = re.sub(r"[^A-Za-z0-9]+", "_", unicodedata.normalize("NFKD", m["name"]).encode("ascii", "ignore").decode()).strip("_") or "tema"
-        st.download_button(f"📄 Descargar PDF ({len(elegidas)} hojas)", pdf, file_name=f"Hojas_{nom}.pdf", mime="application/pdf", type="primary", key=f"hoj_dl_{slug}")
-        st.caption("En papel, los huecos se rellenan con las palabras del banco. La hoja de respuestas va al final para corregir.")
+    with st.expander("🖨️ Imprimir (PDF)"): _pdf_fichas(slug, m, sheets, deck, figmap)
 
 
 # ── pantalla ──
 def page_fichas(slug):
     migrar(slug); m = load(slug)
-    st.title(f"🧩 Fichas · {m['name']}")
+    if not st.session_state.get(f"hoj_jugar_{slug}"): st.title(f"🧩 Fichas · {m['name']}")
     if not m["base"]:
         st.info("Para hacer fichas hay que leer antes las páginas del tema (la IA lo hace una sola vez).")
         if st.session_state.get(f"fich_leer_{slug}"):
