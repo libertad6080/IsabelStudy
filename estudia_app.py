@@ -1761,6 +1761,7 @@ def hojas_save(slug, d): (tdir(slug) / "hojas.json").write_text(json.dumps(d, en
 HOJAS_PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box} body{margin:0;font-family:"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif;color:#222;background:#fff}
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar .info{font-family:"Source Sans Pro",Arial,sans-serif;font-size:15px;margin-left:6px}
 .bar button{font:inherit;font-size:16px;padding:11px 18px;border-radius:10px;border:1px solid #bbb;background:#f7f7f7;cursor:pointer}
 .bar button.p{background:#ff4b4b;border-color:#ff4b4b;color:#fff} #sc{font-weight:bold;font-size:16px;margin-left:6px}
 .wrap{position:relative;margin:14px auto;max-width:880px;padding:0 40px}
@@ -1778,17 +1779,17 @@ h1{text-align:center;margin:6px 0 12px;font-size:34px;letter-spacing:2px;color:#
 select{font:inherit;font-size:17px;padding:8px 10px;min-height:46px;margin:4px;border:2px solid #9ca3af;border-radius:9px;background:#f3f4f6;max-width:320px}
 select.good{background:#d1fae5;border-color:#10b981} select.bad{background:#fee2e2;border-color:#ef4444}
 </style></head><body>
-<div class="bar"><button class="p" onclick="chk()">✔ Comprobar</button><button onclick="show()">👀 Ver respuestas</button><button onclick="rst()">↺ Borrar</button><span id="sc"></span></div>
+<div class="bar"><button class="p" onclick="chk()">✔ Comprobar</button><button onclick="rst()">↺ Reiniciar</button><button onclick="salir()">← Salir</button><span class="info">__INFO__</span><span id="sc"></span></div>
 <div class="wrap"><h1>__TITLE__</h1>__BODY__</div>
 <script>
 function chk(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;s.classList.remove('good','bad');if(!s.value)return;
  if(s.value===s.dataset.a){ok++;s.classList.add('good')}else s.classList.add('bad')});document.getElementById('sc').textContent=ok+' / '+tot+(ok===tot?' 🎉':'')}
-function show(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;const g=s.value===s.dataset.a;if(g)ok++;s.title=g?'':'Tu respuesta: '+(s.value||'(vacío)');s.value=s.dataset.a;s.classList.remove('good','bad');s.classList.add(g?'good':'bad')});document.getElementById('sc').textContent=ok+' / '+tot+(ok===tot?' 🎉':'')}
 function rst(){document.querySelectorAll('select').forEach(s=>{s.value='';s.title='';s.classList.remove('good','bad')});document.getElementById('sc').textContent=''}
+function salir(){try{const b=[...window.parent.document.querySelectorAll('button')].find(x=>x.textContent.trim()==='← Salir');if(b)b.click()}catch(e){}}
 </script></body></html>"""
 
 
-def hojas_html(sheets, nombre, figmap):
+def hojas_html(sheets, nombre, figmap, info=""):
     E = lambda s: _html.escape(str(s), quote=True)
 
     def foto(label):
@@ -1807,7 +1808,7 @@ def hojas_html(sheets, nombre, figmap):
                 its.append(f'<div class="it">{E(pre)}<select data-a="{E(it["answer"])}">{ops}</select>{E(post)}</div>')
             gs.append(f'<div class="grp"><div class="arrow"><b>{E(g["arrow"])}</b></div><div class="items">{"".join(its)}</div></div>')
         cards.append(f'<section class="sheet"><div class="head"><span class="emo">{E(sh.get("emoji", "📘"))}</span><h2>{E(sh["title"])}</h2>{foto(sh.get("fig", ""))}</div>{"".join(gs)}</section>')
-    return HOJAS_PAGE.replace("__TITLE__", E(nombre.upper())).replace("__BODY__", "".join(cards))
+    return HOJAS_PAGE.replace("__TITLE__", E(nombre.upper())).replace("__INFO__", info).replace("__BODY__", "".join(cards))
 
 
 def _mostrar_html(page, height):
@@ -1940,10 +1941,11 @@ def hojas_pdf(sheets, nombre, figmap, respuestas=True):
 
 def _css_fichas_pantalla():
     """Modo fichas: el marco ocupa toda la altura de la pantalla y las preguntas se desplazan DENTRO,
-    así la barra Comprobar / Ver respuestas / Borrar queda siempre visible arriba."""
+    así la barra Comprobar / Reiniciar / Salir queda siempre visible arriba."""
     st.markdown("""<style>
 [data-testid="stMainBlockContainer"],.block-container{padding-top:3.6rem!important;padding-bottom:0!important}
-[data-testid="stMain"] iframe,.main iframe{height:calc(100dvh - 140px)!important;min-height:380px;border:0}
+[data-testid="stMain"] iframe,.main iframe{height:calc(100dvh - 90px)!important;min-height:380px;border:0}
+.st-key-hoj_salir_box{display:none!important}
 </style>""", unsafe_allow_html=True)
 
 
@@ -1969,10 +1971,10 @@ def page_hojas(slug, m):
     if sheets and st.session_state.get(kj):
         _css_fichas_pantalla()
         n_items = sum(len(g["items"]) for sh in sheets for g in sh["groups"])
-        c1, c2 = st.columns([1.2, 3], vertical_alignment="center")
-        if c1.button("← Salir", use_container_width=True, key=f"hoj_salir_{slug}"): st.session_state[kj] = False; st.rerun()
-        c2.markdown(f"**{len(sheets)} hojas · {n_items} huecos.** Elige en cada lista y pulsa «Comprobar».")
-        _mostrar_html(hojas_html(sheets, m["name"], figmap), 700)
+        with st.container(key="hoj_salir_box"):   # botón real de Salir: oculto; el «← Salir» de la barra lo pulsa
+            if st.button("← Salir", key=f"hoj_salir_{slug}"): st.session_state[kj] = False; st.rerun()
+        info = f"<b>{len(sheets)} hojas · {n_items} huecos.</b> Elige en cada lista y pulsa «Comprobar»."
+        _mostrar_html(hojas_html(sheets, m["name"], figmap, info), 700)
         return
     # ── Preparación: crear hojas, opciones, PDF e «Iniciar fichas» ──
     secs = [s["title"] for s in fichas_secciones(m)]
@@ -2267,12 +2269,25 @@ class _Nube:
                     self._put(ruta, data); n += 1; time.sleep(0.3)
                 except FileNotFoundError:
                     continue
-            for ruta in [r for r in self.sha if r in self.vistos and r not in loc]:   # solo se borra lo que antes estuvo aquí (nunca por un fallo al recuperar)
+            pend = [r for r in self.sha if r in self.vistos and r not in loc]
+            pend.sort(key=lambda r: not r.endswith("/tema.json"))   # tema.json primero: si se corta a medias, el tema ya no aparece
+            for ruta in pend:   # solo se borra lo que antes estuvo aquí (nunca por un fallo al recuperar)
                 r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
                 if r.status_code in (200, 404, 422): self.sha.pop(ruta, None); self.vistos.discard(ruta); n += 1
                 else: r.raise_for_status()
             if n: self.ultimo = time.time()
         return n
+
+    def borrar_tema(self, slug):
+        """Borra YA de GitHub el tema.json (lo que hace que el tema aparezca); el resto de archivos los limpia el hilo de fondo."""
+        if not self.ok: return
+        ruta = f"temas/{slug}/tema.json"
+        if self.lock.acquire(timeout=30):
+            try:
+                if ruta in self.sha:
+                    r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
+                    if r.status_code in (200, 404, 422): self.sha.pop(ruta, None); self.vistos.discard(ruta)
+            finally: self.lock.release()
 
     def guardar_ya(self):
         if not self.ok: self.conectar()
@@ -2294,6 +2309,14 @@ def nube_obj():
     cfg = _gh_cfg()
     if not cfg: return None
     nb = _Nube(cfg); nb.conectar(); threading.Thread(target=nb.bucle, daemon=True).start(); return nb
+
+
+def borrar_tema(slug):
+    shutil.rmtree(tdir(slug), ignore_errors=True)
+    nb = nube_obj()
+    if nb:
+        try: nb.borrar_tema(slug)
+        except Exception: pass   # si falla, el hilo de fondo lo reintenta
 
 
 def backup_zip():
@@ -2393,7 +2416,7 @@ if tareas(cur):   # tema sin preparar (o a medias): tú decides cuándo preparar
         st.warning("Se borrará el tema y todo su progreso.")
         d1, d2, _ = st.columns([1, 1, 2])
         if d1.button("Sí, borrar", type="primary", key=f"gate_delyes_{cur}"):
-            shutil.rmtree(tdir(cur)); st.session_state.pop(f"del_{cur}", None); st.session_state.pop("cur", None); st.rerun()
+            borrar_tema(cur); st.session_state.pop(f"del_{cur}", None); st.session_state.pop("cur", None); st.rerun()
         if d2.button("Cancelar", key=f"gate_delno_{cur}"): st.session_state.pop(f"del_{cur}", None); st.rerun()
     st.stop()
 m = load(cur)
@@ -2421,7 +2444,7 @@ with st.sidebar:
             st.warning("Se borrará el tema y todo su progreso.")
             d1, d2 = st.columns(2)
             if d1.button("Sí, borrar", type="primary", key=f"delyes_{cur}"):
-                shutil.rmtree(tdir(cur)); st.session_state.pop(f"del_{cur}", None); st.session_state.pop("cur", None); st.rerun()
+                borrar_tema(cur); st.session_state.pop(f"del_{cur}", None); st.session_state.pop("cur", None); st.rerun()
             if d2.button("Cancelar", key=f"delno_{cur}"): st.session_state.pop(f"del_{cur}", None); st.rerun()
 
 st.title(m["name"])
