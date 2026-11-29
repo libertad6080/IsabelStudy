@@ -1193,6 +1193,8 @@ button:hover{filter:brightness(.95)} button:disabled{opacity:.7;cursor:default}
 .stopc:hover{transform:translateY(-3px) scale(1.03)}.stopc .sn{position:absolute;top:6px;left:12px;font-weight:800;color:#6366f1}
 .stopc .se{font-size:46px;margin:8px 0 2px}.stopc small{display:block;margin-top:4px;color:#475569}
 .stopc.lock{background:#f1f5f9;opacity:.7}.stopc.done{background:linear-gradient(160deg,#bbf7d0,#fef9c3)}
+.stopc.blk{background:#e5e7eb;filter:grayscale(1);opacity:.6;cursor:not-allowed;box-shadow:none}.stopc.blk:hover{transform:none}
+.stopc.done.fixd{cursor:default}.stopc.done.fixd:hover{transform:none}
 .stopc.now{outline:3px solid #f59e0b;animation:bnc 1.3s infinite}@keyframes bnc{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .steps{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:6px 0}
 .st{padding:6px 10px;font-size:14px;background:#f1f5f9}.st.dn{background:#bbf7d0}.st.on{background:#6366f1;color:#fff}.st:disabled{opacity:.45}
@@ -1333,13 +1335,16 @@ function journey(){
 
   function map(){
     fs(false);
-    const done=STOPS.filter((s,i)=>prog[i]).length,nxt=STOPS.findIndex((s,i)=>s.ready&&!prog[i]);
+    const done=STOPS.filter((s,i)=>prog[i]).length,nxt=STOPS.findIndex((s,i)=>!prog[i]),FREE=!!D.free;   /* FREE: la parte ya estaba completada → se puede repasar cualquier parada */
     R.innerHTML=`<div class=bar><span>🗺️ Tu viaje por el tema</span><span>${done}/${STOPS.length} paradas</span></div>
     <p class=msg id=mm>${done===STOPS.length?'🏆 ¡Has recorrido TODO el tema! Ahora prueba los 🎮 Juegos y los 🧩 Esquemas.':'Cada parada es un apartado del tema. Pincha en la que se mueve para seguir el viaje.'}</p>
-    <div class=jmap>${STOPS.map((s,i)=>`${i?'<span class=jar>➜</span>':''}<div class="stopc ${s.ready?'':'lock'} ${prog[i]?'done':''} ${i===nxt?'now':''}" data-i=${i}>
-      <div class=sn>${i+1}</div><div class=se>${s.ready?esc(s.emoji):'🎨'}</div><b>${esc(s.title)}</b><small>${s.ready?stars(prog[i]||0):'No dibujada'}</small></div>`).join('')}</div>`;
+    <div class=jmap>${STOPS.map((s,i)=>`${i?'<span class=jar>➜</span>':''}<div class="stopc ${s.ready?'':'lock'} ${prog[i]?'done':''} ${prog[i]&&!FREE?'fixd':''} ${!FREE&&!prog[i]&&i!==nxt?'blk':''} ${i===nxt?'now':''}" data-i=${i}>
+      <div class=sn>${i+1}</div><div class=se>${s.ready?esc(s.emoji):'🎨'}</div><b>${esc(s.title)}</b><small>${!s.ready?'No dibujada':prog[i]?'✅ '+stars(prog[i]):(FREE||i===nxt)?stars(0):'🔒 Bloqueada'}</small></div>`).join('')}</div>`;
     R.querySelectorAll('.stopc').forEach(c=>c.onclick=()=>{const i=+c.dataset.i;
-      if(STOPS[i].ready)stop(i);else $('mm').textContent='🎨 Esta parada no se pudo dibujar. Pulsa «Reintentar» debajo del mapa.'});
+      if(!STOPS[i].ready)$('mm').textContent='🎨 Esta parada no se pudo dibujar. Pulsa «Reintentar» debajo del mapa.';
+      else if(!FREE&&prog[i])$('mm').textContent=nxt<0?'✅ Esta parada ya está hecha.':'✅ Esta parada ya está hecha. Ahora toca: '+STOPS[nxt].title+'.';
+      else if(!FREE&&i!==nxt)$('mm').textContent='🔒 Primero termina la parada anterior.';
+      else stop(i)});
   }
 
   function stop(i){
@@ -1527,7 +1532,7 @@ def tab_explora_foto(slug, m, lvl):
     if st.session_state.get(ek): st.error(st.session_state[ek])
     stops = photo_stops(slug, load(slug), lvl)
     if not stops: st.info("Todavía no hay ninguna parada. Sube tu dibujo para empezar el viaje."); return
-    render("journey", {"stops": stops, "key": f"{slug}_{lvl}_foto", "level": lvl}, None, [], 680)
+    render("journey", {"stops": stops, "key": f"{slug}_{lvl}_foto", "level": lvl, "free": fase_hecha(m, lvl, "explore")}, None, [], 680)
     with st.expander("🗑️ Quitar una parada"):
         k = st.selectbox("Parada", range(len(stops)), format_func=lambda i: f"{i + 1}. {stops[i]['title']}", key=f"delfoto_{slug}_{lvl}")
         if st.button("Quitar", key=f"delfotob_{slug}_{lvl}"):
@@ -1552,7 +1557,7 @@ def tab_explora(slug, m, pack, lvl):
         if not J: return
     st.caption("🗺️ Una parada por cada apartado del nivel. En cada una: 📖 historia → 🔍 descubres las piezas → 🧩 las desmontas y las unes con su trabajo → 🎬 las ves en acción → 🎯 reto.")
     stops = [{**(J.get(str(i)) or {}), "title": g["title"], "ready": str(i) in J} for i, g in enumerate(groups)]
-    render("journey", {"stops": stops, "key": f"{slug}_{lvl}", "level": lvl}, None, [], 680)
+    render("journey", {"stops": stops, "key": f"{slug}_{lvl}", "level": lvl, "free": fase_hecha(m, lvl, "explore")}, None, [], 680)
     with st.expander("🔧 Redibujar una parada"):
         ready = sorted(int(k) for k in J)
         i = st.selectbox("Parada", ready, format_func=lambda i: f"{i + 1}. {groups[i]['title']}", key=f"rd_{slug}_{lvl}")
@@ -2314,22 +2319,35 @@ class _Nube:
             pend = [r for r in self.sha if r in self.vistos and r not in loc]
             pend.sort(key=lambda r: not r.endswith("/tema.json"))   # tema.json primero: si se corta a medias, el tema ya no aparece
             for ruta in pend:   # solo se borra lo que antes estuvo aquí (nunca por un fallo al recuperar)
-                r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
-                if r.status_code in (200, 404, 422): self.sha.pop(ruta, None); self.vistos.discard(ruta); n += 1
-                else: r.raise_for_status()
+                for intento in (1, 2):
+                    r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
+                    if r.status_code in (200, 404): self.sha.pop(ruta, None); self.vistos.discard(ruta); n += 1; break
+                    if r.status_code in (409, 422) and intento == 1:   # el hash ya no valía: se refresca y se reintenta
+                        self.sha = self.arbol()
+                        if ruta not in self.sha: self.vistos.discard(ruta); break
+                        continue
+                    self.error = f"No pude borrar {ruta} de GitHub (HTTP {r.status_code})"; break
+                time.sleep(0.3)
             if n: self.ultimo = time.time()
         return n
 
     def borrar_tema(self, slug):
-        """Borra YA de GitHub el tema.json (lo que hace que el tema aparezca); el resto de archivos los limpia el hilo de fondo."""
-        if not self.ok: return
-        ruta = f"temas/{slug}/tema.json"
-        if self.lock.acquire(timeout=30):
-            try:
-                if ruta in self.sha:
-                    r = self._req("DELETE", f"{self.api}/contents/{quote(ruta)}", json={"message": f"borrado: {ruta}", "sha": self.sha[ruta], "branch": self.br})
-                    if r.status_code in (200, 404, 422): self.sha.pop(ruta, None); self.vistos.discard(ruta)
-            finally: self.lock.release()
+        """Borra el tema ENTERO de GitHub en un solo commit (rápido y todo-o-nada). Lanza error si no lo consigue."""
+        if not self.ok: self.conectar()
+        if not self.ok: raise Exception("GitHub no está conectado: " + self.error)
+        pref = f"temas/{slug}/"
+        if not self.lock.acquire(timeout=60): raise Exception("GitHub está ocupado subiendo cambios; vuelve a intentarlo en un momento.")
+        try:
+            remoto = self.arbol()                                    # lo que hay AHORA en GitHub
+            rutas = [r for r in remoto if r.startswith(pref)]
+            if rutas:
+                ref = self._req("GET", f"{self.api}/git/ref/heads/{self.br}"); ref.raise_for_status(); head = ref.json()["object"]["sha"]
+                com = self._req("GET", f"{self.api}/git/commits/{head}"); com.raise_for_status(); base = com.json()["tree"]["sha"]
+                t = self._req("POST", f"{self.api}/git/trees", json={"base_tree": base, "tree": [{"path": r, "mode": "100644", "type": "blob", "sha": None} for r in rutas]}); t.raise_for_status()
+                c = self._req("POST", f"{self.api}/git/commits", json={"message": f"borrado tema: {slug}", "tree": t.json()["sha"], "parents": [head]}); c.raise_for_status()
+                u = self._req("PATCH", f"{self.api}/git/refs/heads/{self.br}", json={"sha": c.json()["sha"]}); u.raise_for_status()
+            for r in rutas: self.sha.pop(r, None); self.vistos.discard(r)
+        finally: self.lock.release()
 
     def guardar_ya(self):
         if not self.ok: self.conectar()
@@ -2354,11 +2372,13 @@ def nube_obj():
 
 
 def borrar_tema(slug):
+    """Borra el tema aquí y en GitHub. Si GitHub falla, se avisa (antes fallaba en silencio y el tema reaparecía al reiniciar)."""
     shutil.rmtree(tdir(slug), ignore_errors=True)
+    st.session_state.pop("aviso_borrado", None)
     nb = nube_obj()
     if nb:
         try: nb.borrar_tema(slug)
-        except Exception: pass   # si falla, el hilo de fondo lo reintenta
+        except Exception as e: st.session_state["aviso_borrado"] = f"El tema se borró aquí, pero NO en GitHub, y volverá a aparecer al reiniciar: {str(e)[:250]}"
 
 
 def backup_zip():
@@ -2434,6 +2454,7 @@ with st.sidebar:
             try: import_zip(nm.strip(), zf); st.session_state.pop("cur", None); st.rerun()
             except Exception as e: st.error(str(e))
     copia_ui()
+    if st.session_state.get("aviso_borrado"): st.error(st.session_state["aviso_borrado"])
 
 if not cur:
     st.header("¡Bienvenida! 👋")
