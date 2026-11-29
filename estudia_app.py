@@ -258,6 +258,10 @@ def import_zip(name, f):
     slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()).strip("-") or "tema"
     if tdir(slug).exists(): slug += f"-{int(time.time())}"
     (tdir(slug) / "pages").mkdir(parents=True)
+    try:
+        nb = nube_obj()
+        if nb and slug in nb.lap: nb.quitar_lapida(slug)   # un tema nuevo con el nombre de uno borrado
+    except Exception: pass
     try: _extract(f, slug, name)
     except Exception:
         shutil.rmtree(tdir(slug), ignore_errors=True); raise
@@ -2255,6 +2259,7 @@ class _Nube:
         self.br = cfg["branch"]; self.api = f"https://api.github.com/repos/{cfg['repo']}"
         self.h = {"Authorization": f"Bearer {cfg['token']}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
         self.sha = {}; self.vistos = set(); self.ok = False; self.error = ""; self.ultimo = 0.0; self.lock = threading.Lock()
+        self.lap = {}; self._lap_sha = None   # «lápidas»: temas borrados a propósito (impiden que otra copia de la app los resucite)
 
     def _req(self, met, url, **kw):
         h = {**self.h, **kw.pop("headers", {})}; return requests.request(met, url, headers=h, timeout=90, **kw)
@@ -2280,8 +2285,9 @@ class _Nube:
 
     def restaurar(self):
         """Baja de GitHub lo que falte o esté distinto (al arrancar la app, lo de GitHub es lo más reciente)."""
-        remoto = self.arbol(); self.sha = dict(remoto)
+        remoto = self.arbol(); self.sha = dict(remoto); self.lap = self.lapidas()
         for ruta, sh in remoto.items():
+            if ruta.split("/")[1] in self.lap: continue          # tema borrado a propósito: no se baja
             p = BASE / ruta[len("temas/"):]
             if p.exists() and _gsha(p.read_bytes()) == sh: self.vistos.add(ruta); continue
             r = self._req("GET", f"{self.api}/contents/{quote(ruta)}", params={"ref": self.br}, headers={"Accept": "application/vnd.github.raw+json"}); r.raise_for_status()
@@ -2289,7 +2295,7 @@ class _Nube:
 
     def conectar(self):
         with self.lock:
-            try: self.rama(); self.restaurar(); self.ok = True; self.error = ""
+            try: self.rama(); self.restaurar(); self.ok = True; self.error = ""; self.limpiar()
             except Exception as e: self.ok = False; self.error = str(e)[:200]
 
     def _put(self, ruta, data):
@@ -2307,7 +2313,9 @@ class _Nube:
         if not self.ok: return 0
         n = 0
         with self.lock:
-            loc = _locales(); ahora = time.time()
+            try: self.lap = self.lapidas(); self.limpiar()
+            except Exception as e: self.error = str(e)[:200]
+            loc = {k: v for k, v in _locales().items() if k.split("/")[1] not in self.lap}; ahora = time.time()
             for ruta, p in loc.items():
                 try:
                     if ahora - p.stat().st_mtime < 3: continue            # se está escribiendo ahora mismo: en la próxima vuelta
@@ -2331,22 +2339,60 @@ class _Nube:
             if n: self.ultimo = time.time()
         return n
 
+    # ── lápidas: lista (borrados.json, fuera de temas/) de temas borrados a propósito ──
+    def lapidas(self):
+        r = self._req("GET", f"{self.api}/contents/borrados.json", params={"ref": self.br})
+        if r.status_code == 404: self._lap_sha = None; return {}
+        r.raise_for_status(); j = r.json(); self._lap_sha = j["sha"]
+        try: return json.loads(base64.b64decode(j["content"]).decode("utf-8"))
+        except Exception: return {}
+
+    def _cambiar_lapidas(self, fn):
+        for _ in range(3):
+            d = self.lapidas()
+            if not fn(d): self.lap = d; return
+            body = {"message": "temas borrados", "content": base64.b64encode(json.dumps(d, ensure_ascii=False).encode("utf-8")).decode(), "branch": self.br}
+            if self._lap_sha: body["sha"] = self._lap_sha
+            r = self._req("PUT", f"{self.api}/contents/borrados.json", json=body)
+            if r.status_code in (200, 201): self._lap_sha = r.json()["content"]["sha"]; self.lap = d; return
+            time.sleep(1)
+        raise Exception("No pude anotar el tema como borrado en GitHub (token sin permiso de escritura?)")
+
+    def poner_lapida(self, slug): self._cambiar_lapidas(lambda d: d.update({slug: time.time()}) or True)
+    def quitar_lapida(self, slug): self._cambiar_lapidas(lambda d: d.pop(slug, None) is not None)
+
+    def _borrar_remoto(self, slug, arbol=None):
+        """Borra la carpeta del tema de GitHub en UN solo commit y comprueba que ya no queda nada. (Quien llama tiene el lock.)"""
+        pref = f"temas/{slug}/"; rutas = [r for r in (arbol if arbol is not None else self.arbol()) if r.startswith(pref)]
+        if rutas:
+            ref = self._req("GET", f"{self.api}/git/ref/heads/{self.br}"); ref.raise_for_status(); head = ref.json()["object"]["sha"]
+            com = self._req("GET", f"{self.api}/git/commits/{head}"); com.raise_for_status(); base = com.json()["tree"]["sha"]
+            t = self._req("POST", f"{self.api}/git/trees", json={"base_tree": base, "tree": [{"path": r, "mode": "100644", "type": "blob", "sha": None} for r in rutas]}); t.raise_for_status()
+            c = self._req("POST", f"{self.api}/git/commits", json={"message": f"borrado tema: {slug}", "tree": t.json()["sha"], "parents": [head]}); c.raise_for_status()
+            u = self._req("PATCH", f"{self.api}/git/refs/heads/{self.br}", json={"sha": c.json()["sha"]}); u.raise_for_status()
+            quedan = [r for r in self.arbol() if r.startswith(pref)]
+            if quedan: raise Exception(f"GitHub todavía conserva {len(quedan)} archivos de «{slug}»")
+        for r in list(self.sha):
+            if r.startswith(pref): self.sha.pop(r, None); self.vistos.discard(r)
+
+    def limpiar(self):
+        """Elimina (aquí y en GitHub) todo tema con lápida: así ninguna copia de la app puede resucitarlo. (Quien llama tiene el lock.)"""
+        if not self.lap: return
+        for slug in list(self.lap): shutil.rmtree(BASE / slug, ignore_errors=True)
+        try: ar = self.arbol()
+        except Exception as e: self.error = str(e)[:200]; return
+        for slug in list(self.lap):
+            if any(r.startswith(f"temas/{slug}/") for r in ar):
+                try: self._borrar_remoto(slug, ar)
+                except Exception as e: self.error = str(e)[:200]
+
     def borrar_tema(self, slug):
-        """Borra el tema ENTERO de GitHub en un solo commit (rápido y todo-o-nada). Lanza error si no lo consigue."""
+        """Borra el tema de GitHub (entero y de golpe), comprueba que se fue y lo anota como borrado. Lanza error si no lo consigue."""
         if not self.ok: self.conectar()
         if not self.ok: raise Exception("GitHub no está conectado: " + self.error)
-        pref = f"temas/{slug}/"
         if not self.lock.acquire(timeout=60): raise Exception("GitHub está ocupado subiendo cambios; vuelve a intentarlo en un momento.")
         try:
-            remoto = self.arbol()                                    # lo que hay AHORA en GitHub
-            rutas = [r for r in remoto if r.startswith(pref)]
-            if rutas:
-                ref = self._req("GET", f"{self.api}/git/ref/heads/{self.br}"); ref.raise_for_status(); head = ref.json()["object"]["sha"]
-                com = self._req("GET", f"{self.api}/git/commits/{head}"); com.raise_for_status(); base = com.json()["tree"]["sha"]
-                t = self._req("POST", f"{self.api}/git/trees", json={"base_tree": base, "tree": [{"path": r, "mode": "100644", "type": "blob", "sha": None} for r in rutas]}); t.raise_for_status()
-                c = self._req("POST", f"{self.api}/git/commits", json={"message": f"borrado tema: {slug}", "tree": t.json()["sha"], "parents": [head]}); c.raise_for_status()
-                u = self._req("PATCH", f"{self.api}/git/refs/heads/{self.br}", json={"sha": c.json()["sha"]}); u.raise_for_status()
-            for r in rutas: self.sha.pop(r, None); self.vistos.discard(r)
+            self._borrar_remoto(slug); self.poner_lapida(slug)
         finally: self.lock.release()
 
     def guardar_ya(self):
@@ -2377,7 +2423,7 @@ def borrar_tema(slug):
     st.session_state.pop("aviso_borrado", None)
     nb = nube_obj()
     if nb:
-        try: nb.borrar_tema(slug)
+        try: nb.borrar_tema(slug); st.session_state["ok_borrado"] = f"✅ «{slug}» borrado también de GitHub (comprobado)."
         except Exception as e: st.session_state["aviso_borrado"] = f"El tema se borró aquí, pero NO en GitHub, y volverá a aparecer al reiniciar: {str(e)[:250]}"
 
 
@@ -2389,13 +2435,19 @@ def backup_zip():
 
 
 def restaurar_zip(f):
-    n = 0; raiz = BASE.resolve()
+    n = 0; raiz = BASE.resolve(); slugs = set()
     with zipfile.ZipFile(f) as z:
         for i in z.infolist():
             if i.is_dir() or not i.filename.startswith("temas/"): continue
             dest = (BASE.parent / i.filename).resolve()
             if raiz not in dest.parents: continue                    # protección: solo se escribe dentro de temas/
             dest.parent.mkdir(parents=True, exist_ok=True); dest.write_bytes(z.read(i)); n += 1
+            slugs.add(i.filename.split("/")[1])
+    nb = nube_obj()
+    for sl in slugs:   # lo que restauras a propósito ya no cuenta como «borrado»
+        try:
+            if nb and sl in nb.lap: nb.quitar_lapida(sl)
+        except Exception: pass
     return n
 
 
@@ -2412,6 +2464,13 @@ def copia_ui():
                     except Exception as e: st.error(str(e)[:200])
         else:
             st.info("Falta conectar GitHub (GITHUB_TOKEN en Secrets). Mientras tanto, descarga la copia a mano.")
+        if nb and st.button("🔍 Diagnóstico de GitHub", key="nube_diag", use_container_width=True):
+            try:
+                rp = nb._req("GET", nb.api); rp.raise_for_status(); pm = rp.json().get("permissions", {})
+                rem = sorted({r.split("/")[1] for r in nb.arbol()}); loc_ = sorted(p.name for p in BASE.iterdir() if p.is_dir())
+                st.code(f"repo: {nb.api.split('/repos/')[1]}   rama: {nb.br}\nel token puede escribir: {pm.get('push', pm.get('admin', '?'))}\n"
+                        f"temas en GitHub: {rem}\ntemas en esta copia: {loc_}\ntemas borrados a propósito: {sorted(nb.lapidas())}")
+            except Exception as e: st.error(f"Diagnóstico: {str(e)[:250]}")
         if st.button("📦 Preparar copia (ZIP)", key="zip_prep", use_container_width=True): st.session_state["zip_bytes"] = backup_zip()
         if st.session_state.get("zip_bytes"):
             st.download_button("⬇️ Descargar copia", st.session_state["zip_bytes"], file_name=f"StudyBuddy_{time.strftime('%Y%m%d_%H%M')}.zip", mime="application/zip", key="zip_dl", use_container_width=True)
@@ -2455,6 +2514,7 @@ with st.sidebar:
             except Exception as e: st.error(str(e))
     copia_ui()
     if st.session_state.get("aviso_borrado"): st.error(st.session_state["aviso_borrado"])
+    if st.session_state.get("ok_borrado"): st.success(st.session_state.pop("ok_borrado"))
 
 if not cur:
     st.header("¡Bienvenida! 👋")
