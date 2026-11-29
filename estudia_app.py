@@ -1075,6 +1075,7 @@ def n_hechas(m, lvl): return sum(fase_hecha(m, lvl, f) for f in FASES)
 def marcar_fase(slug, lvl, f):
     m = load(slug); m["progress"].setdefault(str(lvl), {}).setdefault("fases", {})[f] = True; m["last"] = lvl; save(slug, m)
     st.session_state.pop(f"view_{slug}_{lvl}", None)   # al completar una parte, la pantalla vuelve a la parte actual
+    st.session_state.pop(f"foco_{slug}_{lvl}", None)   # y se sale de la actividad: vuelve el menú con la siguiente desbloqueada
 
 
 def en_fase(slug, m, lvl, f, fn, *args):
@@ -1084,6 +1085,32 @@ def en_fase(slug, m, lvl, f, fn, *args):
     nxt = next((g for g in list(FASES)[list(FASES).index(f) + 1:] if not fase_hecha(m, lvl, g)), None)
     st.divider()
     if st.button(f"✅ Done · next: {pname(nxt)} ➜" if nxt else "✅ Done", key=f"fin_{f}_{slug}_{lvl}", type="primary"): marcar_fase(slug, lvl, f); st.rerun()
+
+
+def _css_foco(pantalla_fija):
+    """Modo foco: se esconden título, progreso, menú de partes y barra lateral; solo queda la actividad y su botón de volver.
+    pantalla_fija=True (juegos): la página no se desplaza y el marco de la actividad ocupa todo el alto que queda."""
+    css = ('[data-testid="stHeader"],[data-testid="stSidebar"],[data-testid="stSidebarCollapsedControl"],[data-testid="collapsedControl"],button[data-testid="stExpandSidebarButton"]{display:none!important}'
+           '[data-testid="stMainBlockContainer"],.block-container{padding-top:.8rem!important;padding-bottom:1rem!important;max-width:100%!important}')
+    if pantalla_fija:
+        css += ('html,body,[data-testid="stApp"],[data-testid="stMain"]{overflow:hidden!important;height:100dvh!important}'
+                '[data-testid="stMain"] iframe{height:calc(100dvh - 84px)!important;min-height:360px;border:0}')
+    st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+
+
+def en_foco(slug, m, lvl, f, fn, args, repaso, act):
+    """Actividad a solas: arriba SOLO «← Volver» (y «Hecho» para pasar a la siguiente); debajo, la actividad."""
+    vk, fk = f"view_{slug}_{lvl}", f"foco_{slug}_{lvl}"
+    _css_foco(f in GAME_MODE)
+    c1, c2, _ = st.columns([1, 2.2, 3], vertical_alignment="center")
+    c1.button("← Volver", key=f"volver_{f}_{slug}_{lvl}", use_container_width=True, on_click=lambda: (st.session_state.pop(fk, None), st.session_state.pop(vk, None)))
+    hecho = c2.empty()
+    ok = fn(*args)
+    if repaso or ok is False or f == "review": return
+    nxt = next((g for g in list(FASES)[list(FASES).index(f) + 1:] if not fase_hecha(m, lvl, g)), None)
+    with hecho:
+        if st.button(f"✅ Hecho · siguiente: {pname(nxt)} ➜" if nxt else "✅ Hecho", key=f"fin_{f}_{slug}_{lvl}", type="primary", use_container_width=True):
+            marcar_fase(slug, lvl, f); st.rerun()
 
 
 def draw(qs, n):
@@ -1184,6 +1211,9 @@ button:hover{filter:brightness(.95)} button:disabled{opacity:.7;cursor:default}
 .lbl{opacity:0;pointer-events:none;transition:opacity .4s,transform .9s}.lbl.on{opacity:1}
 .part.ask{animation:gl 1.3s infinite;cursor:pointer}@keyframes gl{0%,100%{filter:drop-shadow(0 0 0 #f59e0b)}50%{filter:drop-shadow(0 0 11px #f59e0b)}}
 .info{background:#fef9c3;border-radius:12px;padding:10px 14px;margin-top:8px;min-height:80px;font-size:17px;line-height:1.45}
+body.fs{height:100dvh;overflow-y:auto;border-radius:0;padding:0 14px 14px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+body.fs .bar{position:sticky;top:0;z-index:20;background:#fff;padding:max(8px,env(safe-area-inset-top)) 0 8px;margin:0 0 4px;align-items:center;border-bottom:1px solid #e5e7eb}
+body.fs .cols .stage{top:56px}body.fs .cols .stage svg{max-height:calc(100dvh - 120px)}
 </style></head><body><div id="root"></div><script>
 const P=__PAYLOAD__, MODE="__MODE__", R=document.getElementById('root'), $=id=>document.getElementById(id);
 const PAL=['#fde68a','#bbf7d0','#bfdbfe','#fbcfe8','#ddd6fe','#fed7aa','#a7f3d0','#fecdd3'];
@@ -1289,12 +1319,20 @@ function scheme(){
 
 function journey(){
   const D=P.data,STOPS=D.stops,KEY='sb_j2_'+D.key,LV=D.level,NS='http://www.w3.org/2000/svg';
+  /* pantalla completa: al entrar en una parada el marco ocupa TODA la pantalla (la página de detrás no se mueve); al salir, vuelve a su sitio */
+  let FE=null,PD=null,MAIN=null;try{FE=window.frameElement;PD=window.parent.document;MAIN=PD.querySelector('[data-testid="stMain"]')}catch(e){}
+  const FSP=[['position','fixed'],['top','0'],['left','0'],['width','100vw'],['max-width','100vw'],['height','100dvh'],['z-index','999999'],['border','0'],['background','#fff']];
+  function fs(on){document.body.classList.toggle('fs',on);if(!FE)return;
+    try{FSP.forEach(([k,v])=>on?FE.style.setProperty(k,v,'important'):FE.style.removeProperty(k));
+      [PD.documentElement,PD.body,MAIN].forEach(e=>{if(e)e.style.overflow=on?'hidden':''})}catch(e){}}
+  window.addEventListener('pagehide',()=>fs(false));
   let prog={};try{prog=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
   const saveP=()=>{try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}};
   const PH=[['name','🔤','Nombra'],['quiz','🎯','Reto']];if(LV>=2)PH.push(['fnc','🧠','Función']);if(LV>=2)PH.push(['seq','📖','Historia']);
   const stars=n=>n?'⭐'.repeat(n):'☆☆☆';
 
   function map(){
+    fs(false);
     const done=STOPS.filter((s,i)=>prog[i]).length,nxt=STOPS.findIndex((s,i)=>s.ready&&!prog[i]);
     R.innerHTML=`<div class=bar><span>🗺️ Tu viaje por el tema</span><span>${done}/${STOPS.length} paradas</span></div>
     <p class=msg id=mm>${done===STOPS.length?'🏆 ¡Has recorrido TODO el tema! Ahora prueba los 🎮 Juegos y los 🧩 Esquemas.':'Cada parada es un apartado del tema. Pincha en la que se mueve para seguir el viaje.'}</p>
@@ -1306,8 +1344,8 @@ function journey(){
 
   function stop(i){
     const S=STOPS[i],parts=S.parts,fixed=new Set(S.fixed||[]);
-    let ph=0,reach=0;
-    R.innerHTML=`<div class=bar><button id=bk class=mini2>🗺️ Mapa</button><span>${esc(S.emoji)} ${i+1}. ${esc(S.title)}</span><span>${stars(prog[i]||0)}</span></div>
+    let ph=0,reach=0;fs(true);
+    R.innerHTML=`<div class=bar><button id=bk class=mini2>← Salir</button><span>${esc(S.emoji)} ${i+1}. ${esc(S.title)}</span><span>${stars(prog[i]||0)}</span></div>
       <div class=steps id=steps></div><div class=cols><div class=side><div class=info id=info></div><div id=ctl style="margin-top:8px"></div></div><div class=stage id=stage>${S.svg}</div></div>`;
     const svg=R.querySelector('#stage svg');svg.style.cssText='width:100%;height:auto;display:block;transition:transform .15s ease-out;transform-origin:50% 55%';
     const stg=$('stage');stg.onpointermove=e=>{const r=stg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;svg.style.transform=`rotateY(${(x*16).toFixed(1)}deg) rotateX(${(-y*12).toFixed(1)}deg)`};stg.onpointerleave=()=>{svg.style.transform=''};
@@ -1343,7 +1381,7 @@ function journey(){
       prog[i]=Math.max(prog[i]||0,st);saveP();clear();lall().forEach(g=>g.classList.add('on'));
       const hasNext=i+1<STOPS.length,rdy=hasNext&&STOPS[i+1].ready;
       $('info').innerHTML=`<div class=story><h3 style="margin:0">🎉 ¡Parada completada! ${stars(st)}</h3>${a} de ${b} a la primera en el último reto.${hasNext&&!rdy?'<br>🎨 La siguiente parada no está dibujada: pulsa «Reintentar» debajo del mapa.':''}${!hasNext?'<br>🏆 ¡Última parada del viaje!':''}</div>${legend()}`;
-      $('ctl').innerHTML=`${rdy?'<button id=ns>Siguiente parada ➜</button> ':''}<button id=mp>🗺️ Mapa</button> <button id=rp>🔁 Repetir el reto</button>`;
+      $('ctl').innerHTML=`${rdy?'<button id=ns>Siguiente parada ➜</button> ':''}<button id=mp>← Salir</button> <button id=rp>🔁 Repetir el reto</button>`;
       if(rdy)$('ns').onclick=()=>stop(i+1);$('mp').onclick=map;$('rp').onclick=()=>go(ph)}
 
     /* RETO · FUNCIÓN (niveles 2 y 3): se ilumina una pieza y se elige, en inglés, qué hace; al acertar, la explicación va en español */
@@ -2451,10 +2489,16 @@ with st.sidebar:
                 borrar_tema(cur); st.session_state.pop(f"del_{cur}", None); st.session_state.pop("cur", None); st.rerun()
             if d2.button("Cancelar", key=f"delno_{cur}"): st.session_state.pop(f"del_{cur}", None); st.rerun()
 
-st.title(m["name"])
 if not m["base"]:
     run_step(f"err_base_{cur}", f"🪄 Preparando el tema con IA ({m['npages']} páginas). Tarda unos minutos: Gemini lee todas las páginas, reparte el contenido en 2 niveles y recorta las imágenes. "
              "Déjalo trabajar y no pulses nada mientras tanto.", build_base, cur)
+
+# ── ¿Está dentro de una actividad? Entonces solo se ve la actividad y «← Volver» ──
+act = parte_actual(m, lvl); fk = f"foco_{cur}_{lvl}"; vk = f"view_{cur}_{lvl}"
+foco = st.session_state.get(fk); jp0 = st.session_state.get("just_passed")
+if not (m["base"] and level_ready(m, lvl) and foco in FASES and (fase_hecha(m, lvl, foco) or foco == act)) or (jp0 and jp0[0] == cur):
+    foco = None; st.session_state.pop(fk, None)
+if not foco: st.title(m["name"])
 
 jp = st.session_state.get("just_passed")
 if jp and jp[0] == cur:
@@ -2467,44 +2511,45 @@ if jp and jp[0] == cur:
     st.button(f"➡️ Empezar el nivel {l + 1}" if l < NIV[-1] else "Ver mis resultados", type="primary", on_click=lambda: st.session_state.pop("just_passed", None))
     st.stop()
 
-st.caption(f"{LEVELS[lvl]['est']} Level {lvl} · {LEVELS[lvl]['nombre']}" + (" · topic completed 🏆" if all(passed(m, k) for k in NIV) else ""))
+if not foco: st.caption(f"{LEVELS[lvl]['est']} Level {lvl} · {LEVELS[lvl]['nombre']}" + (" · topic completed 🏆" if all(passed(m, k) for k in NIV) else ""))
 pack = m["levels"].get(str(lvl), {})
 if not level_ready(m, lvl):
     run_step(f"err_lvl_{cur}_{lvl}", f"🪄 Creando el nivel {lvl} (resumen, esquemas, escenas y preguntas). Tarda unos minutos; no pulses nada mientras tanto. "
              f"Este nivel cubre: {' · '.join(m['plan'][str(lvl)]['sections'])}", build_level, cur, lvl)
 
 act = parte_actual(m, lvl)
+
+
+def tab_review(slug, m, pack, lvl):
+    if pack.get("test_bal") != 1: run_step(f"err_bal_{slug}_{lvl}", "🪄 Preparing the Review questions…", rebalance_test, slug, lvl)
+    tab_test(slug, m, pack, lvl)
+
+
+if foco:   # ───────── ACTIVIDAD A SOLAS ─────────
+    TABS = {"summary": tab_resumen, "explore": tab_explora, "schemes": tab_esquemas, "review": tab_review}
+    fn = TABS.get(foco) or tab_game
+    args = (cur, m, lvl, GAME_MODE[foco]) if foco in GAME_MODE else (cur, m, pack, lvl)
+    en_foco(cur, m, lvl, foco, fn, args, foco != act, act)
+    st.stop()
+
+# ───────── MENÚ: elige la actividad (solo se puede entrar en las ya hechas y en la actual, en orden) ─────────
 st.progress(n_hechas(m, lvl) / len(FASES), text=f"Level {lvl} · {n_hechas(m, lvl)}/{len(FASES)} parts completed")
 
-# ── barra de fases: puedes volver a cualquier parte ya completada (y a la actual), las veces que quieras ──
-vk = f"view_{cur}_{lvl}"
-def ir_fase(k, f): st.session_state[k] = f
-shown = st.session_state.get(vk)
-if shown not in FASES or not (fase_hecha(m, lvl, shown) or shown == act): shown = None
-shown = shown or act
+
+def entrar(k, f, vk_):
+    st.session_state[k] = f; st.session_state[vk_] = f
+
+
 for c_, f in zip(st.columns(len(FASES)), FASES):
     hecha = fase_hecha(m, lvl, f)
     c_.button(("✅ " if hecha else "▶️ " if f == act else "🔒 ") + pname(f), key=f"nav_{cur}_{lvl}_{f}", disabled=not (hecha or f == act),
-              type="primary" if f == shown else "secondary", use_container_width=True, on_click=ir_fase, args=(vk, f))
+              type="primary" if f == act else "secondary", use_container_width=True, on_click=entrar, args=(fk, f, vk))
 
 t_study, t_res = st.tabs(["📚 Study", "📊 Results"])
 with t_study:
-    if shown is None:
+    if act is None:
         st.success(f"### ✅ Level {lvl} completed\nPick any part above to go through it again, or use **⚙️ Gestionar este tema → Cambiar al nivel** to go to another level.")
     else:
-        repaso = shown != act
-        st.subheader(FASES[shown])
-        if repaso:
-            st.info("✅ You already completed this part. You can go through it again as many times as you want." + (f" When you finish, go back to **{pname(act)}**." if act else ""))
-            if act: st.button(f"➡️ Back to where I was: {pname(act)}", key=f"back_{cur}_{lvl}", on_click=lambda: st.session_state.pop(vk, None))
-        if shown == "summary": fn, args = tab_resumen, (cur, m, pack, lvl)
-        elif shown == "explore": fn, args = tab_explora, (cur, m, pack, lvl)
-        elif shown in GAME_MODE: fn, args = tab_game, (cur, m, lvl, GAME_MODE[shown])
-        elif shown == "schemes": fn, args = tab_esquemas, (cur, m, pack, lvl)
-        else: fn, args = None, ()
-        if fn is None:   # Review
-            if pack.get("test_bal") != 1: run_step(f"err_bal_{cur}_{lvl}", "🪄 Preparing the Review questions…", rebalance_test, cur, lvl)
-            tab_test(cur, m, pack, lvl)
-        elif repaso: fn(*args)
-        else: en_fase(cur, m, lvl, shown, fn, *args)
+        st.info(f"Pulsa una parte para empezar. Las que tienen 🔒 se abren al terminar la anterior. Ahora toca: **{FASES[act]}**.")
+        st.button(f"▶️ Empezar: {pname(act)}", key=f"empezar_{cur}_{lvl}", type="primary", on_click=entrar, args=(fk, act, vk))
 with t_res: tab_resultados(cur, m, lvl)
