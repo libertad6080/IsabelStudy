@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    
+    <linearGradient id="mtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="mtnFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16a34a" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="800" height="450" fill="url(#skyGrad)" />
+
+  
+  <circle cx="130" cy="95" r="45" fill="#fde047" />
+  <circle cx="130" cy="95" r="58" fill="#fef08a" opacity="0.35" />
+
+  
+  <g stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round" opacity="0.75">
+    </g>
+
+  
+  <polygon points="625,155 605,195 622,195 610,235 642,188 624,188" fill="#facc15" />
+
+  
+  <polygon points="0,330 180,180 360,330" fill="url(#mtnBack)" />
+  <polygon points="240,330 460,160 690,330" fill="#64748b" />
+  <polygon points="520,330 710,190 800,280 800,330" fill="url(#mtnBack)" />
+
+  
+  <polygon points="180,180 144,210 165,205 180,218 196,204 216,210" fill="#f8fafc" />
+  <polygon points="460,160 416,194 440,188 460,203 482,187 504,194" fill="#f8fafc" />
+
+  
+  <path d="M0,320 Q220,250 450,320 T800,300 L800,450 L0,450 Z" fill="url(#mtnFront)" />
+  <path d="M0,360 Q320,310 600,370 T800,350 L800,450 L0,450 Z" fill="#166534" />
+
+  
+  <path d="M390,315 Q430,345 360,380 T420,450 L495,450 Q425,390 475,360 T420,315 Z" fill="#38bdf8" opacity="0.85" />
+</svg>
