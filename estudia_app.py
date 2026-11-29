@@ -1129,11 +1129,15 @@ def draw(qs, n):
 
 
 def record_attempt(slug, lvl, qs, S, mode):
-    m = load(slug); pr = m["progress"].setdefault(str(lvl), {}); pend = pr.setdefault("pending", {}); sec = {}
+    m = load(slug); pr = m["progress"].setdefault(str(lvl), {}); pend = pr.setdefault("pending", {}); sec = {}; fal = pr.setdefault("fallos", [])
     for qid, ok in S["res"].items():
         q = qs[qid]; a = sec.setdefault(q["section"], [0, 0]); a[1] += 1; a[0] += int(ok)
         if ok: pend.pop(q["q"], None)
-        else: pend[q["q"]] = {"q": q["q"], "a": q["options"][q["answer_idx"]], "e": q["explain_es"], "s": q["section"]}
+        else:
+            pend[q["q"]] = {"q": q["q"], "a": q["options"][q["answer_idx"]], "e": q["explain_es"], "s": q["section"]}
+            j = S.get("elig", {}).get(qid)   # registro histórico de cada fallo: qué marcó y cuál era la correcta
+            fal.append({"ts": time.strftime("%d/%m %H:%M"), "q": q["q"], "elegida": q["options"][j] if j is not None else "?", "correcta": q["options"][q["answer_idx"]], "s": q["section"], "modo": mode})
+    pr["fallos"] = fal[-300:]
     n = len(S["res"]); sc = sum(S["res"].values()); ok_level = mode == "level" and n > 0 and sc / n >= PASA
     newly = ok_level and not pr.get("passed")
     pr.setdefault("attempts", []).append({"ts": time.strftime("%d/%m %H:%M"), "score": sc, "total": n, "mode": mode, "passed": bool(ok_level), "sections": sec})
@@ -1612,7 +1616,7 @@ def restart(ks, order): st.session_state[ks] = new_state(order, st.session_state
 
 def pick(ks, qid, j):
     S = st.session_state[ks]; ok = j == st.session_state[ks + "_q"][qid]["answer_idx"]
-    S["ans"] = j; S["help"] = ""; S["res"][qid] = ok; S["score"] += int(ok)
+    S["ans"] = j; S["help"] = ""; S["res"][qid] = ok; S["score"] += int(ok); S.setdefault("elig", {})[qid] = j   # elig: qué opción marcó
 
 
 def tab_test(slug, m, pack, lvl):
@@ -1658,6 +1662,44 @@ def tab_test(slug, m, pack, lvl):
         st.button("Siguiente ➜" if S["i"] + 1 < n else "Ver mi resultado ➜", on_click=nxt, args=(ks,), type="primary")
 
 
+def analisis_fallos(slug, lvl):
+    """Profe analiza los fallos del nivel y le dice, en español, qué tiene que reforzar. Se guarda en tema.json (progress[nivel].analisis)."""
+    m = load(slug); pr = m["progress"].get(str(lvl), {}); att = pr.get("attempts", [])
+    if not att: raise ValueError("Todavía no hay ningún test hecho en este nivel.")
+    agg = {}
+    for a in att:
+        for s_, (ok, t) in a["sections"].items(): x = agg.setdefault(s_, [0, 0]); x[0] += ok; x[1] += t
+    cnt = {}
+    for f in pr.get("fallos", []): x = cnt.setdefault(f["q"], {**f, "n": 0}); x["n"] += 1
+    items = sorted(cnt.values(), key=lambda x: -x["n"])[:12] or [{"q": p["q"], "correcta": p["a"], "s": p["s"], "n": 1, "elegida": "?"} for p in list(pr.get("pending", {}).values())[:12]]
+    if not items and all(ok == t for ok, t in agg.values()):
+        txt = "🌟 **¡Enhorabuena!** No has fallado ninguna pregunta en este nivel. No tienes nada que reforzar: ¡sigue así!"
+    else:
+        secs = "\n".join(f"- {s_}: {ok}/{t} aciertos ({round(100 * ok / max(t, 1))} %)" for s_, (ok, t) in agg.items())
+        fall = "\n".join(f"- [{x['s']}] {x['q']} → marcó: {x.get('elegida', '?')} | correcta: {x['correcta']} | veces fallada: {x['n']}" for x in items) or "(ninguna)"
+        mat = m["plan"][str(lvl)]["text"][:6000] if m.get("plan") else m["base"]["source_text"][:6000]
+        sysm = ("Eres 'Profe', un tutor amable para una niña española de 10 años (5º Primaria, colegio bilingüe, inglés básico). "
+                "Analiza sus FALLOS en el test y dile, en ESPAÑOL sencillo, qué tiene que reforzar. Usa estos cuatro títulos en negrita: "
+                "**Cómo vas** (2 frases, con ánimo y con datos), **Qué tienes que reforzar** (los apartados más flojos con su porcentaje; en cada uno explica en 1-2 frases QUÉ idea ha confundido, "
+                "usando sus errores concretos: lo que marcó frente a lo correcto), **Cómo repasarlo** (3 consejos concretos: qué parte repetir —Summary, Explore o Schemes— y qué mirar), **Ánimo** (1 frase). "
+                "Pon los términos clave en inglés entre paréntesis. Máximo 230 palabras. Usa solo estos datos y el material; no inventes errores.\n\nMATERIAL DEL NIVEL:\n" + mat)
+        txt = llm([{"role": "system", "content": sysm}, {"role": "user", "content": f"Nivel {lvl}. Tests hechos: {len(att)}.\n\nAciertos por apartado:\n{secs}\n\nPreguntas falladas (las más repetidas primero):\n{fall}"}], max_tokens=1500)
+    m = load(slug); m["progress"].setdefault(str(lvl), {})["analisis"] = {"ts": time.strftime("%d/%m %H:%M"), "texto": txt, "intentos": len(att)}; save(slug, m)
+
+
+def ui_analisis(slug, lvl, key):
+    if not load(slug)["progress"].get(str(lvl), {}).get("attempts"): return
+    an = load(slug)["progress"][str(lvl)].get("analisis")
+    if st.button("🔄 Nuevo análisis de los fallos" if an else "🔎 Análisis de los fallos", key=f"an_{key}_{slug}_{lvl}", use_container_width=True):
+        with st.spinner("Profe está mirando tus fallos…"):
+            try: analisis_fallos(slug, lvl)
+            except Exception as e: st.error(f"No pude hacer el análisis: {e}")
+        an = load(slug)["progress"][str(lvl)].get("analisis")
+    if an:
+        st.caption(f"Análisis del {an['ts']} · tras {an['intentos']} test(s)")
+        st.chat_message("assistant").write(an["texto"])
+
+
 def estado_nivel(m, n, lvl):
     if passed(m, n): return "✅ Completed"
     if n == lvl: return "▶️ In progress"
@@ -1687,6 +1729,7 @@ def tab_resultados(slug, m, lvl_now):
             st.markdown("**🔁 Tienes que repasar**")
             for s_, (ok, t) in bad.items(): st.write(f"• {s_} — {round(100 * ok / t)} %"); bad_all[f"Nivel {n}: {s_}"] = round(100 * ok / t)
             if not bad: st.caption("¡Nada pendiente!")
+        ui_analisis(slug, n, "res")
         pend = pr.get("pending", {})
         if pend:
             with st.expander(f"❌ Preguntas que sigues fallando ({len(pend)})"):
@@ -1812,7 +1855,7 @@ body{display:flex;flex-direction:column;font-family:"Comic Sans MS","Chalkboard 
 .bar{flex:0 0 auto;z-index:5;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .bar .info{font-family:"Source Sans Pro",Arial,sans-serif;font-size:15px;margin-left:6px}
 .bar button{font:inherit;font-size:16px;padding:11px 18px;border-radius:10px;border:1px solid #bbb;background:#f7f7f7;cursor:pointer}
-.bar button.p{background:#ff4b4b;border-color:#ff4b4b;color:#fff} #sc{font-weight:bold;font-size:16px;margin-left:6px}
+.bar button.p{background:#ff4b4b;border-color:#ff4b4b;color:#fff;min-width:230px} .bar button.out{margin-left:auto} #sc{font-weight:bold;font-size:16px;margin-left:2px}
 .wrap{position:relative;margin:14px auto;max-width:880px;padding:0 40px}
 .wrap:before,.wrap:after{content:"";position:absolute;top:0;bottom:0;width:24px;border-radius:14px;
  background:repeating-linear-gradient(180deg,#c026d3 0 44px,#06b6d4 44px 88px,#22c55e 88px 132px,#facc15 132px 176px,#f97316 176px 220px,#ef4444 220px 264px)}
@@ -1828,7 +1871,7 @@ h1{text-align:center;margin:6px 0 12px;font-size:34px;letter-spacing:2px;color:#
 select{font:inherit;font-size:17px;padding:8px 10px;min-height:46px;margin:4px;border:2px solid #9ca3af;border-radius:9px;background:#f3f4f6;max-width:320px}
 select.good{background:#d1fae5;border-color:#10b981} select.bad{background:#fee2e2;border-color:#ef4444}
 </style></head><body>
-<div class="bar"><button class="p" onclick="chk()">✔ Comprobar</button><button onclick="rst()">↺ Reiniciar</button><button onclick="salir()">← Salir</button><span class="info">__INFO__</span><span id="sc"></span></div>
+<div class="bar"><button onclick="rst()">↺ Reiniciar</button><button class="p" onclick="chk()">✔ Comprobar</button><span id="sc"></span><span class="info">__INFO__</span><button class="out" onclick="salir()">← Salir</button></div>
 <div class="scroll"><div class="wrap"><h1>__TITLE__</h1>__BODY__</div></div>
 <script>
 function chk(){let ok=0,tot=0;document.querySelectorAll('select').forEach(s=>{tot++;s.classList.remove('good','bad');if(!s.value)return;
@@ -2589,6 +2632,7 @@ if jp and jp[0] == cur:
     if l < NIV[-1] and not level_ready(m, l + 1):
         run_step(f"err_lvl_{cur}_{l + 1}", f"🪄 Estoy preparando el nivel {l + 1}. Tarda unos minutos; no pulses nada.", build_level, cur, l + 1)
     st.write("🏆 ¡Has completado todo el tema! Puedes seguir repasando cuando quieras." if l >= NIV[-1] else f"Ya puedes pasar al **nivel {l + 1}**.")
+    ui_analisis(cur, l, "jp")   # 🔎 Análisis de los fallos: qué tiene que reforzar, en español
     st.button(f"➡️ Empezar el nivel {l + 1}" if l < NIV[-1] else "Ver mis resultados", type="primary", on_click=lambda: st.session_state.pop("just_passed", None))
     st.stop()
 
